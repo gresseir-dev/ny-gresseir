@@ -489,7 +489,7 @@
     .tier-list li { display: flex; align-items: flex-start; gap: 7px; }
     .check-icon { color: var(--pine); font-weight: 800; flex-shrink: 0; }
     .vip-actions { display: grid; grid-template-columns: 1fr; gap: 8px; }
-    @media (min-width: 520px) { .vip-actions { grid-template-columns: 1.35fr 0.85fr; } }
+    @media (min-width: 520px) { .vip-actions { grid-template-columns: 1.25fr 0.95fr 0.75fr; } }
 
     .unlocked-panel {
       background: var(--pine-soft);
@@ -499,6 +499,15 @@
       display: flex;
       flex-direction: column;
       gap: 10px;
+    }
+    .vip-paid-box {
+      background: #ffffff;
+      border: 1px solid var(--pine-border);
+      border-radius: 12px;
+      padding: 13px 15px;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--text-main);
     }
 
     /* КАК РАСПЕЧАТАТЬ */
@@ -933,7 +942,16 @@
             <div style="font-size:12px;font-weight:800;color:var(--pine);text-transform:uppercase;">Заказ оплачен ✓</div>
             <div id="unlockedTierTitle" style="font-size:17px;font-weight:800;">Полный набор 4 в 1 активен</div>
           </div>
-          <span id="orderIdBadge" style="font-size:11px;font-family:monospace;background:#fff;padding:4px 8px;border-radius:7px;border:1px solid var(--pine-border);">ГОТОВО</span>
+          <span id="orderIdBadge" style="font-size:11px;font-family:monospace;background:#fff;padding:4px 8px;border-radius:7px;border:1px solid var(--pine-border);">ЮMONEY</span>
+        </div>
+
+        <!-- Инструкция для оплаченного VIP-тарифа (показывается только при unlock=2499) -->
+        <div id="vipPaidInstructions" class="vip-paid-box hidden">
+          <strong>Спасибо за оплату индивидуального VIP-заказа!</strong><br />
+          Чтобы дизайнер приступил к работе прямо сейчас, напишите нам в любой удобный мессенджер или на почту и приложите пожелания (и фото ребёнка, если нужна стилизация):<br />
+          • <strong>Телефон / WhatsApp / Telegram:</strong> <a href="tel:+79120804150" style="color:var(--crimson);font-weight:700;">+7 (912) 080-41-50</a><br />
+          • <strong>Email:</strong> <a href="mailto:gresseir@mail.ru" style="color:var(--crimson);font-weight:700;">gresseir@mail.ru</a><br />
+          <span style="font-size:12px;color:var(--text-muted);">А пока готовится индивидуальный макет, вы можете бесплатно скачать автоматический набор ниже.</span>
         </div>
 
         <button id="dlFullPdfBtn" type="button" class="btn btn-pine btn-full">
@@ -1022,11 +1040,14 @@
             </ul>
           </div>
           <div class="vip-actions">
-            <button id="openVipOrderBtn" type="button" class="btn btn-gold btn-full">
-              Оставить заявку на VIP
+            <button id="buyVipDirectBtn" type="button" class="btn btn-gold btn-full">
+              Оплатить 2 499 ₽
+            </button>
+            <button id="openVipOrderBtn" type="button" class="btn btn-vip-outline btn-full">
+              Обсудить с мастером
             </button>
             <button id="openVipExampleBtn" type="button" class="btn btn-vip-outline btn-full">
-              👁 Пример работы
+              👁 Пример
             </button>
           </div>
         </div>
@@ -1102,16 +1123,16 @@
 
       <div class="footer-bottom">
         <span>© 2026–2027 Мастерская Деда Мороза (ny.gresseir.ru) — Грейсер Алексей Алексеевич, ИНН 701716149901</span>
-        <span>Оплата картой РФ / СБП и чеки НПД</span>
+        <span>Приём платежей и чеки НПД: ЮMoney / ЮKassa</span>
       </div>
     </div>
   </footer>
 
-  <!-- МОДАЛКА ОПЛАТЫ -->
+  <!-- МОДАЛКА ОПЛАТЫ (ЮMONEY / ЮKASSA) -->
   <div id="paymentModal" class="modal-backdrop hidden">
     <div class="modal-card">
       <div class="modal-header">
-        <strong style="font-size:15px;">Оплата заказа</strong>
+        <strong style="font-size:15px;">Оплата заказа • ЮMoney / ЮKassa</strong>
         <button id="closePayModalBtn" type="button" class="btn btn-ghost btn-sm">✕</button>
       </div>
       <div class="modal-body">
@@ -1135,7 +1156,7 @@
 
         <div style="border:1px solid var(--border-light);border-radius:14px;padding:12px 14px;background:var(--bg-subtle);font-size:12.5px;color:var(--text-secondary);">
           <strong>СБП, Карта РФ (МИР/Visa/MC), ЮMoney, SberPay</strong><br />
-          После оплаты вы сразу вернётесь на страницу и сможете скачать PDF без водяного знака.
+          Оплата проходит на защищённой странице ЮMoney / ЮKassa. После оплаты вы сразу вернётесь на сайт и скачаете PDF без водяного знака.
         </div>
 
         <div>
@@ -1227,28 +1248,34 @@
     const DRAFT_KEY = "ny_gresseir_draft_v3";
 
     // =========================================================================
-    // НАСТРОЙКА ПРОМОКОДОВ И ПЛАТЁЖНЫХ ССЫЛОК (БЕЗ БЭКЕНДА)
+    // НАСТРОЙКА ПРОМОКОДОВ И ПЛАТЁЖНЫХ ССЫЛОК ЮMONEY / ЮKASSA (БЕЗ БЭКЕНДА)
     // =========================================================================
     // 1. Укажите ваше кодовое слово (в ВЕРХНЕМ регистре) и размер скидки в %
     const PROMO_CODES = {
       YOUTUBE50: 50
     };
 
-    // 2. Вставьте 4 платёжные ссылки из ЮKassa / Продамуса / Робокассы:
+    // 2. Замените болванки ниже на ваши реальные ссылки из личного кабинета ЮMoney / ЮKassa:
     // В настройках каждой ссылки укажите адрес возврата после оплаты (Success URL):
-    // - для тарифа 249 ₽ (и 125 ₽ по промокоду): https://ny.gresseir.ru/?unlock=249
-    // - для тарифа 499 ₽ (и 250 ₽ по промокоду): https://ny.gresseir.ru/?unlock=499
+    // - для 249 ₽ и 125 ₽: https://ny.gresseir.ru/?unlock=249
+    // - для 499 ₽ и 250 ₽: https://ny.gresseir.ru/?unlock=499
+    // - для VIP 2499 ₽:    https://ny.gresseir.ru/?unlock=2499
     const PAYMENT_LINKS = {
       249: {
-        full: "",     // Ссылка на оплату 249 ₽ (например: "https://yookassa.ru/my/i/...")
-        discount: ""  // Ссылка на оплату 125 ₽ со скидкой 50%
+        full: "https://yoomoney.ru/to/ЗАМЕНИТЬ_НА_ССЫЛКУ_249",
+        discount: "https://yoomoney.ru/to/ЗАМЕНИТЬ_НА_ССЫЛКУ_125"
       },
       499: {
-        full: "",     // Ссылка на оплату 499 ₽
-        discount: ""  // Ссылка на оплату 250 ₽ со скидкой 50%
-      }
+        full: "https://yoomoney.ru/to/ЗАМЕНИТЬ_НА_ССЫЛКУ_499",
+        discount: "https://yoomoney.ru/to/ЗАМЕНИТЬ_НА_ССЫЛКУ_250"
+      },
+      vip: "https://yoomoney.ru/to/ЗАМЕНИТЬ_НА_ССЫЛКУ_VIP_2499"
     };
     // =========================================================================
+
+    function isPlaceholderLink(url) {
+      return !url || url.includes("ЗАМЕНИТЬ_НА_ССЫЛКУ");
+    }
 
     const PAGE_W = 1240;
     const PAGE_H = 1754;
@@ -2204,6 +2231,7 @@
     function renderActivePreview() {
       const isPaid =
         state.paidTariff === 499 ||
+        state.paidTariff === 2499 ||
         (state.paidTariff === 249 &&
           (state.activeDoc === "letter" || state.activeDoc === "envelopeFront" || state.activeDoc === "envelopeBack"));
 
@@ -2451,7 +2479,7 @@
       downloadPdfDocs([state.activeDoc], `ded-moroz-demo-${state.activeDoc}.pdf`, true);
     });
 
-    // ОПЛАТА ПО ССЫЛКАМ И РАЗБЛОКИРОВКА ТАРИФОВ (249 / 499 ₽)
+    // ОПЛАТА ПО ССЫЛКАМ ЮMONEY / ЮKASSA И РАЗБЛОКИРОВКА ТАРИФОВ (249 / 499 / 2499 ₽)
     const paymentModal = document.getElementById("paymentModal");
 
     function unlockPaidTariff(tariff) {
@@ -2464,12 +2492,18 @@
 
       document.getElementById("pricing").classList.add("hidden");
       document.getElementById("unlockedDownloadsCard").classList.remove("hidden");
-      document.getElementById("orderIdBadge").textContent = `ТАРИФ ${state.paidTariff}`;
 
-      const isFull = state.paidTariff === 499;
-      document.getElementById("unlockedTierTitle").textContent = isFull
-        ? "Набор «Волшебный 4 в 1» активен"
-        : "Тариф «Письмо + Конверт» активен";
+      const isVip = state.paidTariff === 2499;
+      const isFull = state.paidTariff === 499 || isVip;
+
+      document.getElementById("orderIdBadge").textContent = isVip ? "VIP-ЗАКАЗ" : `ТАРИФ ${state.paidTariff}`;
+      document.getElementById("vipPaidInstructions").classList.toggle("hidden", !isVip);
+
+      document.getElementById("unlockedTierTitle").textContent = isVip
+        ? "Индивидуальный VIP-заказ (2 499 ₽) оплачен"
+        : isFull
+          ? "Набор «Волшебный 4 в 1» активен"
+          : "Тариф «Письмо + Конверт» активен";
 
       document.getElementById("dlDiplomaOnlyBtn").classList.toggle("hidden", !isFull);
       document.getElementById("dlQuestOnlyBtn").classList.toggle("hidden", !isFull);
@@ -2499,16 +2533,26 @@
       const hasDiscount = state.promoDiscount > 0;
       const targetUrl = links ? (hasDiscount ? links.discount : links.full) : "";
 
-      if (targetUrl) {
+      if (!isPlaceholderLink(targetUrl)) {
         window.location.href = targetUrl;
       } else {
-        showToast("Платёжная ссылка для этого тарифа ещё не добавлена в PAYMENT_LINKS.");
+        showToast("Оплата скоро откроется: подставьте рабочую ссылку ЮMoney в PAYMENT_LINKS.");
+      }
+    });
+
+    // Прямая оплата VIP (2 499 ₽ без скидки) через ЮMoney / ЮKassa
+    document.getElementById("buyVipDirectBtn").addEventListener("click", () => {
+      try { localStorage.setItem(DRAFT_KEY, JSON.stringify(state)); } catch (_) {}
+      if (!isPlaceholderLink(PAYMENT_LINKS.vip)) {
+        window.location.href = PAYMENT_LINKS.vip;
+      } else {
+        showToast("Оплата VIP скоро откроется: подставьте рабочую ссылку ЮMoney в PAYMENT_LINKS.vip.");
       }
     });
 
     document.getElementById("dlFullPdfBtn").addEventListener("click", () => {
       const docs =
-        state.paidTariff === 499
+        state.paidTariff === 499 || state.paidTariff === 2499
           ? ["letter", "diploma", "envelopeFront", "envelopeBack", "quest"]
           : ["letter", "envelopeFront", "envelopeBack"];
       downloadPdfDocs(docs, `ded-moroz-2027-${state.name.trim() || "nabor"}.pdf`, false);
@@ -2546,12 +2590,16 @@
         applyPromoCode(urlPromo, true);
       }
 
-      // Разблокировка после возврата с платёжной ссылки (?unlock=249 или ?unlock=499)
+      // Разблокировка после возврата с платёжной ссылки (?unlock=249 / ?unlock=499 / ?unlock=2499)
       const unlockVal = Number(params.get("unlock") || params.get("tariff"));
-      if (unlockVal === 249 || unlockVal === 499) {
+      if (unlockVal === 249 || unlockVal === 499 || unlockVal === 2499) {
         unlockPaidTariff(unlockVal);
         localStorage.removeItem(DRAFT_KEY);
-        showToast("Оплата прошла успешно! Набор PDF разблокирован.");
+        showToast(
+          unlockVal === 2499
+            ? "Оплата VIP-заказа подтверждена! Свяжитесь с мастером для передачи пожеланий."
+            : "Оплата прошла успешно! Набор PDF разблокирован."
+        );
         window.history.replaceState({}, "", window.location.pathname);
       }
     }
@@ -2603,7 +2651,7 @@
             <li><strong>Тариф «Индивидуальное оформление VIP» — 2 499 ₽</strong> (НДС не облагается): ручная разработка уникального текста, авторской иллюстрации и персонального квеста по согласованию с заказчиком (срок 24–48 часов).</li>
           </ul>
           <h3>2. Порядок оплаты и оказания услуги</h3>
-          <p>Оплата производится онлайн банковской картой РФ или через СБП. Чек НПД формируется автоматически. Доступ к скачиванию автоматических PDF-наборов открывается сразу после подтверждения оплаты.</p>
+          <p>Оплата производится онлайн банковской картой РФ, через СБП или кошелёк ЮMoney через платёжный сервис <strong>ЮMoney / ЮKassa</strong>. Чек НПД формируется автоматически. Доступ к скачиванию автоматических PDF-наборов открывается сразу после подтверждения оплаты.</p>
           <h3>3. Реквизиты исполнителя</h3>
           <p>Самозанятый Грейсер Алексей Алексеевич • ИНН 701716149901 • Тел.: +7 (912) 080-41-50 • Email: gresseir@mail.ru</p>
         `
