@@ -1,0 +1,4233 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Мастерская Деда Мороза 2027 — Именное письмо, грамота, конверт и квест в PDF (249 / 499 / 2 499 ₽)</title>
+  <style>
+    :root {
+      --bg-page: #f7f4ef;
+      --bg-card: #ffffff;
+      --bg-subtle: #faf8f5;
+      --bg-muted: #f1ede6;
+      --text-main: #182032;
+      --text-secondary: #4b5563;
+      --text-muted: #6b7280;
+      --border-light: #e7e1d6;
+      --border-strong: #d4cab9;
+      --crimson: #9f1239;
+      --crimson-hover: #881337;
+      --crimson-soft: #fff1f2;
+      --crimson-border: #fecdd3;
+      --gold: #b45309;
+      --gold-soft: #fffbeb;
+      --gold-border: #fde68a;
+      --pine: #065f46;
+      --pine-hover: #047857;
+      --pine-soft: #ecfdf5;
+      --pine-border: #a7f3d0;
+      --shadow-xs: 0 1px 2px rgba(24, 32, 50, 0.05);
+      --shadow-sm: 0 6px 18px rgba(24, 32, 50, 0.06);
+      --shadow-md: 0 14px 30px -8px rgba(159, 18, 57, 0.22);
+      --shadow-modal: 0 24px 48px -12px rgba(15, 23, 42, 0.32);
+      --radius-lg: 14px;
+      --radius-xl: 20px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, textarea, select { font-family: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+    @media (min-width: 640px) { .container { padding: 0 24px; } }
+
+    /* ШАПКА */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-light);
+    }
+    .header-inner {
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 8px 0;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--crimson) 0%, #be123c 100%);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+    .brand-title { font-size: 16.5px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
+    .brand-sub { font-size: 11px; color: var(--text-muted); font-weight: 600; }
+    .header-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--pine-soft);
+      border: 1px solid var(--pine-border);
+      color: var(--pine);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 18px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+    @media (min-width: 960px) { .header-nav { display: flex; } }
+    .header-nav a:hover { color: var(--crimson); }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--gold-soft);
+      color: var(--gold);
+      border: 1px solid var(--gold-border);
+    }
+    .status-pill.paid {
+      background: var(--pine-soft);
+      color: var(--pine);
+      border-color: var(--pine-border);
+    }
+
+    /* HERO */
+    .hero {
+      background: radial-gradient(circle at top right, #fff1f2 0%, #ffffff 42%, var(--bg-page) 100%);
+      border-bottom: 1px solid var(--border-light);
+      padding: 26px 0 22px;
+      text-align: center;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 13px;
+      border-radius: 999px;
+      background: var(--crimson-soft);
+      border: 1px solid var(--crimson-border);
+      color: var(--crimson);
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .hero h1 {
+      margin: 0 auto;
+      max-width: 820px;
+      font-size: clamp(24px, 3.8vw, 38px);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.16;
+    }
+    .hero h1 span { color: var(--crimson); }
+    .hero p {
+      margin: 10px auto 0;
+      max-width: 700px;
+      font-size: 15px;
+      color: var(--text-secondary);
+    }
+
+    /* СЕТКА СТУДИИ */
+    .studio-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      padding: 26px 0 40px;
+      align-items: start;
+    }
+    @media (min-width: 1024px) {
+      .studio-grid { grid-template-columns: 0.94fr 1.06fr; gap: 28px; }
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+    .card-body { padding: 20px; }
+    @media (min-width: 640px) { .card-body { padding: 24px; } }
+    .divider { border: 0; border-top: 1px solid var(--border-light); margin: 20px 0; }
+    .section-title {
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-main);
+      margin: 0 0 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .section-hint { font-size: 11.5px; font-weight: 600; color: var(--crimson); text-transform: none; letter-spacing: 0; }
+
+    /* ФОРМА */
+    .form-grid { display: grid; grid-template-columns: 1fr; gap: 11px; }
+    @media (min-width: 520px) {
+      .form-grid { grid-template-columns: 1fr 1fr; }
+      .form-grid .span-2 { grid-column: span 2; }
+    }
+    .field-label { display: block; font-size: 12px; font-weight: 700; color: var(--text-secondary); margin-bottom: 4px; }
+    .field-hint { font-size: 11px; color: var(--text-muted); margin-top: 4px; line-height: 1.32; }
+    .field-input, .field-textarea, .field-select {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      font-size: 13.5px;
+      color: var(--text-main);
+      background: #ffffff;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .field-input:focus, .field-textarea:focus, .field-select:focus {
+      outline: none;
+      border-color: var(--crimson);
+      box-shadow: 0 0 0 3px rgba(159, 18, 57, 0.1);
+    }
+    .field-textarea { resize: vertical; min-height: 135px; line-height: 1.48; }
+    .gender-group {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5px;
+      background: var(--bg-muted);
+      padding: 4px;
+      border-radius: 11px;
+    }
+    .gender-btn {
+      border: none;
+      background: transparent;
+      padding: 8px 10px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .gender-btn.active { background: #ffffff; color: var(--crimson); box-shadow: var(--shadow-xs); }
+
+    /* ГАЛЕРЕИ ШАБЛОНОВ */
+    .theme-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    @media (min-width: 520px) { .theme-grid { grid-template-columns: repeat(3, 1fr); } }
+    .theme-card {
+      border: 2px solid var(--border-light);
+      border-radius: 14px;
+      padding: 6px;
+      background: var(--bg-subtle);
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.16s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .theme-card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+    .theme-card.active {
+      border-color: var(--crimson);
+      background: var(--crimson-soft);
+      box-shadow: 0 6px 16px rgba(159, 18, 57, 0.14);
+    }
+    .theme-thumb {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      border-radius: 9px;
+      overflow: hidden;
+      position: relative;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #e9e3d8;
+    }
+    .theme-thumb.landscape { aspect-ratio: 4 / 3; background: #ffffff; }
+    .theme-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .theme-thumb-fallback { font-size: 26px; }
+    .theme-badge {
+      position: absolute;
+      top: 5px;
+      left: 5px;
+      background: rgba(24, 32, 50, 0.78);
+      color: #fff;
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    .theme-card.active .theme-badge { background: var(--crimson); }
+    .theme-name { font-size: 11.5px; font-weight: 800; line-height: 1.2; }
+    .theme-sub { font-size: 10px; color: var(--text-muted); line-height: 1.15; }
+
+    /* ПРЕДПРОСМОТР */
+    .preview-tabs-bar {
+      padding: 12px 14px;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--border-light);
+    }
+    .doc-tabs {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 4px;
+      background: var(--bg-muted);
+      padding: 4px;
+      border-radius: 12px;
+    }
+    @media (min-width: 560px) { .doc-tabs { grid-template-columns: repeat(5, 1fr); } }
+    .doc-tab-btn {
+      border: none;
+      background: transparent;
+      padding: 8px 6px;
+      border-radius: 9px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .doc-tab-btn.active { background: #ffffff; color: var(--crimson); box-shadow: var(--shadow-xs); }
+    .preview-stage {
+      padding: 18px;
+      background: #e9e3d8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    #previewCanvas {
+      width: 100%;
+      max-width: 520px;
+      aspect-ratio: 210 / 297;
+      display: block;
+      background: #ffffff;
+      border-radius: 6px;
+      box-shadow: 0 14px 32px rgba(24, 32, 50, 0.22);
+    }
+    #previewCanvas.landscape {
+      max-width: 100%;
+      aspect-ratio: 297 / 210;
+    }
+    .preview-footer {
+      padding: 10px 18px;
+      background: var(--bg-subtle);
+      border-top: 1px solid var(--border-light);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* КНОПКИ */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 10px 16px;
+      border-radius: 11px;
+      font-size: 13px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      line-height: 1.2;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.65; cursor: not-allowed; }
+    .btn-crimson { background: linear-gradient(135deg, var(--crimson) 0%, #be123c 100%); color: #fff; box-shadow: var(--shadow-md); }
+    .btn-crimson:hover { background: var(--crimson-hover); }
+    .btn-gold { background: linear-gradient(135deg, #b45309 0%, #d97706 100%); color: #fff; box-shadow: 0 10px 24px -6px rgba(180, 83, 9, 0.38); }
+    .btn-gold:hover { background: #92400e; }
+    .btn-pine { background: var(--pine); color: #fff; }
+    .btn-pine:hover { background: var(--pine-hover); }
+    .btn-secondary { background: #fff; color: var(--text-main); border-color: var(--border-strong); }
+    .btn-secondary:hover { border-color: var(--crimson); color: var(--crimson); }
+    .btn-ghost { background: var(--bg-muted); color: var(--text-main); }
+    .btn-ghost:hover { background: #e4ddd1; }
+    .btn-vip-outline { background: rgba(255, 255, 255, 0.09); color: #fde68a; border-color: rgba(253, 230, 138, 0.42); }
+    .btn-vip-outline:hover { background: rgba(255, 255, 255, 0.18); color: #fff; }
+    .btn-sm { padding: 7px 11px; font-size: 12px; border-radius: 8px; }
+    .btn-full { width: 100%; padding: 13px 16px; font-size: 14px; }
+
+    /* ТАРИФЫ И ПРОМОКОД */
+    .right-stack { display: flex; flex-direction: column; gap: 18px; }
+    .promo-banner {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-xl);
+      padding: 14px 18px;
+      box-shadow: var(--shadow-xs);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .promo-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .promo-input {
+      flex: 1;
+      text-transform: uppercase;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+    .promo-status {
+      font-size: 12px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .promo-status.ok { color: var(--pine); }
+    .promo-status.err { color: var(--crimson); }
+    .promo-reset {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 11.5px;
+      text-decoration: underline;
+      cursor: pointer;
+      padding: 0;
+    }
+    .old-price {
+      text-decoration: line-through;
+      color: var(--text-muted);
+      font-size: 16px;
+      font-weight: 600;
+      margin-right: 6px;
+    }
+
+    .pricing-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 560px) { .pricing-grid { grid-template-columns: 1fr 1fr; } }
+    .tier-card {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-xl);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      box-shadow: var(--shadow-sm);
+    }
+    .tier-card.featured { border: 2px solid var(--crimson); box-shadow: var(--shadow-md); }
+    .tier-card.vip-card {
+      background: linear-gradient(135deg, #1b2234 0%, #2b1829 100%);
+      border: 2px solid #d97706;
+      color: #f8fafc;
+      padding: 20px;
+      box-shadow: 0 16px 34px -10px rgba(24, 32, 50, 0.35);
+    }
+    .vip-card .tier-name, .vip-card .tier-price { color: #ffffff; }
+    .vip-card .tier-price small { color: #fde68a; }
+    .vip-card .tier-list { color: #e2e8f0; }
+    .vip-card .check-icon { color: #fbbf24; }
+    .popular-tag, .vip-tag {
+      position: absolute;
+      top: -11px;
+      right: 16px;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .popular-tag { background: var(--crimson); color: #fff; }
+    .vip-tag { background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%); color: #182032; }
+    .tier-name { font-size: 15px; font-weight: 800; }
+    .tier-price { font-size: 28px; font-weight: 800; margin: 6px 0 12px; line-height: 1; }
+    .tier-price small { font-size: 12px; font-weight: 500; color: var(--text-muted); }
+    .tier-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+    .tier-list li { display: flex; align-items: flex-start; gap: 7px; }
+    .check-icon { color: var(--pine); font-weight: 800; flex-shrink: 0; }
+    .vip-actions { display: grid; grid-template-columns: 1fr; gap: 8px; }
+    @media (min-width: 520px) { .vip-actions { grid-template-columns: 1.35fr 0.85fr; } }
+
+    .unlocked-panel {
+      background: var(--pine-soft);
+      border: 2px solid #6ee7b7;
+      border-radius: var(--radius-xl);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* КАК РАСПЕЧАТАТЬ */
+    .how-section { padding: 36px 0 42px; border-top: 1px solid var(--border-light); }
+    .steps-grid { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 18px; }
+    @media (min-width: 768px) { .steps-grid { grid-template-columns: repeat(3, 1fr); } }
+    .step-card {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-xl);
+      padding: 20px;
+      box-shadow: var(--shadow-xs);
+    }
+    .step-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      background: var(--crimson-soft);
+      color: var(--crimson);
+      font-weight: 800;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+
+    /* ПОДВАЛ */
+    .site-footer {
+      background: #ffffff;
+      border-top: 1px solid var(--border-light);
+      padding: 36px 0 40px;
+      color: var(--text-secondary);
+      font-size: 13px;
+    }
+    .footer-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    @media (min-width: 768px) { .footer-grid { grid-template-columns: 1.2fr 1fr 1fr; gap: 32px; } }
+    .footer-heading { font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-main); margin-bottom: 10px; }
+    .footer-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 7px; }
+    .footer-link { color: var(--crimson); font-weight: 600; cursor: pointer; background: none; border: none; padding: 0; font-size: 13px; text-align: left; }
+    .footer-link:hover { text-decoration: underline; }
+    .pay-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .pay-badge { font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 7px; background: var(--bg-subtle); border: 1px solid var(--border-light); color: var(--text-main); }
+    .footer-bottom {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-light);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* МОДАЛКИ И ТОСТ */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(15, 23, 42, 0.62);
+      backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-card {
+      background: #ffffff;
+      border-radius: 22px;
+      width: 100%;
+      max-width: 470px;
+      box-shadow: var(--shadow-modal);
+      overflow: hidden;
+      border: 1px solid var(--border-light);
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .modal-card.legal-wide { max-width: 720px; }
+    .modal-header {
+      padding: 16px 20px;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .modal-body { padding: 20px; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; }
+    .legal-content { font-size: 13.5px; color: var(--text-secondary); line-height: 1.6; }
+    .legal-content h3 { margin: 14px 0 6px; font-size: 15px; color: var(--text-main); }
+    .legal-content p { margin: 0 0 10px; }
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 80;
+      background: #182032;
+      color: #ffffff;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: var(--shadow-modal);
+      max-width: 380px;
+      transform: translateY(120px);
+      opacity: 0;
+      transition: all 0.25s ease;
+    }
+    .toast.show { transform: translateY(0); opacity: 1; }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+
+  <!-- ШАПКА -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <div class="brand-icon">🎄</div>
+        <div>
+          <div class="brand-title">Мастерская Деда Мороза</div>
+          <div class="brand-sub">Именные новогодние PDF к 2027 году</div>
+        </div>
+      </a>
+      <div class="header-badge">✨ 6 бланков + 6 конвертов • Печать на любом A4 без сгибов</div>
+      <nav class="header-nav">
+        <a href="#studio">Конструктор</a>
+        <a href="#pricing">Тарифы</a>
+        <a href="#how">Как распечатать</a>
+        <a href="#contacts">Реквизиты и оферта</a>
+      </nav>
+      <div id="orderStatusPill" class="status-pill">Демо-просмотр</div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-eyebrow">🎅 Волшебный набор к Новому 2027 году за 2 минуты</div>
+      <h1>Именное письмо от Деда Мороза, <span>грамота, конверт и квест</span></h1>
+      <p>
+        Письмо и грамота с полями под обрез (174×246 мм) и большой конверт из 2 листов A4 — всё печатается на обычном домашнем принтере и складывается <strong>без единого сгиба</strong> письма и грамоты!
+      </p>
+    </div>
+  </section>
+
+  <!-- ОСНОВНОЙ КОНСТРУКТОР -->
+  <main id="studio" class="container studio-grid">
+
+    <!-- ЛЕВАЯ КОЛОНКА: ДАННЫЕ, БЛАНКИ И КОНВЕРТЫ -->
+    <div class="card">
+      <div class="card-body">
+        <div class="section-title">
+          <span>1. Расскажите о ребёнке</span>
+          <span class="section-hint">Обновляется на листе сразу</span>
+        </div>
+
+        <div class="form-grid">
+          <div>
+            <label class="field-label" for="childName">Имя ребёнка</label>
+            <input id="childName" type="text" class="field-input" value="Алиса" placeholder="Например: Артём" />
+            <div class="field-hint">В именительном падеже (кто?): «Алиса», «Артём»</div>
+          </div>
+          <div>
+            <label class="field-label">Пол ребёнка (для окончаний)</label>
+            <div class="gender-group">
+              <button type="button" class="gender-btn" data-gender="boy">Мальчик</button>
+              <button type="button" class="gender-btn active" data-gender="girl">Девочка</button>
+            </div>
+          </div>
+          <div>
+            <label class="field-label" for="childAge">Возраст (лет)</label>
+            <input id="childAge" type="number" min="2" max="15" class="field-input" value="6" />
+          </div>
+          <div>
+            <label class="field-label" for="letterTone">Стиль письма</label>
+            <select id="letterTone" class="field-select">
+              <option value="warm">Классический добрый</option>
+              <option value="magic">Сказочно-волшебный</option>
+              <option value="funny">Весёлый и озорной</option>
+            </select>
+          </div>
+          <div class="span-2">
+            <label class="field-label" for="childPraise">За что похвалить в 2026 году</label>
+            <input id="childPraise" type="text" class="field-input" value="научилась читать по слогам, помогала маме и красиво рисовала" />
+            <div class="field-hint">Как продолжение фразы «в этом году ты…»: например, «научилась читать и помогала маме»</div>
+          </div>
+          <div class="span-2">
+            <label class="field-label" for="childHobby">Любимые занятия / увлечения</label>
+            <input id="childHobby" type="text" class="field-input" value="собирать пазлы, танцевать и придумывать сказки" />
+            <div class="field-hint">Как продолжение «тебе очень нравится…»: например, «рисовать, танцевать» или «футбол и конструкторы»</div>
+          </div>
+          <div>
+            <label class="field-label" for="childPet">Питомец или друг (необязательно)</label>
+            <input id="childPet" type="text" class="field-input" value="кот Барсик" />
+            <div class="field-hint">В именительном падеже (кто?): «кот Барсик», «друг Максим»</div>
+          </div>
+          <div>
+            <label class="field-label" for="childGift">Заветная мечта / подарок</label>
+            <input id="childGift" type="text" class="field-input" value="волшебный набор для творчества" placeholder="Например: новый велосипед" />
+            <div class="field-hint">В именительном падеже (что?): «новый велосипед», «набор Лего»</div>
+          </div>
+          <div class="span-2">
+            <label class="field-label" for="childCity">Город (для штампа на конверте)</label>
+            <input id="childCity" type="text" class="field-input" value="г. Москва" placeholder="Например: г. Казань" />
+            <div class="field-hint">Как на почтовом конверте: «г. Москва», «г. Санкт-Петербург»</div>
+          </div>
+        </div>
+
+        <hr class="divider" />
+
+        <!-- 2. ГАЛЕРЕЯ БЛАНКОВ ПИСЬМА И ГРАМОТЫ -->
+        <div class="section-title">
+          <span>2. Выберите оформление бланка</span>
+          <span class="section-hint">6 акварельных стилей</span>
+        </div>
+        <div id="templateGallery" class="theme-grid"></div>
+
+        <hr class="divider" />
+
+        <!-- 3. ГАЛЕРЕЯ КОНВЕРТОВ -->
+        <div class="section-title">
+          <span>3. Выберите оформление конверта</span>
+          <span class="section-hint">6 иллюстраций • склейка 2×A4</span>
+        </div>
+        <div id="envelopeGallery" class="theme-grid"></div>
+
+        <hr class="divider" />
+
+        <!-- 4. РУЧНАЯ ПРАВКА ТЕКСТА ПИСЬМА -->
+        <div class="section-title">
+          <span>4. Текст письма (можно править вручную)</span>
+          <button id="regenTextBtn" type="button" class="btn btn-ghost btn-sm">↻ Обновить текст</button>
+        </div>
+        <textarea id="letterBodyEditor" class="field-textarea"></textarea>
+      </div>
+    </div>
+
+    <!-- ПРАВАЯ КОЛОНКА: ПРЕВЬЮ 5 ЛИСТОВ И 3 ТАРИФА -->
+    <div class="right-stack">
+      <div class="card">
+        <div class="preview-tabs-bar">
+          <div class="doc-tabs" role="tablist">
+            <button type="button" class="doc-tab-btn active" data-doc="letter">📜 Письмо</button>
+            <button type="button" class="doc-tab-btn" data-doc="diploma">🏅 Грамота</button>
+            <button type="button" class="doc-tab-btn" data-doc="envelopeFront">✉️ Конверт 1</button>
+            <button type="button" class="doc-tab-btn" data-doc="envelopeBack">✉️ Конверт 2</button>
+            <button type="button" class="doc-tab-btn" data-doc="quest">🎁 Квест</button>
+          </div>
+        </div>
+
+        <div class="preview-stage">
+          <canvas id="previewCanvas" width="1240" height="1754"></canvas>
+        </div>
+
+        <div class="preview-footer">
+          <span id="previewCaption">Лист 1 из 5: Именное письмо A4 с полями под обрез (174×246 мм)</span>
+          <button id="downloadDemoPdfBtn" type="button" class="btn btn-ghost btn-sm">
+            ⬇ Скачать демо-лист PDF (бесплатно)
+          </button>
+        </div>
+      </div>
+
+      <!-- Галочка переключения блока печати -->
+      <label class="print-toggle-label" style="display: inline-flex; align-items: center; gap: 8px; margin-top: 2px; cursor: pointer; font-size: 14px; font-weight: 600; color: #2b211a;">
+        <input type="checkbox" id="togglePrintHelper" style="width: 17px; height: 17px; accent-color: #b83227; cursor: pointer;" />
+        <span>Показать типографии рядом и памятку для печати</span>
+      </label>
+
+      <!-- Контейнер виджета (по умолчанию скрыт) -->
+      <div id="printHelperWrapper" style="display: none;">
+        <div class="print-helper" id="printHelper">
+          <style>
+            .print-helper {
+              --ph-bg: #fffdf9;
+              --ph-border: #e6d7c3;
+              --ph-accent: #b83227;
+              --ph-accent-hover: #96251c;
+              --ph-text: #2b211a;
+              --ph-muted: #6e5d52;
+              --ph-card: #f7efe4;
+              font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+              max-width: 640px;
+              margin: 8px auto;
+              padding: 20px 22px;
+              background: var(--ph-bg);
+              border: 1px solid var(--ph-border);
+              border-radius: 14px;
+              color: var(--ph-text);
+              box-sizing: border-box;
+              box-shadow: 0 6px 24px rgba(43, 33, 26, 0.06);
+            }
+            .print-helper * { box-sizing: border-box; }
+            .ph-header {
+              display: flex;
+              align-items: center;
+              justify-content: space-between;
+              gap: 12px;
+              flex-wrap: wrap;
+              margin-bottom: 10px;
+            }
+            .ph-title { margin: 0; font-size: 18px; font-weight: 700; line-height: 1.3; }
+            .ph-tabs {
+              display: inline-flex;
+              background: var(--ph-card);
+              padding: 3px;
+              border-radius: 9px;
+              border: 1px solid var(--ph-border);
+            }
+            .ph-tab {
+              border: none;
+              background: transparent;
+              color: var(--ph-muted);
+              font-size: 13px;
+              font-weight: 600;
+              padding: 6px 12px;
+              border-radius: 7px;
+              cursor: pointer;
+              transition: 0.15s ease;
+            }
+            .ph-tab.active {
+              background: #ffffff;
+              color: var(--ph-accent);
+              box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+            }
+            .ph-sub { margin: 0 0 16px; font-size: 14px; color: var(--ph-muted); line-height: 1.45; }
+            .ph-step { margin-bottom: 16px; }
+            .ph-step:last-child { margin-bottom: 0; }
+            .ph-label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 7px; }
+            .ph-map-row { display: flex; gap: 8px; flex-wrap: wrap; }
+            .ph-input {
+              flex: 1 1 190px;
+              padding: 9px 12px;
+              font-size: 14px;
+              border: 1px solid var(--ph-border);
+              border-radius: 9px;
+              background: #ffffff;
+              color: var(--ph-text);
+              outline: none;
+            }
+            .ph-input:focus { border-color: var(--ph-accent); }
+            .ph-btn-map {
+              display: inline-flex;
+              align-items: center;
+              justify-content: center;
+              gap: 6px;
+              padding: 9px 14px;
+              font-size: 13px;
+              font-weight: 600;
+              text-decoration: none;
+              border-radius: 9px;
+              border: 1px solid var(--ph-border);
+              background: #ffffff;
+              color: var(--ph-text);
+              transition: 0.15s ease;
+              white-space: nowrap;
+            }
+            .ph-btn-map:hover { border-color: var(--ph-accent); color: var(--ph-accent); }
+            .ph-dot-2gis { width: 8px; height: 8px; border-radius: 50%; background: #42b72a; display: inline-block; }
+            .ph-dot-ya { width: 8px; height: 8px; border-radius: 50%; background: #fc3f1d; display: inline-block; }
+            .ph-tz-box {
+              position: relative;
+              background: var(--ph-card);
+              border: 1px dashed #cbb69c;
+              border-radius: 10px;
+              padding: 12px 14px;
+              font-size: 13.5px;
+              line-height: 1.5;
+              white-space: pre-line;
+              margin-bottom: 10px;
+            }
+            .ph-btn-copy {
+              width: 100%;
+              padding: 10px 16px;
+              font-size: 14px;
+              font-weight: 600;
+              color: #ffffff;
+              background: var(--ph-accent);
+              border: none;
+              border-radius: 9px;
+              cursor: pointer;
+              transition: background 0.15s ease;
+            }
+            .ph-btn-copy:hover { background: var(--ph-accent-hover); }
+            .ph-btn-copy.copied { background: #2e7d32; }
+          </style>
+
+          <div class="ph-header">
+            <h3 class="ph-title">Где и как красиво распечатать</h3>
+            <div class="ph-tabs" role="tablist">
+              <button type="button" class="ph-tab active" data-mode="letter">Письмо и грамота</button>
+              <button type="button" class="ph-tab" data-mode="calendar">Календарь 2027</button>
+            </div>
+          </div>
+
+          <p class="ph-sub">
+            Если дома нет цветного принтера, отправьте PDF в любой ближайший копицентр — печать займёт 5 минут и будет выглядеть как из типографии.
+          </p>
+
+          <div class="ph-step">
+            <label class="ph-label" for="phCityInput">1. Найдите ближайший копицентр (город указывать необязательно):</label>
+            <div class="ph-map-row">
+              <input
+                type="text"
+                id="phCityInput"
+                class="ph-input"
+                placeholder="Ваш город (или оставьте пустым)"
+                autocomplete="address-level2"
+              />
+              <a id="phLink2gis" class="ph-btn-map" href="#" target="_blank" rel="noopener">
+                <span class="ph-dot-2gis"></span> Открыть в 2ГИС
+              </a>
+              <a id="phLinkYa" class="ph-btn-map" href="#" target="_blank" rel="noopener">
+                <span class="ph-dot-ya"></span> Яндекс Карты
+              </a>
+            </div>
+          </div>
+
+          <div class="ph-step">
+            <span class="ph-label">2. Скопируйте готовое сообщение и отправьте его в чат копицентра вместе с PDF:</span>
+            <div class="ph-tz-box" id="phTzText"></div>
+            <button type="button" class="ph-btn-copy" id="phCopyBtn">Скопировать текст для копицентра</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- БЛОК РАЗБЛОКИРОВАННЫХ PDF ПОСЛЕ ОПЛАТЫ -->
+      <div id="unlockedDownloadsCard" class="unlocked-panel hidden">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+          <div>
+            <div style="font-size:12px;font-weight:800;color:var(--pine);text-transform:uppercase;">Заказ оплачен ✓</div>
+            <div id="unlockedTierTitle" style="font-size:17px;font-weight:800;">Полный набор 4 в 1 активен</div>
+          </div>
+          <span id="orderIdBadge" style="font-size:11px;font-family:monospace;background:#fff;padding:4px 8px;border-radius:7px;border:1px solid var(--pine-border);">ГОТОВО</span>
+        </div>
+
+        <button id="dlFullPdfBtn" type="button" class="btn btn-pine btn-full">
+          ⬇ Скачать весь набор одним PDF (без водяного знака)
+        </button>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+          <button id="dlLetterOnlyBtn" type="button" class="btn btn-secondary btn-sm">📜 Письмо PDF</button>
+          <button id="dlEnvelopeOnlyBtn" type="button" class="btn btn-secondary btn-sm">✉️ Конверт (2×A4) PDF</button>
+          <button id="dlDiplomaOnlyBtn" type="button" class="btn btn-secondary btn-sm hidden">🏅 Грамота PDF</button>
+          <button id="dlQuestOnlyBtn" type="button" class="btn btn-secondary btn-sm hidden">🎁 Квест PDF</button>
+        </div>
+      </div>
+
+      <!-- ТАРИФЫ 249 ₽ / 499 ₽ (АВТО) + 2 499 ₽ (РУЧНОЙ VIP) -->
+      <div id="pricing" style="display:flex;flex-direction:column;gap:14px;">
+
+        <!-- ПОЛЕ ВВОДА ПРОМОКОДА -->
+        <div class="promo-banner">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+            <span style="font-size:13px;font-weight:800;">🎟 Есть промокод на скидку?</span>
+            <span style="font-size:11.5px;color:var(--text-muted);">На готовые PDF-наборы</span>
+          </div>
+          <div class="promo-row">
+            <input id="promoInput" type="text" class="field-input promo-input" placeholder="Введите промокод" autocomplete="off" />
+            <button id="applyPromoBtn" type="button" class="btn btn-secondary">Применить</button>
+          </div>
+          <div id="promoStatusMsg" class="promo-status hidden">
+            <span id="promoStatusText"></span>
+            <button id="clearPromoBtn" type="button" class="promo-reset hidden">Сбросить</button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Тариф 1: 249 ₽ -->
+          <div class="tier-card">
+            <div>
+              <div class="tier-name">Тариф «Письмо + Конверт»</div>
+              <div class="tier-price" id="priceDisplay249">249 ₽ <small>разово</small></div>
+              <ul class="tier-list">
+                <li><span class="check-icon">✓</span><span>Именное письмо A4 с полями под обрез (174×246 мм)</span></li>
+                <li><span class="check-icon">✓</span><span>Большой конверт из 2×A4 — письмо входит без сгиба</span></li>
+                <li><span class="check-icon">✓</span><span>Мгновенное скачивание PDF (3 листа) после оплаты</span></li>
+              </ul>
+            </div>
+            <button type="button" id="buyBtn249" class="btn btn-secondary btn-full buy-tariff-btn" data-tariff="249">
+              Купить за 249 ₽
+            </button>
+          </div>
+
+          <!-- Тариф 2: 499 ₽ -->
+          <div class="tier-card featured">
+            <span class="popular-tag">Выбор родителей</span>
+            <div>
+              <div class="tier-name">Набор «Волшебный 4 в 1»</div>
+              <div class="tier-price" id="priceDisplay499">499 ₽ <small>разово</small></div>
+              <ul class="tier-list">
+                <li><span class="check-icon">✓</span><span><strong>Письмо + Большой конверт 2×A4</strong> (без сгибов)</span></li>
+                <li><span class="check-icon">✓</span><span><strong>Похвальная грамота 2027</strong> (174×246 мм, без сгиба)</span></li>
+                <li><span class="check-icon">✓</span><span><strong>Квест из 5 загадок</strong> для поиска подарка</span></li>
+                <li><span class="check-icon">✓</span><span>Единый PDF (5 листов A4) сразу после оплаты</span></li>
+              </ul>
+            </div>
+            <button type="button" id="buyBtn499" class="btn btn-crimson btn-full buy-tariff-btn" data-tariff="499">
+              Купить набор за 499 ₽
+            </button>
+          </div>
+        </div>
+
+        <!-- Тариф 3: 2 499 ₽ (Ручная работа — без скидки) -->
+        <div class="tier-card vip-card">
+          <span class="vip-tag">✨ Ручная работа дизайнера</span>
+          <div>
+            <div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;">
+              <div class="tier-name" style="font-size:17px;">Индивидуальное оформление VIP</div>
+              <div class="tier-price" style="margin:0;">2 499 ₽ <small>ручная сборка</small></div>
+            </div>
+            <p style="margin:8px 0 12px;font-size:12.5px;color:#cbd5e1;">
+              Создаётся полностью вручную под вашего ребёнка — без шаблонных заготовок. Идеально, если хочется настоящее маленькое чудо.
+            </p>
+            <ul class="tier-list" style="margin-bottom:14px;">
+              <li><span class="check-icon">★</span><span>Авторский сюжет письма с личными деталями, любимыми героями и семейными историями</span></li>
+              <li><span class="check-icon">★</span><span>Индивидуальная иллюстрация бланка, конверта и грамоты (можно стилизовать по фото ребёнка)</span></li>
+              <li><span class="check-icon">★</span><span>Персональный новогодний квест с привязкой к комнатам вашей квартиры</span></li>
+              <li><span class="check-icon">★</span><span>Личное согласование макета и правки в Telegram • Готовность за 24–48 часов</span></li>
+            </ul>
+          </div>
+          <div class="vip-actions">
+            <button id="openVipOrderBtn" type="button" class="btn btn-gold btn-full">
+              Оставить заявку на VIP
+            </button>
+            <button id="openVipExampleBtn" type="button" class="btn btn-vip-outline btn-full">
+              👁 Пример работы
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- КАК РАСПЕЧАТАТЬ -->
+  <section id="how" class="how-section">
+    <div class="container">
+      <h2 style="margin:0;font-size:22px;font-weight:800;">Как распечатать и собрать набор без сгибов за 5 минут</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <div style="font-weight:800;margin-bottom:6px;">Распечатайте PDF на обычном A4 (100% масштаб)</div>
+          <div style="font-size:13.5px;color:var(--text-secondary);">Все листы уже имеют безопасные поля 8 мм — подойдёт любой домашний принтер (не нужна печать «без полей»). Для письма и грамоты отлично подходит бумага 120–160 г/м².</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <div style="font-weight:800;margin-bottom:6px;">Обрежьте письмо, грамоту и 1 край у оборота</div>
+          <div style="font-size:13.5px;color:var(--text-secondary);">Срежьте белые поля у Письма и Грамоты по меткам реза (получится аккуратный формат 174×246 мм без белых рамок), а у «Конверта 2» срежьте левую полосу 3 см.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <div style="font-weight:800;margin-bottom:6px;">Склейте 2 листа конверта по 3 краям</div>
+          <div style="font-size:13.5px;color:var(--text-secondary);">Промажьте 3 края полоской клея 1 см (или тонким двусторонним скотчем), соедините оба листа рисунком наружу, вложите письмо с грамотой плоско и загните клапан назад!</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОДВАЛ С РЕКВИЗИТАМИ -->
+  <footer id="contacts" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-heading">Мастерская Деда Мороза</div>
+          <p style="margin:0;line-height:1.55;">
+            Онлайн-конструктор именных новогодних писем, похвальных грамот, больших конвертов из 2 листов A4 и квестов в PDF для самостоятельной печати. Автоматическая выдача сразу после оплаты.
+          </p>
+          <div class="pay-badges">
+            <span class="pay-badge">МИР</span>
+            <span class="pay-badge">Visa</span>
+            <span class="pay-badge">Mastercard</span>
+            <span class="pay-badge">СБП QR</span>
+            <span class="pay-badge">ЮMoney</span>
+            <span class="pay-badge">SberPay</span>
+            <span class="pay-badge">T-Pay</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-heading">Реквизиты исполнителя</div>
+          <ul class="footer-list">
+            <li><strong>Статус:</strong> Самозанятый (плательщик НПД)</li>
+            <li><strong>ФИО:</strong> Грейсер Алексей Алексеевич</li>
+            <li><strong>ИНН:</strong> 701716149901</li>
+            <li><strong>Сайт:</strong> <a href="https://ny.gresseir.ru" style="color:var(--crimson);font-weight:600;">ny.gresseir.ru</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Контакты и документы</div>
+          <ul class="footer-list">
+            <li><strong>Телефон:</strong> <a href="tel:+79120804150" style="color:var(--text-main);font-weight:700;">+7 (912) 080-41-50</a></li>
+            <li><strong>Email:</strong> <a href="mailto:gresseir@mail.ru" style="color:var(--crimson);font-weight:700;">gresseir@mail.ru</a></li>
+            <li><button type="button" class="footer-link" data-legal="offer">Договор публичной оферты</button></li>
+            <li><button type="button" class="footer-link" data-legal="privacy">Политика конфиденциальности</button></li>
+            <li><button type="button" class="footer-link" data-legal="refund">Условия оплаты и возврата</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026–2027 Мастерская Деда Мороза (ny.gresseir.ru) — Грейсер Алексей Алексеевич, ИНН 701716149901</span>
+        <span>Оплата картой РФ / СБП и чеки НПД</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- МОДАЛКА ОПЛАТЫ -->
+  <div id="paymentModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <strong style="font-size:15px;">Оплата заказа</strong>
+        <button id="closePayModalBtn" type="button" class="btn btn-ghost btn-sm">✕</button>
+      </div>
+      <div class="modal-body">
+        <div style="background:var(--crimson-soft);border:1px solid var(--crimson-border);border-radius:14px;padding:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;">
+          <div>
+            <div style="font-size:12px;color:var(--text-secondary);font-weight:600;">Выбранный тариф:</div>
+            <div id="modalTariffName" style="font-size:15px;font-weight:800;">Набор «Волшебный 4 в 1»</div>
+            <div id="modalPromoBadge" class="hidden" style="font-size:11.5px;font-weight:700;color:var(--pine);margin-top:3px;"></div>
+          </div>
+          <div id="modalTariffPrice" style="font-size:24px;font-weight:800;color:var(--crimson);white-space:nowrap;">499 ₽</div>
+        </div>
+
+        <!-- Быстрый ввод промокода прямо в окне оплаты -->
+        <div>
+          <label class="field-label" for="modalPromoInput">Промокод (если не ввели ранее)</label>
+          <div class="promo-row">
+            <input id="modalPromoInput" type="text" class="field-input promo-input" placeholder="Например: YOUTUBE50" autocomplete="off" />
+            <button id="modalApplyPromoBtn" type="button" class="btn btn-secondary btn-sm">Применить</button>
+          </div>
+        </div>
+
+        <div style="border:1px solid var(--border-light);border-radius:14px;padding:12px 14px;background:var(--bg-subtle);font-size:12.5px;color:var(--text-secondary);">
+          <strong>СБП, Карта РФ (МИР/Visa/MC), ЮMoney, SberPay</strong><br />
+          После оплаты вы сразу вернётесь на страницу и сможете скачать PDF без водяного знака.
+        </div>
+
+        <div>
+          <button id="proceedPayBtn" type="button" class="btn btn-crimson btn-full">
+            Перейти к оплате →
+          </button>
+          <div style="font-size:11px;color:var(--text-muted);text-align:center;margin-top:8px;">
+            Нажимая кнопку, вы принимаете
+            <button type="button" class="footer-link" style="font-size:11px;" data-legal="offer">Публичную оферту</button>
+            и
+            <button type="button" class="footer-link" style="font-size:11px;" data-legal="privacy">Политику конфиденциальности</button>.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- МОДАЛКА ЗАЯВКИ НА VIP (2 499 ₽) -->
+  <div id="vipOrderModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <strong style="font-size:15px;">✨ Заявка на индивидуальное оформление (2 499 ₽)</strong>
+        <button id="closeVipModalBtn" type="button" class="btn btn-ghost btn-sm">✕</button>
+      </div>
+      <div class="modal-body">
+        <div style="font-size:13px;color:var(--text-secondary);background:var(--gold-soft);border:1px solid var(--gold-border);border-radius:12px;padding:11px 13px;">
+          Расскажите о пожеланиях — дизайнер свяжется с вами в течение 1–2 часов, обсудит сюжет и иллюстрации, и только после согласования вы оплатите заказ.
+        </div>
+        <div>
+          <label class="field-label" for="vipParentName">Ваше имя</label>
+          <input id="vipParentName" type="text" class="field-input" placeholder="Например: Анна" />
+        </div>
+        <div>
+          <label class="field-label" for="vipContact">Telegram или телефон для связи</label>
+          <input id="vipContact" type="text" class="field-input" placeholder="@username или +7 (999) 000-00-00" />
+        </div>
+        <div>
+          <label class="field-label" for="vipWishes">Пожелания к сюжету, оформлению и срокам</label>
+          <textarea id="vipWishes" class="field-textarea" style="min-height:95px;" placeholder="Любимые герои ребёнка, пожелания к стилю иллюстраций, нужно ли стилизовать по фото..."></textarea>
+        </div>
+        <button id="submitVipOrderBtn" type="button" class="btn btn-gold btn-full">
+          Отправить заявку мастеру
+        </button>
+        <div style="font-size:11.5px;color:var(--text-muted);text-align:center;">
+          Или напишите напрямую: <a href="mailto:gresseir@mail.ru" style="color:var(--crimson);font-weight:700;">gresseir@mail.ru</a> • <a href="tel:+79120804150" style="font-weight:700;">+7 (912) 080-41-50</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- МОДАЛКА ПРИМЕРА VIP -->
+  <div id="vipExampleModal" class="modal-backdrop hidden">
+    <div class="modal-card legal-wide">
+      <div class="modal-header">
+        <strong style="font-size:15px;">Пример индивидуального оформления (VIP • 2 499 ₽)</strong>
+        <button id="closeVipExampleBtn" type="button" class="btn btn-ghost btn-sm">✕</button>
+      </div>
+      <div class="modal-body">
+        <div style="background:var(--bg-subtle);border:2px dashed var(--border-strong);border-radius:16px;padding:28px 20px;text-align:center;">
+          <div style="font-size:34px;margin-bottom:8px;">🎨📜✨</div>
+          <div style="font-size:16px;font-weight:800;margin-bottom:6px;">Галерея готового VIP-набора скоро появится здесь</div>
+          <p style="margin:0 auto 14px;max-width:480px;font-size:13.5px;color:var(--text-secondary);">
+            В индивидуальный набор входят: авторское письмо с уникальным сюжетом, персональные иллюстрации (в том числе по фото ребёнка), именной конверт, похвальная грамота и домашний квест под планировку вашей квартиры.
+          </p>
+          <button id="vipExampleToOrderBtn" type="button" class="btn btn-gold">
+            Запросить примеры и обсудить заказ
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- МОДАЛКА ПРАВОВЫХ ДОКУМЕНТОВ -->
+  <div id="legalModal" class="modal-backdrop hidden">
+    <div class="modal-card legal-wide">
+      <div class="modal-header">
+        <strong id="legalModalTitle" style="font-size:15px;">Договор публичной оферты</strong>
+        <button id="closeLegalModalBtn" type="button" class="btn btn-ghost btn-sm">✕</button>
+      </div>
+      <div class="modal-body">
+        <div id="legalModalBody" class="legal-content"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast">Готово</div>
+
+  <script>
+    const DRAFT_KEY = "ny_gresseir_draft_v3";
+
+    // =========================================================================
+    // НАСТРОЙКА ПРОМОКОДОВ И ПЛАТЁЖНЫХ ССЫЛОК (БЕЗ БЭКЕНДА)
+    // =========================================================================
+    // 1. Укажите ваше кодовое слово (в ВЕРХНЕМ регистре) и размер скидки в %
+    const PROMO_CODES = {
+      YOUTUBE50: 50
+    };
+
+    // 2. Вставьте 4 платёжные ссылки из ЮKassa / Продамуса / Робокассы:
+    // В настройках каждой ссылки укажите адрес возврата после оплаты (Success URL):
+    // - для тарифа 249 ₽ (и 125 ₽ по промокоду): https://ny.gresseir.ru/?unlock=249
+    // - для тарифа 499 ₽ (и 250 ₽ по промокоду): https://ny.gresseir.ru/?unlock=499
+    const PAYMENT_LINKS = {
+      249: {
+        full: "",     // Ссылка на оплату 249 ₽ (например: "https://yookassa.ru/my/i/...")
+        discount: ""  // Ссылка на оплату 125 ₽ со скидкой 50%
+      },
+      499: {
+        full: "",     // Ссылка на оплату 499 ₽
+        discount: ""  // Ссылка на оплату 250 ₽ со скидкой 50%
+      }
+    };
+    // =========================================================================
+
+    const PAGE_W = 1240;
+    const PAGE_H = 1754;
+    const LAND_W = 1754;
+    const LAND_H = 1240;
+    const SAFE_PRINT_PX = 48;
+
+    const TRIM_SCALE = 1452 / PAGE_H;
+    const TRIM_W = Math.round(PAGE_W * TRIM_SCALE);
+    const TRIM_H = 1452;
+    const TRIM_X = Math.round((PAGE_W - TRIM_W) / 2);
+    const TRIM_Y = Math.round((PAGE_H - TRIM_H) / 2);
+
+    const LETTER_TEMPLATES = [
+      {
+        id: "soviet",
+        name: "Советская открытка",
+        sub: "Снегири и рябина",
+        badge: "Хит",
+        icon: "🐦",
+        accent: "#9f1239",
+        ink: "#231c18",
+        paperFallback: "#f7ecd7",
+        frameFallback: "#9f1239",
+        safe: { x: 335, y: 495, w: 605, h: 775, titleSize: 40, subSize: 16, sealX: 770, sealY: 1355, signX: 345, signY: 1350 }
+      },
+      {
+        id: "winter-blue",
+        name: "Зимняя сказка",
+        sub: "Синий и золото",
+        badge: "Премиум",
+        icon: "❄️",
+        accent: "#102a5c",
+        ink: "#172033",
+        paperFallback: "#f8fbff",
+        frameFallback: "#102a5c",
+        safe: { x: 215, y: 270, w: 810, h: 1120, titleSize: 56, subSize: 21, sealX: 920, sealY: 1475, signX: 235, signY: 1470 }
+      },
+      {
+        id: "forest-kids",
+        name: "Лесные зверята",
+        sub: "Малышам 2–6 лет",
+        badge: "Малышам",
+        icon: "🦊",
+        accent: "#0f5132",
+        ink: "#1f2937",
+        paperFallback: "#faf8f1",
+        frameFallback: "#0f5132",
+        safe: { x: 185, y: 190, w: 870, h: 970, titleSize: 54, subSize: 20, sealX: 930, sealY: 1235, signX: 205, signY: 1230 }
+      },
+      {
+        id: "express-boy",
+        name: "Волшебный экспресс",
+        sub: "Паровоз и Щелкунчик",
+        badge: "Мальчику",
+        icon: "🚂",
+        accent: "#991b1b",
+        ink: "#241b16",
+        paperFallback: "#f7eedc",
+        frameFallback: "#991b1b",
+        safe: { x: 245, y: 315, w: 750, h: 830, titleSize: 50, subSize: 20, sealX: 880, sealY: 1205, signX: 265, signY: 1200 }
+      },
+      {
+        id: "crystal-girl",
+        name: "Хрустальная сказка",
+        sub: "Снежинки и огоньки",
+        badge: "Девочке",
+        icon: "✨",
+        accent: "#5b21b6",
+        ink: "#1e293b",
+        paperFallback: "#f9f7ff",
+        frameFallback: "#6d28d9",
+        safe: { x: 255, y: 310, w: 730, h: 960, titleSize: 50, subSize: 20, sealX: 875, sealY: 1365, signX: 275, signY: 1360 }
+      },
+      {
+        id: "parchment",
+        name: "Королевский пергамент",
+        sub: "Золото и бархат",
+        badge: "Грамота",
+        icon: "📜",
+        accent: "#881337",
+        ink: "#261c15",
+        paperFallback: "#f5e7cb",
+        frameFallback: "#b45309",
+        safe: { x: 240, y: 310, w: 760, h: 1020, titleSize: 52, subSize: 20, sealX: 885, sealY: 1415, signX: 260, signY: 1410 }
+      }
+    ];
+
+    const ENVELOPE_TEMPLATES = [
+      { id: "env-retro", name: "Советская классика", sub: "Красная шуба и снегирь", badge: "Хит", icon: "🎅", bg: "#fbf7ef", accent: "#9f1239" },
+      { id: "env-retro2", name: "Зимний фонарик", sub: "Синяя шуба • акварель", badge: "Нежный", icon: "🏮", bg: "#f9f8f6", accent: "#1e3a8a" },
+      { id: "env-fairytale", name: "Русская сказка", sub: "Красная шуба и посох", badge: "Сказка", icon: "❄️", bg: "#fcfcfc", accent: "#9f1239" },
+      { id: "env-fairytale2", name: "Подарок от Деда", sub: "Синяя шуба и подарок", badge: "Яркий", icon: "🎁", bg: "#fffcf7", accent: "#1d4ed8" },
+      { id: "env-3d-classic", name: "3D с фонариком", sub: "Красная шуба • 3D", badge: "3D-хит", icon: "✨", bg: "#f8f9fa", accent: "#991b1b" },
+      { id: "env-3d-classic2", name: "Синяя 3D-сказка", sub: "Синяя шуба • 3D", badge: "Новый", icon: "👑", bg: "#ffffff", accent: "#1e40af" }
+    ];
+
+    const loadedImages = {};
+
+    function loadAssetWithFallback(key, basePath, onDone) {
+      const exts = [".png", ".jpg", ".webp"];
+      let idx = 0;
+      const tryNext = () => {
+        if (idx >= exts.length) {
+          loadedImages[key] = null;
+          onDone && onDone(null, null);
+          return;
+        }
+        const url = basePath + exts[idx++];
+        const img = new Image();
+        img.onload = () => {
+          loadedImages[key] = img;
+          onDone && onDone(img, url);
+        };
+        img.onerror = tryNext;
+        img.src = url;
+      };
+      tryNext();
+    }
+
+    const state = {
+      name: "Алиса",
+      gender: "girl",
+      age: 6,
+      tone: "warm",
+      praise: "научилась читать по слогам, помогала маме и красиво рисовала",
+      hobby: "собирать пазлы, танцевать и придумывать сказки",
+      pet: "кот Барсик",
+      gift: "волшебный набор для творчества",
+      city: "г. Москва",
+      templateId: "soviet",
+      envelopeId: "env-retro",
+      activeDoc: "letter",
+      letterText: "",
+      manualTextEdited: false,
+      paidTariff: null,
+      selectedModalTariff: 499,
+      promoCode: "",
+      promoDiscount: 0
+    };
+
+    const previewCanvas = document.getElementById("previewCanvas");
+    const pCtx = previewCanvas.getContext("2d");
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 3600);
+    }
+
+    // РАСЧЁТ ЦЕН И ПРОМОКОДОВ (ТОЛЬКО НА ТАРИФЫ 249 И 499 ₽, VIP БЕЗ СКИДКИ)
+    function calcFinalPrice(basePrice) {
+      if (basePrice === 2499) return 2499;
+      if (!state.promoDiscount || state.promoDiscount <= 0) return basePrice;
+      return Math.max(1, Math.round(basePrice * (1 - state.promoDiscount / 100)));
+    }
+
+    function formatRub(amount) {
+      return amount.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " ₽";
+    }
+
+    function updatePricingUI() {
+      const hasDiscount = state.promoDiscount > 0;
+      const p249 = calcFinalPrice(249);
+      const p499 = calcFinalPrice(499);
+
+      document.getElementById("priceDisplay249").innerHTML = hasDiscount
+        ? `<span class="old-price">249 ₽</span>${formatRub(p249)} <small>−${state.promoDiscount}%</small>`
+        : `249 ₽ <small>разово</small>`;
+
+      document.getElementById("priceDisplay499").innerHTML = hasDiscount
+        ? `<span class="old-price">499 ₽</span>${formatRub(p499)} <small>−${state.promoDiscount}%</small>`
+        : `499 ₽ <small>разово</small>`;
+
+      document.getElementById("buyBtn249").textContent = `Купить за ${formatRub(p249)}`;
+      document.getElementById("buyBtn499").textContent = `Купить набор за ${formatRub(p499)}`;
+
+      const modalPrice = calcFinalPrice(state.selectedModalTariff);
+      document.getElementById("modalTariffPrice").innerHTML = hasDiscount
+        ? `<span class="old-price" style="font-size:15px;">${formatRub(state.selectedModalTariff)}</span>${formatRub(modalPrice)}`
+        : formatRub(modalPrice);
+
+      const modalBadge = document.getElementById("modalPromoBadge");
+      if (hasDiscount) {
+        modalBadge.textContent = `✓ Промокод ${state.promoCode} (−${state.promoDiscount}%) применён`;
+        modalBadge.classList.remove("hidden");
+      } else {
+        modalBadge.classList.add("hidden");
+      }
+    }
+
+    function applyPromoCode(rawCode, silent = false) {
+      const code = String(rawCode || "").trim().toUpperCase();
+      const statusBox = document.getElementById("promoStatusMsg");
+      const statusText = document.getElementById("promoStatusText");
+      const clearBtn = document.getElementById("clearPromoBtn");
+
+      document.getElementById("promoInput").value = code;
+      document.getElementById("modalPromoInput").value = code;
+
+      if (!code) {
+        state.promoCode = "";
+        state.promoDiscount = 0;
+        statusBox.classList.add("hidden");
+        clearBtn.classList.add("hidden");
+        updatePricingUI();
+        return false;
+      }
+
+      const discount = PROMO_CODES[code];
+      if (discount) {
+        state.promoCode = code;
+        state.promoDiscount = discount;
+        statusBox.className = "promo-status ok";
+        statusText.textContent = `✓ Промокод ${code} активирован: скидка ${discount}%`;
+        clearBtn.classList.remove("hidden");
+        updatePricingUI();
+        if (!silent) showToast(`Промокод ${code} применён — скидка ${discount}%!`);
+        return true;
+      } else {
+        state.promoCode = "";
+        state.promoDiscount = 0;
+        statusBox.className = "promo-status err";
+        statusText.textContent = "Промокод не найден или срок его действия истёк";
+        clearBtn.classList.add("hidden");
+        updatePricingUI();
+        if (!silent) showToast("Неверный промокод.");
+        return false;
+      }
+    }
+
+    document.getElementById("applyPromoBtn").addEventListener("click", () => {
+      applyPromoCode(document.getElementById("promoInput").value);
+    });
+    document.getElementById("promoInput").addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        applyPromoCode(e.target.value);
+      }
+    });
+    document.getElementById("modalApplyPromoBtn").addEventListener("click", () => {
+      applyPromoCode(document.getElementById("modalPromoInput").value);
+    });
+    document.getElementById("modalPromoInput").addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        applyPromoCode(e.target.value);
+      }
+    });
+    document.getElementById("clearPromoBtn").addEventListener("click", () => {
+      applyPromoCode("", true);
+      showToast("Промокод сброшен.");
+    });
+
+    function getAgeWord(age) {
+      const n = Math.abs(Number(age)) % 100;
+      const n1 = n % 10;
+      if (n > 10 && n < 20) return "лет";
+      if (n1 > 1 && n1 < 5) return "года";
+      if (n1 === 1) return "год";
+      return "лет";
+    }
+
+    function buildDefaultLetterText() {
+      const name = state.name.trim() || "Дружок";
+      const isBoy = state.gender === "boy";
+      const age = Number(state.age) || 6;
+      const praise = state.praise.trim() || (isBoy ? "был добрым, смелым и старательным" : "была доброй, умной и старательной");
+      const hobby = state.hobby.trim() || "узнавать новое и творить чудеса";
+      const pet = state.pet.trim();
+      const gift = state.gift.trim() || "самый чудесный подарок";
+
+      const greet = isBoy ? `Здравствуй, дорогой ${name}!` : `Здравствуй, дорогая ${name}!`;
+      const grown = isBoy
+        ? `Тебе уже ${age} ${getAgeWord(age)} — ты стал совсем взрослым и самостоятельным!`
+        : `Тебе уже ${age} ${getAgeWord(age)} — ты стала совсем взрослой и самостоятельной!`;
+
+      let intro = "Пишет тебе Дедушка Мороз из заснеженного Великого Устюга. В моём тереме сейчас кружат пушистые снежинки, Снегурочка заваривает душистый чай, а я перелистываю Большую Книгу Добрых Дел за 2026 год.";
+      if (state.tone === "magic") {
+        intro = "Шлю тебе тёплый привет прямо из хрустального терема в Великом Устюге! Мои волшебные часы уже отсчитывают дни до 2027 года, а звёздное зеркало рассказало мне много чудесного о тебе.";
+      } else if (state.tone === "funny") {
+        intro = "Ого-го, привет из морозного Великого Устюга! Мои снеговики чуть не рассыпали мешок со снежками, пока несли мне новости про тебя — говорят, в 2026 году ты просто молодец!";
+      }
+
+      const petLine = pet
+        ? ` Передавай большой морозный привет, когда рядом будет ${pet} — я уверен, вы отличная команда!`
+        : "";
+
+      return [
+        greet,
+        intro,
+        `${grown} Я особенно горжусь тем, что в этом году ты ${praise}. Поверь, в моей волшебной записной книжке твои успехи стоят на самой почётной странице!`,
+        `А ещё мои лесные друзья рассказали по секрету, что тебе очень нравится ${hobby}. Обязательно продолжай заниматься любимым делом в новом году — у тебя настоящий талант!${petLine}`,
+        `Я уже слышал, что твоя заветная мечта — ${gift}, и шепнул помощникам, чтобы они очень внимательно подготовили твой сюрприз под новогоднюю ёлку. Желаю тебе в 2027 году крепкого здоровья, весёлых приключений, верных друзей и чтобы каждый день приносил маленькое чудо!`,
+        "Крепко обнимаю и до встречи в новогоднюю ночь!\nТвой Дедушка Мороз."
+      ].join("\n\n");
+    }
+
+    function getActiveTemplate() {
+      return LETTER_TEMPLATES.find((t) => t.id === state.templateId) || LETTER_TEMPLATES[0];
+    }
+
+    function getActiveEnvelope() {
+      return ENVELOPE_TEMPLATES.find((e) => e.id === state.envelopeId) || ENVELOPE_TEMPLATES[0];
+    }
+
+    function isLandscapeDoc(docKey) {
+      return docKey === "envelopeFront" || docKey === "envelopeBack";
+    }
+
+    function drawCoverImage(ctx, img, x, y, w, h) {
+      const imgRatio = img.width / img.height;
+      const boxRatio = w / h;
+      let sw, sh, sx, sy;
+      if (imgRatio > boxRatio) {
+        sh = img.height;
+        sw = sh * boxRatio;
+        sx = (img.width - sw) / 2;
+        sy = 0;
+      } else {
+        sw = img.width;
+        sh = sw / boxRatio;
+        sx = 0;
+        sy = (img.height - sh) / 2;
+      }
+      ctx.drawImage(img, sx, sy, sw, sh, x, y, w, h);
+    }
+
+    function drawFallbackFrame(ctx, tpl) {
+      ctx.fillStyle = tpl.paperFallback;
+      ctx.fillRect(0, 0, PAGE_W, PAGE_H);
+      ctx.strokeStyle = tpl.frameFallback;
+      ctx.lineWidth = 10;
+      ctx.strokeRect(48, 48, PAGE_W - 96, PAGE_H - 96);
+      ctx.strokeStyle = "#d4af37";
+      ctx.lineWidth = 3;
+      ctx.strokeRect(66, 66, PAGE_W - 132, PAGE_H - 132);
+    }
+
+    function drawTrimMarksAndFrame(ctx, labelText) {
+      ctx.save();
+      ctx.strokeStyle = "#94a3b8";
+      ctx.lineWidth = 2;
+      ctx.setLineDash([8, 6]);
+      ctx.strokeRect(TRIM_X, TRIM_Y, TRIM_W, TRIM_H);
+      ctx.setLineDash([]);
+
+      const gap = 12;
+      const len = 34;
+      ctx.strokeStyle = "#475569";
+      ctx.lineWidth = 2.5;
+      const corners = [
+        [TRIM_X, TRIM_Y, -1, -1],
+        [TRIM_X + TRIM_W, TRIM_Y, 1, -1],
+        [TRIM_X, TRIM_Y + TRIM_H, -1, 1],
+        [TRIM_X + TRIM_W, TRIM_Y + TRIM_H, 1, 1]
+      ];
+      for (const [cx, cy, dx, dy] of corners) {
+        ctx.beginPath();
+        ctx.moveTo(cx + dx * gap, cy);
+        ctx.lineTo(cx + dx * (gap + len), cy);
+        ctx.moveTo(cx, cy + dy * gap);
+        ctx.lineTo(cx, cy + dy * (gap + len));
+        ctx.stroke();
+      }
+
+      ctx.fillStyle = "#64748b";
+      ctx.font = "600 20px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText(labelText, PAGE_W / 2, TRIM_Y - 46);
+      ctx.fillStyle = "#94a3b8";
+      ctx.font = "500 18px sans-serif";
+      ctx.fillText("Печатайте в масштабе 100% на любом принтере A4 • После обрезки лист войдёт в конверт 2×A4 без сгиба", PAGE_W / 2, TRIM_Y + TRIM_H + 62);
+      ctx.restore();
+    }
+
+    function drawWaxSeal(ctx, cx, cy, r, accent) {
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.shadowColor = "rgba(0,0,0,0.22)";
+      ctx.shadowBlur = 12;
+      ctx.shadowOffsetY = 4;
+
+      ctx.beginPath();
+      const bumps = 18;
+      for (let i = 0; i <= bumps * 2; i++) {
+        const ang = (i * Math.PI) / bumps;
+        const rad = i % 2 === 0 ? r : r * 0.93;
+        const px = Math.cos(ang) * rad;
+        const py = Math.sin(ang) * rad;
+        if (i === 0) ctx.moveTo(px, py);
+        else ctx.lineTo(px, py);
+      }
+      ctx.closePath();
+      ctx.fillStyle = accent;
+      ctx.fill();
+
+      ctx.shadowColor = "transparent";
+      ctx.strokeStyle = "rgba(255,255,255,0.45)";
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.arc(0, 0, r * 0.76, 0, Math.PI * 2);
+      ctx.stroke();
+
+      ctx.fillStyle = "#fff8eb";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.font = "700 14px Georgia, serif";
+      ctx.fillText("ВЕЛИКИЙ", 0, -14);
+      ctx.font = "700 18px Georgia, serif";
+      ctx.fillText("★", 0, 2);
+      ctx.font = "700 14px Georgia, serif";
+      ctx.fillText("УСТЮГ", 0, 19);
+      ctx.restore();
+    }
+
+    function drawSignatureFlourish(ctx, x, y, accent) {
+      ctx.save();
+      ctx.strokeStyle = accent;
+      ctx.lineWidth = 3.2;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.moveTo(x, y);
+      ctx.bezierCurveTo(x + 28, y - 42, x + 64, y - 34, x + 52, y - 6);
+      ctx.bezierCurveTo(x + 42, y + 14, x + 82, y - 24, x + 122, y - 10);
+      ctx.bezierCurveTo(x + 150, y, x + 90, y + 18, x + 22, y + 16);
+      ctx.stroke();
+
+      ctx.fillStyle = "#4b5563";
+      ctx.font = "italic 19px Georgia, serif";
+      ctx.textAlign = "left";
+      ctx.fillText("Дедушка Мороз • Декабрь 2026", x, y + 44);
+      ctx.restore();
+    }
+
+    function drawWatermark(ctx, w, h) {
+      ctx.save();
+      ctx.translate(w / 2, h / 2);
+      ctx.rotate(-Math.PI / 5);
+      ctx.fillStyle = "rgba(159, 18, 57, 0.13)";
+      ctx.font = "800 84px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("ОБРАЗЕЦ • ny.gresseir.ru", 0, -220);
+      ctx.fillText("ОБРАЗЕЦ • ny.gresseir.ru", 0, 40);
+      ctx.fillText("ОБРАЗЕЦ • ny.gresseir.ru", 0, 300);
+      ctx.restore();
+    }
+
+    function wrapParagraphs(ctx, text, maxWidth) {
+      const result = [];
+      const paras = String(text || "").split("\n");
+      for (const p of paras) {
+        if (!p.trim()) {
+          result.push({ text: "", isSpacer: true });
+          continue;
+        }
+        const words = p.trim().split(/\s+/);
+        let line = "";
+        for (const w of words) {
+          const test = line ? `${line} ${w}` : w;
+          if (ctx.measureText(test).width > maxWidth && line) {
+            result.push({ text: line, isSpacer: false });
+            line = w;
+          } else {
+            line = test;
+          }
+        }
+        if (line) result.push({ text: line, isSpacer: false });
+      }
+      return result;
+    }
+
+    function renderLetterPage(ctx, withWatermark) {
+      const tpl = getActiveTemplate();
+      const img = loadedImages["tpl_" + tpl.id];
+
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, PAGE_W, PAGE_H);
+
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(TRIM_X, TRIM_Y, TRIM_W, TRIM_H);
+      ctx.clip();
+      ctx.translate(TRIM_X, TRIM_Y);
+      ctx.scale(TRIM_SCALE, TRIM_SCALE);
+
+      if (img) drawCoverImage(ctx, img, 0, 0, PAGE_W, PAGE_H);
+      else drawFallbackFrame(ctx, tpl);
+
+      const s = tpl.safe;
+      const centerX = s.x + s.w / 2;
+
+      ctx.textAlign = "center";
+      ctx.fillStyle = tpl.accent;
+      ctx.font = `700 ${s.subSize}px Georgia, serif`;
+      ctx.fillText("★ ПОЧТА ДЕДА МОРОЗА • ВЕЛИКИЙ УСТЮГ ★", centerX, s.y, s.w);
+
+      ctx.font = `italic 700 ${s.titleSize}px Georgia, serif`;
+      ctx.fillText("Письмо с Новым 2027 годом!", centerX, s.y + s.titleSize + 14, s.w);
+
+      ctx.strokeStyle = "#d4af37";
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.moveTo(centerX - 150, s.y + s.titleSize + 36);
+      ctx.lineTo(centerX + 150, s.y + s.titleSize + 36);
+      ctx.stroke();
+
+      const bodyTop = s.y + s.titleSize + 72;
+      const availH = s.h - (bodyTop - s.y);
+      let fontSize = 27;
+      let lines = [];
+      let lineHeight = 38;
+
+      while (fontSize >= 18) {
+        ctx.font = `400 ${fontSize}px Georgia, serif`;
+        lineHeight = Math.round(fontSize * 1.38);
+        lines = wrapParagraphs(ctx, state.letterText, s.w);
+        const totalH = lines.reduce((acc, l) => acc + (l.isSpacer ? Math.round(lineHeight * 0.48) : lineHeight), 0);
+        if (totalH <= availH) break;
+        fontSize -= 1;
+      }
+
+      ctx.textAlign = "left";
+      ctx.fillStyle = tpl.ink;
+      let curY = bodyTop;
+      for (const l of lines) {
+        if (l.isSpacer) curY += Math.round(lineHeight * 0.48);
+        else {
+          ctx.fillText(l.text, s.x, curY);
+          curY += lineHeight;
+        }
+      }
+
+      drawSignatureFlourish(ctx, s.signX, s.signY, tpl.accent);
+      drawWaxSeal(ctx, s.sealX, s.sealY, 58, tpl.accent);
+      ctx.restore();
+
+      drawTrimMarksAndFrame(ctx, "✂ Письмо от Деда Мороза — обрежьте белые поля по пунктирной рамке (174 × 246 мм)");
+      if (withWatermark) drawWatermark(ctx, PAGE_W, PAGE_H);
+    }
+
+    function renderDiplomaPage(ctx, withWatermark) {
+      const tpl = getActiveTemplate();
+      const img = loadedImages["tpl_" + tpl.id];
+      const name = state.name.trim() || "Алиса";
+      const isBoy = state.gender === "boy";
+      const praise = state.praise.trim() || "добрые дела и старание";
+
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, PAGE_W, PAGE_H);
+
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(TRIM_X, TRIM_Y, TRIM_W, TRIM_H);
+      ctx.clip();
+      ctx.translate(TRIM_X, TRIM_Y);
+      ctx.scale(TRIM_SCALE, TRIM_SCALE);
+
+      if (img) drawCoverImage(ctx, img, 0, 0, PAGE_W, PAGE_H);
+      else drawFallbackFrame(ctx, tpl);
+
+      const s = tpl.safe;
+      const cx = s.x + s.w / 2;
+
+      ctx.textAlign = "center";
+      ctx.fillStyle = "#b45309";
+      ctx.font = "700 22px Georgia, serif";
+      ctx.fillText("ОФИЦИАЛЬНЫЙ ДОКУМЕНТ ВОЛШЕБНОЙ КАНЦЕЛЯРИИ", cx, s.y + 18, s.w);
+
+      ctx.fillStyle = tpl.accent;
+      ctx.font = `800 ${Math.min(72, s.titleSize + 18)}px Georgia, serif`;
+      ctx.fillText("ПОХВАЛЬНАЯ", cx, s.y + 108, s.w);
+      ctx.fillText("ГРАМОТА", cx, s.y + 182, s.w);
+
+      ctx.fillStyle = tpl.ink;
+      ctx.font = "italic 30px Georgia, serif";
+      ctx.fillText("Настоящей грамотой награждается", cx, s.y + 265, s.w);
+
+      ctx.fillStyle = tpl.accent;
+      ctx.font = "italic 700 66px Georgia, serif";
+      ctx.fillText(name, cx, s.y + 355, s.w);
+
+      ctx.strokeStyle = "#d4af37";
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(cx - 210, s.y + 378);
+      ctx.lineTo(cx + 210, s.y + 378);
+      ctx.stroke();
+
+      ctx.fillStyle = tpl.ink;
+      ctx.font = "400 26px Georgia, serif";
+      const certText = `За отличное поведение, доброе сердце, смелость и замечательные успехи в 2026 году — ведь ты ${praise}!\n\n${isBoy ? "Внесён" : "Внесена"} в Золотой Список самых послушных и талантливых детей на весь 2027 год!`;
+      const lines = wrapParagraphs(ctx, certText, s.w - 30);
+      let y = s.y + 445;
+      for (const l of lines) {
+        if (l.isSpacer) y += 22;
+        else {
+          ctx.fillText(l.text, cx, y);
+          y += 40;
+        }
+      }
+
+      drawSignatureFlourish(ctx, s.signX, s.signY, tpl.accent);
+      drawWaxSeal(ctx, s.sealX, s.sealY, 64, tpl.accent);
+      ctx.restore();
+
+      drawTrimMarksAndFrame(ctx, "✂ Похвальная грамота — обрежьте белые поля по пунктирной рамке (174 × 246 мм)");
+      if (withWatermark) drawWatermark(ctx, PAGE_W, PAGE_H);
+    }
+
+    function renderEnvelopeFrontPage(ctx, withWatermark) {
+      const env = getActiveEnvelope();
+      const envImg = loadedImages["env_" + env.id];
+      const name = state.name.trim() || "Алиса";
+      const city = state.city.trim() || "г. Москва";
+
+      ctx.save();
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, LAND_W, LAND_H);
+
+      const m = SAFE_PRINT_PX;
+      const flapW = 177;
+      const foldX = LAND_W - flapW;
+
+      const frontX = m;
+      const frontY = m;
+      const frontW = foldX - m;
+      const frontH = LAND_H - m * 2;
+
+      ctx.fillStyle = "#faf6ee";
+      ctx.fillRect(foldX, frontY, LAND_W - m - foldX, frontH);
+      ctx.strokeStyle = "#cbd5e1";
+      ctx.lineWidth = 2;
+      ctx.strokeRect(foldX, frontY, LAND_W - m - foldX, frontH);
+
+      ctx.save();
+      ctx.translate(foldX + (LAND_W - m - foldX) / 2, LAND_H / 2);
+      ctx.rotate(-Math.PI / 2);
+      ctx.fillStyle = "#64748b";
+      ctx.font = "700 22px sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText("◀ КЛАПАН КОНВЕРТА (СОГНИТЕ НАЗАД ПО ПУНКТИРУ) ◀", 0, 0);
+      ctx.restore();
+
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(frontX, frontY, frontW, frontH);
+      ctx.clip();
+
+      ctx.fillStyle = env.bg;
+      ctx.fillRect(frontX, frontY, frontW, frontH);
+
+      if (envImg) {
+        const drawH = frontH;
+        const drawW = Math.round(drawH * (envImg.width / envImg.height));
+        ctx.drawImage(envImg, frontX, frontY, drawW, drawH);
+
+        const blendStart = frontX + Math.round(drawW * 0.56);
+        const blendEnd = frontX + Math.min(frontW, drawW + 20);
+        const grad = ctx.createLinearGradient(blendStart, 0, blendEnd, 0);
+        grad.addColorStop(0, "rgba(255,255,255,0)");
+        grad.addColorStop(0.7, "rgba(255,255,255,0.88)");
+        grad.addColorStop(1, env.bg);
+        ctx.fillStyle = grad;
+        ctx.fillRect(blendStart, frontY, frontW - (blendStart - frontX), frontH);
+      }
+
+      ctx.strokeStyle = env.accent;
+      ctx.lineWidth = 6;
+      ctx.strokeRect(frontX + 20, frontY + 20, frontW - 40, frontH - 40);
+      ctx.strokeStyle = "#d4af37";
+      ctx.lineWidth = 2;
+      ctx.strokeRect(frontX + 32, frontY + 32, frontW - 64, frontH - 64);
+
+      const stampW = 170;
+      const stampH = 200;
+      const stampX = frontX + frontW - stampW - 58;
+      const stampY = frontY + 58;
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(stampX, stampY, stampW, stampH);
+      ctx.strokeStyle = env.accent;
+      ctx.lineWidth = 4;
+      ctx.setLineDash([10, 7]);
+      ctx.strokeRect(stampX, stampY, stampW, stampH);
+      ctx.setLineDash([]);
+      ctx.fillStyle = env.accent;
+      ctx.font = "700 62px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("❄", stampX + stampW / 2, stampY + 86);
+      ctx.font = "800 19px sans-serif";
+      ctx.fillText("ПОЧТА", stampX + stampW / 2, stampY + 128);
+      ctx.fillText("ДЕДА МОРОЗА", stampX + stampW / 2, stampY + 154);
+      ctx.font = "700 21px monospace";
+      ctx.fillText("2027", stampX + stampW / 2, stampY + 184);
+
+      ctx.save();
+      ctx.translate(stampX - 96, stampY + 110);
+      ctx.rotate(-0.18);
+      ctx.strokeStyle = "rgba(159, 18, 57, 0.55)";
+      ctx.lineWidth = 3.5;
+      ctx.beginPath();
+      ctx.arc(0, 0, 68, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(0, 0, 52, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.fillStyle = "rgba(159, 18, 57, 0.75)";
+      ctx.font = "700 16px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("ВЕЛИКИЙ", 0, -16);
+      ctx.fillText("УСТЮГ", 0, 5);
+      ctx.fillText("162390", 0, 26);
+      ctx.restore();
+
+      const addrX = frontX + 860;
+      const addrW = 600;
+
+      ctx.textAlign = "left";
+      ctx.fillStyle = "#64748b";
+      ctx.font = "700 22px sans-serif";
+      ctx.fillText("ОТ КОГО:", addrX, frontY + 390);
+      ctx.fillStyle = "#182032";
+      ctx.font = "italic 700 38px Georgia, serif";
+      ctx.fillText("Дедушка Мороз и Снегурочка", addrX, frontY + 440);
+      ctx.font = "400 26px Georgia, serif";
+      ctx.fillStyle = "#475569";
+      ctx.fillText("162390, г. Великий Устюг, Волшебный Терем", addrX, frontY + 484);
+
+      ctx.strokeStyle = "rgba(148, 163, 184, 0.55)";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(addrX, frontY + 528);
+      ctx.lineTo(addrX + addrW, frontY + 528);
+      ctx.stroke();
+
+      ctx.fillStyle = env.accent;
+      ctx.font = "800 24px sans-serif";
+      ctx.fillText("ПОЛУЧАТЕЛЬ (ЛИЧНО В РУКИ):", addrX, frontY + 592);
+
+      ctx.fillStyle = "#182032";
+      ctx.font = "italic 700 62px Georgia, serif";
+      ctx.fillText(name, addrX, frontY + 676);
+
+      ctx.font = "400 34px Georgia, serif";
+      ctx.fillStyle = "#334155";
+      ctx.fillText(city, addrX, frontY + 738);
+
+      ctx.strokeStyle = "#cbd5e1";
+      ctx.lineWidth = 2.5;
+      ctx.setLineDash([6, 6]);
+      ctx.beginPath();
+      ctx.moveTo(addrX, frontY + 764);
+      ctx.lineTo(addrX + addrW, frontY + 764);
+      ctx.moveTo(addrX, frontY + 834);
+      ctx.lineTo(addrX + addrW, frontY + 834);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      ctx.fillStyle = env.accent;
+      ctx.font = "700 22px sans-serif";
+      ctx.fillText("★ СРОЧНАЯ НОВОГОДНЯЯ ДОСТАВКА • БЕЗ СГИБОВ ★", addrX, frontY + 908);
+      ctx.restore();
+
+      ctx.strokeStyle = "#475569";
+      ctx.lineWidth = 3;
+      ctx.setLineDash([14, 10]);
+      ctx.beginPath();
+      ctx.moveTo(foldX, frontY);
+      ctx.lineTo(foldX, frontY + frontH);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      ctx.restore();
+      if (withWatermark) drawWatermark(ctx, LAND_W, LAND_H);
+    }
+
+    function renderEnvelopeBackPage(ctx, withWatermark) {
+      const env = getActiveEnvelope();
+      const m = SAFE_PRINT_PX;
+      const cutX = 177;
+
+      ctx.save();
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, LAND_W, LAND_H);
+
+      ctx.fillStyle = "#f1f5f9";
+      ctx.fillRect(m, m, cutX - m, LAND_H - m * 2);
+
+      ctx.save();
+      ctx.translate(m + (cutX - m) / 2, LAND_H / 2);
+      ctx.rotate(-Math.PI / 2);
+      ctx.fillStyle = "#64748b";
+      ctx.font = "700 22px sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText("✂ ОТРЕЖЬТЕ ЭТУ ПОЛОСУ (3 СМ) ПО ПУНКТИРУ ✂", 0, 0);
+      ctx.restore();
+
+      const backX = cutX;
+      const backY = m;
+      const backW = LAND_W - m - cutX;
+      const backH = LAND_H - m * 2;
+
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(backX, backY, backW, backH);
+
+      ctx.strokeStyle = env.accent;
+      ctx.lineWidth = 5;
+      ctx.strokeRect(backX + 22, backY + 22, backW - 44, backH - 44);
+      ctx.strokeStyle = "#d4af37";
+      ctx.lineWidth = 2;
+      ctx.strokeRect(backX + 34, backY + 34, backW - 68, backH - 68);
+
+      drawWaxSeal(ctx, backX + 145, backY + backH / 2, 72, env.accent);
+
+      ctx.textAlign = "center";
+      ctx.fillStyle = env.accent;
+      ctx.font = "italic 700 44px Georgia, serif";
+      ctx.fillText("С Новым 2027 годом!", backX + backW / 2 + 50, backY + backH / 2 - 44);
+
+      ctx.fillStyle = "#475569";
+      ctx.font = "italic 28px Georgia, serif";
+      ctx.fillText("Открыть в волшебную новогоднюю ночь ❄", backX + backW / 2 + 50, backY + backH / 2 + 12);
+
+      ctx.fillStyle = "#64748b";
+      ctx.font = "600 21px sans-serif";
+      ctx.fillText("Сборка конверта: нанесите клей-карандаш (или тонкий скотч) с обратной белой стороны", backX + backW / 2 + 50, backY + backH - 155);
+      ctx.fillText("по 3 краям — СВЕРХУ, СНИЗУ и СПРАВА полоской ровно 1 см — и приложите Лист 1 рисунком наружу.", backX + backW / 2 + 50, backY + backH - 122);
+      ctx.fillStyle = "#94a3b8";
+      ctx.font = "500 18px sans-serif";
+      ctx.fillText("Совет: этот лист можно не печатать — просто возьмите чистый лист A4 и отрежьте 3 см с одного края.", backX + backW / 2 + 50, backY + backH - 86);
+
+      ctx.fillStyle = "rgba(159, 18, 57, 0.72)";
+      ctx.font = "700 18px sans-serif";
+      ctx.fillText("▲ ЗОНА СКЛЕЙКИ С ОБРАТНОЙ СТОРОНЫ (1 СМ) ▲", backX + backW / 2, backY + 66);
+      ctx.fillText("▼ ЗОНА СКЛЕЙКИ С ОБРАТНОЙ СТОРОНЫ (1 СМ) ▼", backX + backW / 2, backY + backH - 52);
+
+      ctx.save();
+      ctx.translate(backX + backW - 60, backY + backH / 2);
+      ctx.rotate(Math.PI / 2);
+      ctx.fillText("▲ ЗОНА СКЛЕЙКИ С ОБРАТНОЙ СТОРОНЫ (1 СМ) ▲", 0, 0);
+      ctx.restore();
+
+      ctx.strokeStyle = "#dc2626";
+      ctx.lineWidth = 3;
+      ctx.setLineDash([14, 10]);
+      ctx.beginPath();
+      ctx.moveTo(cutX, 0);
+      ctx.lineTo(cutX, LAND_H);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      ctx.restore();
+      if (withWatermark) drawWatermark(ctx, LAND_W, LAND_H);
+    }
+
+    function renderQuestPage(ctx, withWatermark) {
+      const tpl = getActiveTemplate();
+      const name = state.name.trim() || "Алиса";
+
+      ctx.save();
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, PAGE_W, PAGE_H);
+
+      ctx.fillStyle = tpl.accent;
+      ctx.font = "800 40px Georgia, serif";
+      ctx.textAlign = "center";
+      ctx.fillText(`Новогодний квест • ${name}`, PAGE_W / 2, 110);
+      ctx.fillStyle = "#4b5563";
+      ctx.font = "500 20px sans-serif";
+      ctx.fillText("✂ Разрежьте карточки по пунктиру и спрячьте по подсказкам (подсказка для родителей в углу)", PAGE_W / 2, 148);
+
+      const cards = [
+        { num: 1, title: "Старт: вручите вместе с письмом", riddle: "Я белая и холодная, внутри меня мороз живет, но продукты я храню круглый год! Загляни на мою дверцу — там ждёт следующая записка!", hint: "Ответ: Холодильник" },
+        { num: 2, title: "Подсказка №2 (на холодильнике)", riddle: "Утром я просыпаюсь раньше всех, смотрю на тебя в ответ и точно повторяю каждую твою улыбку! Ищи следующую записку возле меня.", hint: "Ответ: Зеркало" },
+        { num: 3, title: "Подсказка №3 (у зеркала)", riddle: "Мягкая, пушистая, сладкие сны бережёт, каждую ночь под ушко к тебе ложится. Загляни под меня!", hint: "Ответ: Подушка" },
+        { num: 4, title: "Подсказка №4 (под подушкой)", riddle: "Я умею вертеть бельё, как настоящая карусель, и делаю одежду чистой и свежей. Ищи подсказку рядом со мной!", hint: "Ответ: Стиральная машина" },
+        { num: 5, title: "Финал! Подсказка №5", riddle: "Я пушистая, зелёная, в огоньках и шарах стою в комнате и больше всех жду Новый 2027 год! Загляни под мои веточки — там твой главный подарок!", hint: "Финал: Под ёлкой 🎁" }
+      ];
+
+      const cardW = 1080;
+      const cardH = 264;
+      const startX = (PAGE_W - cardW) / 2;
+      let y = 190;
+
+      for (const c of cards) {
+        ctx.fillStyle = "#fdfbf7";
+        ctx.fillRect(startX, y, cardW, cardH);
+
+        ctx.strokeStyle = tpl.accent;
+        ctx.lineWidth = 3;
+        ctx.setLineDash([10, 7]);
+        ctx.strokeRect(startX, y, cardW, cardH);
+        ctx.setLineDash([]);
+
+        ctx.fillStyle = tpl.accent;
+        ctx.beginPath();
+        ctx.arc(startX + 58, y + 58, 30, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = "#ffffff";
+        ctx.font = "800 28px sans-serif";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(String(c.num), startX + 58, y + 59);
+
+        ctx.textBaseline = "alphabetic";
+        ctx.textAlign = "left";
+        ctx.fillStyle = tpl.accent;
+        ctx.font = "700 24px Georgia, serif";
+        ctx.fillText(c.title, startX + 108, y + 66);
+
+        ctx.fillStyle = "#182032";
+        ctx.font = "400 24px Georgia, serif";
+        const lines = wrapParagraphs(ctx, c.riddle, cardW - 145);
+        let ly = y + 116;
+        for (const l of lines) {
+          ctx.fillText(l.text, startX + 108, ly);
+          ly += 34;
+        }
+
+        ctx.textAlign = "right";
+        ctx.fillStyle = "#94a3b8";
+        ctx.font = "600 16px sans-serif";
+        ctx.fillText(c.hint, startX + cardW - 26, y + cardH - 20);
+
+        y += cardH + 24;
+      }
+
+      ctx.restore();
+      if (withWatermark) drawWatermark(ctx, PAGE_W, PAGE_H);
+    }
+
+    function renderDocToCanvas(canvas, ctx, docKey, withWatermark) {
+      const land = isLandscapeDoc(docKey);
+      const targetW = land ? LAND_W : PAGE_W;
+      const targetH = land ? LAND_H : PAGE_H;
+      if (canvas.width !== targetW || canvas.height !== targetH) {
+        canvas.width = targetW;
+        canvas.height = targetH;
+      }
+
+      if (docKey === "letter") renderLetterPage(ctx, withWatermark);
+      else if (docKey === "diploma") renderDiplomaPage(ctx, withWatermark);
+      else if (docKey === "envelopeFront") renderEnvelopeFrontPage(ctx, withWatermark);
+      else if (docKey === "envelopeBack") renderEnvelopeBackPage(ctx, withWatermark);
+      else renderQuestPage(ctx, withWatermark);
+    }
+
+    function renderActivePreview() {
+      const isPaid =
+        state.paidTariff === 499 ||
+        (state.paidTariff === 249 &&
+          (state.activeDoc === "letter" || state.activeDoc === "envelopeFront" || state.activeDoc === "envelopeBack"));
+
+      previewCanvas.classList.toggle("landscape", isLandscapeDoc(state.activeDoc));
+      renderDocToCanvas(previewCanvas, pCtx, state.activeDoc, !isPaid);
+
+      const captions = {
+        letter: "Лист 1 из 5: Именное письмо A4 с полями под обрез (174×246 мм)",
+        diploma: "Лист 2 из 5: Похвальная грамота A4 с полями под обрез (174×246 мм)",
+        envelopeFront: "Лист 3 из 5: Конверт — Лицевая сторона + клапан (Альбомный A4, поля 8 мм)",
+        envelopeBack: "Лист 4 из 5: Конверт — Оборотная сторона + схема склейки (Альбомный A4)",
+        quest: "Лист 5 из 5: Домашний новогодний квест из 5 загадок (A4)"
+      };
+      document.getElementById("previewCaption").textContent = captions[state.activeDoc];
+    }
+
+    function buildMultiPagePdfBlob(pageItems) {
+      const encoder = new TextEncoder();
+      const chunks = [];
+      let offset = 0;
+      const offsets = [];
+
+      const pushStr = (s) => {
+        const b = encoder.encode(s);
+        chunks.push(b);
+        offset += b.length;
+      };
+      const pushBytes = (b) => {
+        chunks.push(b);
+        offset += b.length;
+      };
+      const startObj = (id) => {
+        offsets[id] = offset;
+        pushStr(`${id} 0 obj\n`);
+      };
+
+      const pageCount = pageItems.length;
+      pushStr("%PDF-1.4\n%\xE2\xE3\xCF\xD3\n");
+
+      startObj(1);
+      pushStr("<< /Type /Catalog /Pages 2 0 R >>\nendobj\n");
+
+      const kids = [];
+      for (let i = 0; i < pageCount; i++) kids.push(`${5 + i * 3} 0 R`);
+      startObj(2);
+      pushStr(`<< /Type /Pages /Kids [${kids.join(" ")}] /Count ${pageCount} >>\nendobj\n`);
+
+      for (let i = 0; i < pageCount; i++) {
+        const item = pageItems[i];
+        const imgId = 3 + i * 3;
+        const cntId = 4 + i * 3;
+        const pageId = 5 + i * 3;
+
+        const base64 = item.dataUrl.split(",")[1];
+        const binStr = atob(base64);
+        const imgBytes = new Uint8Array(binStr.length);
+        for (let k = 0; k < binStr.length; k++) imgBytes[k] = binStr.charCodeAt(k);
+
+        startObj(imgId);
+        pushStr(`<< /Type /XObject /Subtype /Image /Width ${item.pxW} /Height ${item.pxH} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${imgBytes.length} >>\nstream\n`);
+        pushBytes(imgBytes);
+        pushStr("\nendstream\nendobj\n");
+
+        const contentStream = `q\n${item.pdfW} 0 0 ${item.pdfH} 0 0 cm\n/Im0 Do\nQ\n`;
+        startObj(cntId);
+        pushStr(`<< /Length ${contentStream.length} >>\nstream\n${contentStream}endstream\nendobj\n`);
+
+        startObj(pageId);
+        pushStr(`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${item.pdfW} ${item.pdfH}] /Resources << /XObject << /Im0 ${imgId} 0 R >> >> /Contents ${cntId} 0 R >>\nendobj\n`);
+      }
+
+      const xrefOffset = offset;
+      const totalObjs = 2 + pageCount * 3;
+      pushStr(`xref\n0 ${totalObjs + 1}\n0000000000 65535 f \n`);
+      for (let id = 1; id <= totalObjs; id++) {
+        pushStr(String(offsets[id]).padStart(10, "0") + " 00000 n \n");
+      }
+      pushStr(`trailer\n<< /Size ${totalObjs + 1} /Root 1 0 R >>\nstartxref\n${xrefOffset}\n%%EOF`);
+
+      return new Blob(chunks, { type: "application/pdf" });
+    }
+
+    function downloadPdfDocs(docKeys, filename, withWatermark) {
+      try {
+        const off = document.createElement("canvas");
+        const oCtx = off.getContext("2d");
+
+        const pageItems = docKeys.map((k) => {
+          const land = isLandscapeDoc(k);
+          renderDocToCanvas(off, oCtx, k, withWatermark);
+          return {
+            dataUrl: off.toDataURL("image/jpeg", 0.92),
+            pxW: off.width,
+            pxH: off.height,
+            pdfW: land ? 841.89 : 595.28,
+            pdfH: land ? 595.28 : 841.89
+          };
+        });
+
+        const blob = buildMultiPagePdfBlob(pageItems);
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 5000);
+        showToast(`Файл ${filename} скачан!`);
+      } catch (err) {
+        console.error("Ошибка генерации PDF:", err);
+        if (err && err.name === "SecurityError") {
+          showToast("Браузер блокирует экспорт картинок в PDF при открытии с диска (file://). Запустите локальный сервер или проверьте на ny.gresseir.ru.");
+        } else {
+          showToast("Не удалось сформировать PDF. Проверьте консоль браузера.");
+        }
+      }
+    }
+
+    function buildGalleries() {
+      const tplWrap = document.getElementById("templateGallery");
+      tplWrap.innerHTML = "";
+      LETTER_TEMPLATES.forEach((t) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `theme-card ${t.id === state.templateId ? "active" : ""}`;
+        btn.dataset.tpl = t.id;
+        btn.innerHTML = `
+          <div class="theme-thumb" style="background:${t.paperFallback};">
+            <span id="fb_tpl_${t.id}" class="theme-thumb-fallback">${t.icon}</span>
+            <img id="thumb_tpl_${t.id}" alt="${t.name}" style="display:none;" />
+            <span class="theme-badge">${t.badge}</span>
+          </div>
+          <div class="theme-name">${t.name}</div>
+          <div class="theme-sub">${t.sub}</div>
+        `;
+        btn.addEventListener("click", () => {
+          state.templateId = t.id;
+          tplWrap.querySelectorAll(".theme-card").forEach((c) => c.classList.toggle("active", c.dataset.tpl === t.id));
+          if (state.activeDoc === "envelopeFront" || state.activeDoc === "envelopeBack") switchDocTab("letter");
+          else renderActivePreview();
+        });
+        tplWrap.appendChild(btn);
+
+        loadAssetWithFallback("tpl_" + t.id, `assets/templates/${t.id}`, (img, url) => {
+          if (img && url) {
+            const thumb = document.getElementById(`thumb_tpl_${t.id}`);
+            const fb = document.getElementById(`fb_tpl_${t.id}`);
+            if (thumb) { thumb.src = url; thumb.style.display = "block"; }
+            if (fb) fb.style.display = "none";
+            renderActivePreview();
+          }
+        });
+      });
+
+      const envWrap = document.getElementById("envelopeGallery");
+      envWrap.innerHTML = "";
+      ENVELOPE_TEMPLATES.forEach((e) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `theme-card ${e.id === state.envelopeId ? "active" : ""}`;
+        btn.dataset.env = e.id;
+        btn.innerHTML = `
+          <div class="theme-thumb landscape" style="background:${e.bg};">
+            <span id="fb_env_${e.id}" class="theme-thumb-fallback">${e.icon}</span>
+            <img id="thumb_env_${e.id}" alt="${e.name}" style="display:none;" />
+            <span class="theme-badge">${e.badge}</span>
+          </div>
+          <div class="theme-name">${e.name}</div>
+          <div class="theme-sub">${e.sub}</div>
+        `;
+        btn.addEventListener("click", () => {
+          state.envelopeId = e.id;
+          envWrap.querySelectorAll(".theme-card").forEach((c) => c.classList.toggle("active", c.dataset.env === e.id));
+          switchDocTab("envelopeFront");
+        });
+        envWrap.appendChild(btn);
+
+        loadAssetWithFallback("env_" + e.id, `assets/envelopes/${e.id}`, (img, url) => {
+          if (img && url) {
+            const thumb = document.getElementById(`thumb_env_${e.id}`);
+            const fb = document.getElementById(`fb_env_${e.id}`);
+            if (thumb) { thumb.src = url; thumb.style.display = "block"; }
+            if (fb) fb.style.display = "none";
+            renderActivePreview();
+          }
+        });
+      });
+    }
+
+    function switchDocTab(docKey) {
+      state.activeDoc = docKey;
+      document.querySelectorAll(".doc-tab-btn").forEach((b) => b.classList.toggle("active", b.dataset.doc === docKey));
+      renderActivePreview();
+    }
+
+    function syncFormToState(regenLetter = true) {
+      state.name = document.getElementById("childName").value;
+      state.age = document.getElementById("childAge").value;
+      state.tone = document.getElementById("letterTone").value;
+      state.praise = document.getElementById("childPraise").value;
+      state.hobby = document.getElementById("childHobby").value;
+      state.pet = document.getElementById("childPet").value;
+      state.gift = document.getElementById("childGift").value;
+      state.city = document.getElementById("childCity").value;
+
+      if (regenLetter && !state.manualTextEdited) {
+        state.letterText = buildDefaultLetterText();
+        document.getElementById("letterBodyEditor").value = state.letterText;
+      }
+      renderActivePreview();
+    }
+
+    ["childName", "childAge", "letterTone", "childPraise", "childHobby", "childPet", "childGift", "childCity"].forEach((id) => {
+      document.getElementById(id).addEventListener("input", () => syncFormToState(true));
+    });
+
+    document.querySelectorAll(".gender-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.gender = btn.dataset.gender;
+        document.querySelectorAll(".gender-btn").forEach((b) => b.classList.toggle("active", b.dataset.gender === state.gender));
+        syncFormToState(true);
+      });
+    });
+
+    document.getElementById("letterBodyEditor").addEventListener("input", (e) => {
+      state.manualTextEdited = true;
+      state.letterText = e.target.value;
+      renderActivePreview();
+    });
+
+    document.getElementById("regenTextBtn").addEventListener("click", () => {
+      state.manualTextEdited = false;
+      state.letterText = buildDefaultLetterText();
+      document.getElementById("letterBodyEditor").value = state.letterText;
+      renderActivePreview();
+      showToast("Текст письма обновлён по вашим полям.");
+    });
+
+    document.querySelectorAll(".doc-tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => switchDocTab(btn.dataset.doc));
+    });
+
+    document.getElementById("downloadDemoPdfBtn").addEventListener("click", () => {
+      downloadPdfDocs([state.activeDoc], `ded-moroz-demo-${state.activeDoc}.pdf`, true);
+    });
+
+    // ОПЛАТА ПО ССЫЛКАМ И РАЗБЛОКИРОВКА ТАРИФОВ (249 / 499 ₽)
+    const paymentModal = document.getElementById("paymentModal");
+
+    function unlockPaidTariff(tariff) {
+      state.paidTariff = Number(tariff);
+      const finalPaid = calcFinalPrice(state.paidTariff);
+
+      const pill = document.getElementById("orderStatusPill");
+      pill.classList.add("paid");
+      pill.textContent = `Оплачено • ${formatRub(finalPaid)}`;
+
+      document.getElementById("pricing").classList.add("hidden");
+      document.getElementById("unlockedDownloadsCard").classList.remove("hidden");
+      document.getElementById("orderIdBadge").textContent = `ТАРИФ ${state.paidTariff}`;
+
+      const isFull = state.paidTariff === 499;
+      document.getElementById("unlockedTierTitle").textContent = isFull
+        ? "Набор «Волшебный 4 в 1» активен"
+        : "Тариф «Письмо + Конверт» активен";
+
+      document.getElementById("dlDiplomaOnlyBtn").classList.toggle("hidden", !isFull);
+      document.getElementById("dlQuestOnlyBtn").classList.toggle("hidden", !isFull);
+      paymentModal.classList.add("hidden");
+      renderActivePreview();
+    }
+
+    document.querySelectorAll(".buy-tariff-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.selectedModalTariff = Number(btn.dataset.tariff);
+        document.getElementById("modalTariffName").textContent =
+          state.selectedModalTariff === 499
+            ? "Набор «Волшебный 4 в 1» (5 листов A4 PDF)"
+            : "Тариф «Письмо + Конверт 2×A4» (3 листа A4 PDF)";
+        updatePricingUI();
+        paymentModal.classList.remove("hidden");
+      });
+    });
+
+    document.getElementById("closePayModalBtn").addEventListener("click", () => paymentModal.classList.add("hidden"));
+    paymentModal.addEventListener("click", (e) => { if (e.target === paymentModal) paymentModal.classList.add("hidden"); });
+
+    document.getElementById("proceedPayBtn").addEventListener("click", () => {
+      try { localStorage.setItem(DRAFT_KEY, JSON.stringify(state)); } catch (_) {}
+
+      const links = PAYMENT_LINKS[state.selectedModalTariff];
+      const hasDiscount = state.promoDiscount > 0;
+      const targetUrl = links ? (hasDiscount ? links.discount : links.full) : "";
+
+      if (targetUrl) {
+        window.location.href = targetUrl;
+      } else {
+        showToast("Платёжная ссылка для этого тарифа ещё не добавлена в PAYMENT_LINKS.");
+      }
+    });
+
+    document.getElementById("dlFullPdfBtn").addEventListener("click", () => {
+      const docs =
+        state.paidTariff === 499
+          ? ["letter", "diploma", "envelopeFront", "envelopeBack", "quest"]
+          : ["letter", "envelopeFront", "envelopeBack"];
+      downloadPdfDocs(docs, `ded-moroz-2027-${state.name.trim() || "nabor"}.pdf`, false);
+    });
+    document.getElementById("dlLetterOnlyBtn").addEventListener("click", () => downloadPdfDocs(["letter"], "pismo-ded-moroz-2027.pdf", false));
+    document.getElementById("dlEnvelopeOnlyBtn").addEventListener("click", () => downloadPdfDocs(["envelopeFront", "envelopeBack"], "konvert-2xA4-ded-moroz-2027.pdf", false));
+    document.getElementById("dlDiplomaOnlyBtn").addEventListener("click", () => downloadPdfDocs(["diploma"], "gramota-ded-moroz-2027.pdf", false));
+    document.getElementById("dlQuestOnlyBtn").addEventListener("click", () => downloadPdfDocs(["quest"], "kvest-ded-moroz-2027.pdf", false));
+
+    function initFromUrlAndDraft() {
+      const params = new URLSearchParams(window.location.search);
+
+      // Восстанавливаем черновик анкеты при возврате после оплаты
+      try {
+        const saved = JSON.parse(localStorage.getItem(DRAFT_KEY) || "null");
+        if (saved) {
+          Object.assign(state, saved);
+          document.getElementById("childName").value = state.name;
+          document.getElementById("childAge").value = state.age;
+          document.getElementById("letterTone").value = state.tone;
+          document.getElementById("childPraise").value = state.praise;
+          document.getElementById("childHobby").value = state.hobby;
+          document.getElementById("childPet").value = state.pet;
+          document.getElementById("childGift").value = state.gift;
+          document.getElementById("childCity").value = state.city;
+          document.getElementById("letterBodyEditor").value = state.letterText;
+          document.querySelectorAll(".gender-btn").forEach((b) => b.classList.toggle("active", b.dataset.gender === state.gender));
+          if (state.promoCode) applyPromoCode(state.promoCode, true);
+        }
+      } catch (_) {}
+
+      // Автоподстановка промокода из URL (?promo=YOUTUBE50)
+      const urlPromo = params.get("promo");
+      if (urlPromo) {
+        applyPromoCode(urlPromo, true);
+      }
+
+      // Разблокировка после возврата с платёжной ссылки (?unlock=249 или ?unlock=499)
+      const unlockVal = Number(params.get("unlock") || params.get("tariff"));
+      if (unlockVal === 249 || unlockVal === 499) {
+        unlockPaidTariff(unlockVal);
+        localStorage.removeItem(DRAFT_KEY);
+        showToast("Оплата прошла успешно! Набор PDF разблокирован.");
+        window.history.replaceState({}, "", window.location.pathname);
+      }
+    }
+
+    // МОДАЛКИ VIP-ЗАЯВКИ И ПРИМЕРА
+    const vipOrderModal = document.getElementById("vipOrderModal");
+    const vipExampleModal = document.getElementById("vipExampleModal");
+
+    document.getElementById("openVipOrderBtn").addEventListener("click", () => vipOrderModal.classList.remove("hidden"));
+    document.getElementById("closeVipModalBtn").addEventListener("click", () => vipOrderModal.classList.add("hidden"));
+    vipOrderModal.addEventListener("click", (e) => { if (e.target === vipOrderModal) vipOrderModal.classList.add("hidden"); });
+
+    document.getElementById("openVipExampleBtn").addEventListener("click", () => vipExampleModal.classList.remove("hidden"));
+    document.getElementById("closeVipExampleBtn").addEventListener("click", () => vipExampleModal.classList.add("hidden"));
+    vipExampleModal.addEventListener("click", (e) => { if (e.target === vipExampleModal) vipExampleModal.classList.add("hidden"); });
+    document.getElementById("vipExampleToOrderBtn").addEventListener("click", () => {
+      vipExampleModal.classList.add("hidden");
+      vipOrderModal.classList.remove("hidden");
+    });
+
+    document.getElementById("submitVipOrderBtn").addEventListener("click", () => {
+      const parentName = document.getElementById("vipParentName").value.trim();
+      const contact = document.getElementById("vipContact").value.trim();
+      const wishes = document.getElementById("vipWishes").value.trim();
+      if (!contact) {
+        showToast("Укажите Telegram или телефон, чтобы мы смогли с вами связаться.");
+        return;
+      }
+      const subject = encodeURIComponent(`Заявка VIP (2 499 ₽) — Письмо (${state.name || "ребёнок"})`);
+      const body = encodeURIComponent(
+        `Имя родителя: ${parentName || "не указано"}\nКонтакт: ${contact}\nРебёнок: ${state.name}, ${state.age} лет\nПожелания: ${wishes || "обсудим в переписке"}`
+      );
+      window.location.href = `mailto:gresseir@mail.ru?subject=${subject}&body=${body}`;
+      vipOrderModal.classList.add("hidden");
+      showToast("Открыт черновик письма на gresseir@mail.ru — также можно позвонить +7 (912) 080-41-50.");
+    });
+
+    // ПРАВОВЫЕ ДОКУМЕНТЫ
+    const LEGAL_DOCS = {
+      offer: {
+        title: "Договор публичной оферты на оказание электронных услуг",
+        html: `
+          <p><strong>Сайт: https://ny.gresseir.ru</strong></p>
+          <p>Настоящий документ является официальным предложением (публичной офертой) плательщика налога на профессиональный доход (самозанятого) <strong>Грейсера Алексея Алексеевича</strong> (ИНН <strong>701716149901</strong>) заключить договор на предоставление цифровых печатных макетов (PDF A4) и услуг индивидуального оформления.</p>
+          <h3>1. Стоимость услуг</h3>
+          <ul>
+            <li><strong>Тариф «Письмо + Конверт» — 249 ₽</strong> (разовый платёж, НДС не облагается): автоматическое формирование и скачивание PDF A4 (3 листа: именное письмо с полями под обрез + большой конверт из 2 листов A4).</li>
+            <li><strong>Набор «Волшебный 4 в 1» — 499 ₽</strong> (разовый платёж, НДС не облагается): автоматическое формирование и скачивание PDF A4 (5 листов: письмо, похвальная грамота, большой конверт 2×A4, квест из 5 загадок).</li>
+            <li><strong>Тариф «Индивидуальное оформление VIP» — 2 499 ₽</strong> (НДС не облагается): ручная разработка уникального текста, авторской иллюстрации и персонального квеста по согласованию с заказчиком (срок 24–48 часов).</li>
+          </ul>
+          <h3>2. Порядок оплаты и оказания услуги</h3>
+          <p>Оплата производится онлайн банковской картой РФ или через СБП. Чек НПД формируется автоматически. Доступ к скачиванию автоматических PDF-наборов открывается сразу после подтверждения оплаты.</p>
+          <h3>3. Реквизиты исполнителя</h3>
+          <p>Самозанятый Грейсер Алексей Алексеевич • ИНН 701716149901 • Тел.: +7 (912) 080-41-50 • Email: gresseir@mail.ru</p>
+        `
+      },
+      privacy: {
+        title: "Политика конфиденциальности",
+        html: `
+          <p><strong>Оператор:</strong> Грейсер Алексей Алексеевич (ИНН 701716149901, gresseir@mail.ru, +7 (912) 080-41-50).</p>
+          <p>Данные, вводимые в конструкторе (имя, возраст, увлечения ребёнка), обрабатываются локально в браузере пользователя для генерации PDF и не передаются третьим лицам.</p>
+        `
+      },
+      refund: {
+        title: "Условия оплаты и возврата средств",
+        html: `
+          <p>До оплаты пользователь может бесплатно скачать демонстрационный лист PDF и проверить отображение текста и качество печати.</p>
+          <p>Если после подтверждённой оплаты доступ к скачиванию PDF не был предоставлен по техническим причинам, напишите на <strong>gresseir@mail.ru</strong> или позвоните по номеру <strong>+7 (912) 080-41-50</strong> — мы выдадим файлы или вернём полную сумму оплаты в течение 24 часов.</p>
+        `
+      }
+    };
+
+    const legalModal = document.getElementById("legalModal");
+    document.querySelectorAll("[data-legal]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const doc = LEGAL_DOCS[btn.getAttribute("data-legal")] || LEGAL_DOCS.offer;
+        document.getElementById("legalModalTitle").textContent = doc.title;
+        document.getElementById("legalModalBody").innerHTML = doc.html;
+        legalModal.classList.remove("hidden");
+      });
+    });
+    document.getElementById("closeLegalModalBtn").addEventListener("click", () => legalModal.classList.add("hidden"));
+    legalModal.addEventListener("click", (e) => { if (e.target === legalModal) legalModal.classList.add("hidden"); });
+
+    // ВИДЖЕТ «ГДЕ И КАК РАСПЕЧАТАТЬ»
+    (function () {
+      const root = document.getElementById("printHelper");
+      if (root) {
+        const presets = {
+          letter:
+            "Здравствуйте! Нужно распечатать праздничный набор из готового PDF (листы А4, односторонняя цветная печать, масштаб строго 100% без подгонки под поля).\n" +
+            "• Бумага: плотная матовая или мелованная 160–200 г/м² (если есть — конверт можно на обычной 120–160 г/м²).\n" +
+            "• Дополнительно: подрезать листы по меткам реза на резаке.\n" +
+            "Подскажите, пожалуйста, стоимость и когда можно забрать?",
+          calendar:
+            "Здравствуйте! Нужно распечатать перекидной календарь из готового PDF (13 листов А4, односторонняя цветная печать, масштаб строго 100% без подгонки).\n" +
+            "• Бумага: мелованная матовая или полуглянцевая 170–200 г/м² (обложку можно поплотнее — 250–300 г/м²).\n" +
+            "• Сборка: на металлическую пружину с ригелем по короткой стороне.\n" +
+            "Подскажите, пожалуйста, стоимость и когда можно забрать?"
+        };
+
+        let currentMode = "letter";
+        const cityInput = root.querySelector("#phCityInput");
+        const link2gis = root.querySelector("#phLink2gis");
+        const linkYa = root.querySelector("#phLinkYa");
+        const tzText = root.querySelector("#phTzText");
+        const copyBtn = root.querySelector("#phCopyBtn");
+        const tabs = root.querySelectorAll(".ph-tab");
+
+        function updateMapLinks() {
+          const city = cityInput.value.trim();
+          const query = city ? `цветная печать копицентр ${city}` : "цветная печать копицентр";
+          const encoded = encodeURIComponent(query);
+          link2gis.href = `https://2gis.ru/search/${encoded}`;
+          linkYa.href = `https://yandex.ru/maps/?text=${encoded}`;
+        }
+
+        function renderMode(mode) {
+          currentMode = mode;
+          tzText.textContent = presets[mode];
+          tabs.forEach((btn) => btn.classList.toggle("active", btn.dataset.mode === mode));
+        }
+
+        tabs.forEach((btn) => btn.addEventListener("click", () => renderMode(btn.dataset.mode)));
+        cityInput.addEventListener("input", updateMapLinks);
+
+        copyBtn.addEventListener("click", async () => {
+          const text = presets[currentMode];
+          try {
+            await navigator.clipboard.writeText(text);
+          } catch (e) {
+            const ta = document.createElement("textarea");
+            ta.value = text;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+          }
+          const orig = copyBtn.textContent;
+          copyBtn.textContent = "✓ Скопировано! Можно вставлять в мессенджер";
+          copyBtn.classList.add("copied");
+          setTimeout(() => {
+            copyBtn.textContent = orig;
+            copyBtn.classList.remove("copied");
+          }, 2400);
+        });
+
+        renderMode("letter");
+        updateMapLinks();
+      }
+
+      const checkbox = document.getElementById("togglePrintHelper");
+      const wrapper = document.getElementById("printHelperWrapper");
+      if (checkbox && wrapper) {
+        function setPrintHelperVisible(show, shouldScroll = false) {
+          checkbox.checked = show;
+          wrapper.style.display = show ? "block" : "none";
+          if (show && shouldScroll) {
+            wrapper.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          }
+        }
+
+        checkbox.addEventListener("change", (e) => setPrintHelperVisible(e.target.checked, e.target.checked));
+
+        const params = new URLSearchParams(window.location.search);
+        if (params.get("paid") === "1" || params.has("InvId") || params.has("unlock")) {
+          setPrintHelperVisible(true, true);
+        }
+      }
+    })();
+
+    // СТАРТ
+    window.addEventListener("DOMContentLoaded", () => {
+      state.letterText = buildDefaultLetterText();
+      document.getElementById("letterBodyEditor").value = state.letterText;
+      buildGalleries();
+      initFromUrlAndDraft();
+      renderActivePreview();
+    });
+  </script>
+</body>
+</html>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <div style="font-weight:800;margin-bottom:6px;">Обрежьте письмо, грамоту и 1 край у оборота</div>
+          <div style="font-size:13.5px;color:var(--text-secondary);">Срежьте белые поля у Письма и Грамоты по меткам реза (получится аккуратный формат 174×246 мм без белых рамок), а у «Конверта 2» срежьте левую полосу 3 см.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <div style="font-weight:800;margin-bottom:6px;">Склейте 2 листа конверта по 3 краям</div>
+          <div style="font-size:13.5px;color:var(--text-secondary);">Промажьте 3 края полоской клея 1 см (или тонким двусторонним скотчем), соедините оба листа рисунком наружу, вложите письмо с грамотой плоско и загните клапан назад!</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОДВАЛ С РЕКВИЗИТАМИ -->
+  <footer id="contacts" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-heading">Мастерская Деда Мороза</div>
+          <p style="margin:0;line-height:1.55;">
+            Онлайн-конструктор именных новогодних писем, похвальных грамот, больших конвертов из 2 листов A4 и квестов в PDF для самостоятельной печати. Автоматическая выдача сразу после оплаты.
+          </p>
+          <div class="pay-badges">
+            <span class="pay-badge">МИР</span>
+            <span class="pay-badge">Visa</span>
+            <span class="pay-badge">Mastercard</span>
+            <span class="pay-badge">СБП QR</span>
+            <span class="pay-badge">ЮMoney</span>
+            <span class="pay-badge">SberPay</span>
+            <span class="pay-badge">T-Pay</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-heading">Реквизиты исполнителя</div>
+          <ul class="footer-list">
+            <li><strong>Статус:</strong> Самозанятый (плательщик НПД)</li>
+            <li><strong>ФИО:</strong> Грейсер Алексей Алексеевич</li>
+            <li><strong>ИНН:</strong> 701716149901</li>
+            <li><strong>Сайт:</strong> <a href="https://ny.gresseir.ru" style="color:var(--crimson);font-weight:600;">ny.gresseir.ru</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Контакты и документы</div>
+          <ul class="footer-list">
+            <li><strong>Телефон:</strong> <a href="tel:+79120804150" style="color:var(--text-main);font-weight:700;">+7 (912) 080-41-50</a></li>
+            <li><strong>Email:</strong> <a href="mailto:gresseir@mail.ru" style="color:var(--crimson);font-weight:700;">gresseir@mail.ru</a></li>
+            <li><button type="button" class="footer-link" data-legal="offer">Договор публичной оферты</button></li>
+            <li><button type="button" class="footer-link" data-legal="privacy">Политика конфиденциальности</button></li>
+            <li><button type="button" class="footer-link" data-legal="refund">Условия оплаты и возврата</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026–2027 Мастерская Деда Мороза (ny.gresseir.ru) — Грейсер Алексей Алексеевич, ИНН 701716149901</span>
+        <span>Приём платежей и чеки НПД: Robokassa</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- МОДАЛКА ОПЛАТЫ (РОБОКАССА) -->
+  <div id="paymentModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <strong style="font-size:15px;">Оплата заказа • Робокасса</strong>
+        <button id="closePayModalBtn" type="button" class="btn btn-ghost btn-sm">✕</button>
+      </div>
+      <div class="modal-body">
+        <div style="background:var(--crimson-soft);border:1px solid var(--crimson-border);border-radius:14px;padding:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;">
+          <div>
+            <div style="font-size:12px;color:var(--text-secondary);font-weight:600;">Выбранный тариф:</div>
+            <div id="modalTariffName" style="font-size:15px;font-weight:800;">Набор «Волшебный 4 в 1»</div>
+          </div>
+          <div id="modalTariffPrice" style="font-size:24px;font-weight:800;color:var(--crimson);white-space:nowrap;">499 ₽</div>
+        </div>
+
+        <div style="border:1px solid var(--border-light);border-radius:14px;padding:12px 14px;background:var(--bg-subtle);font-size:12.5px;color:var(--text-secondary);">
+          <strong>СБП, Карта РФ (МИР/Visa/MC), ЮMoney, SberPay</strong><br />
+          Чек самозанятого (НПД) от Грейсер А.А. формируется автоматически через «Робочеки».
+        </div>
+
+        <div>
+          <label class="field-label" for="payerEmailInput">Email для электронного чека (необязательно)</label>
+          <input id="payerEmailInput" type="email" class="field-input" placeholder="name@yandex.ru" />
+          <button id="proceedRobokassaBtn" type="button" class="btn btn-crimson btn-full" style="margin-top:10px;">
+            Перейти к оплате в Робокассу →
+          </button>
+          <div style="font-size:11px;color:var(--text-muted);text-align:center;margin-top:8px;">
+            Нажимая кнопку, вы принимаете
+            <button type="button" class="footer-link" style="font-size:11px;" data-legal="offer">Публичную оферту</button>
+            и
+            <button type="button" class="footer-link" style="font-size:11px;" data-legal="privacy">Политику конфиденциальности</button>.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- МОДАЛКА ЗАЯВКИ НА VIP (2 499 ₽) -->
+  <div id="vipOrderModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <strong style="font-size:15px;">✨ Заявка на индивидуальное оформление (2 499 ₽)</strong>
+        <button id="closeVipModalBtn" type="button" class="btn btn-ghost btn-sm">✕</button>
+      </div>
+      <div class="modal-body">
+        <div style="font-size:13px;color:var(--text-secondary);background:var(--gold-soft);border:1px solid var(--gold-border);border-radius:12px;padding:11px 13px;">
+          Расскажите о пожеланиях — дизайнер свяжется с вами в течение 1–2 часов, обсудит сюжет и иллюстрации, и только после согласования вы оплатите заказ.
+        </div>
+        <div>
+          <label class="field-label" for="vipParentName">Ваше имя</label>
+          <input id="vipParentName" type="text" class="field-input" placeholder="Например: Анна" />
+        </div>
+        <div>
+          <label class="field-label" for="vipContact">Telegram или телефон для связи</label>
+          <input id="vipContact" type="text" class="field-input" placeholder="@username или +7 (999) 000-00-00" />
+        </div>
+        <div>
+          <label class="field-label" for="vipWishes">Пожелания к сюжету, оформлению и срокам</label>
+          <textarea id="vipWishes" class="field-textarea" style="min-height:95px;" placeholder="Любимые герои ребёнка, пожелания к стилю иллюстраций, нужно ли стилизовать по фото..."></textarea>
+        </div>
+        <button id="submitVipOrderBtn" type="button" class="btn btn-gold btn-full">
+          Отправить заявку мастеру
+        </button>
+        <div style="font-size:11.5px;color:var(--text-muted);text-align:center;">
+          Или напишите напрямую: <a href="mailto:gresseir@mail.ru" style="color:var(--crimson);font-weight:700;">gresseir@mail.ru</a> • <a href="tel:+79120804150" style="font-weight:700;">+7 (912) 080-41-50</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- МОДАЛКА ПРИМЕРА VIP -->
+  <div id="vipExampleModal" class="modal-backdrop hidden">
+    <div class="modal-card legal-wide">
+      <div class="modal-header">
+        <strong style="font-size:15px;">Пример индивидуального оформления (VIP • 2 499 ₽)</strong>
+        <button id="closeVipExampleBtn" type="button" class="btn btn-ghost btn-sm">✕</button>
+      </div>
+      <div class="modal-body">
+        <div style="background:var(--bg-subtle);border:2px dashed var(--border-strong);border-radius:16px;padding:28px 20px;text-align:center;">
+          <div style="font-size:34px;margin-bottom:8px;">🎨📜✨</div>
+          <div style="font-size:16px;font-weight:800;margin-bottom:6px;">Галерея готового VIP-набора скоро появится здесь</div>
+          <p style="margin:0 auto 14px;max-width:480px;font-size:13.5px;color:var(--text-secondary);">
+            В индивидуальный набор входят: авторское письмо с уникальным сюжетом, персональные иллюстрации (в том числе по фото ребёнка), именной конверт, похвальная грамота и домашний квест под планировку вашей квартиры.
+          </p>
+          <button id="vipExampleToOrderBtn" type="button" class="btn btn-gold">
+            Запросить примеры и обсудить заказ
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- МОДАЛКА ПРАВОВЫХ ДОКУМЕНТОВ -->
+  <div id="legalModal" class="modal-backdrop hidden">
+    <div class="modal-card legal-wide">
+      <div class="modal-header">
+        <strong id="legalModalTitle" style="font-size:15px;">Договор публичной оферты</strong>
+        <button id="closeLegalModalBtn" type="button" class="btn btn-ghost btn-sm">✕</button>
+      </div>
+      <div class="modal-body">
+        <div id="legalModalBody" class="legal-content"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast">Готово</div>
+
+  <script>
+    const API_BASE = "/api";
+    const DRAFT_KEY = "ny_gresseir_draft_v3";
+
+    // 150 DPI A4: 210x297 мм -> 1240x1754 px (~5.905 px/мм)
+    const PAGE_W = 1240;
+    const PAGE_H = 1754;
+    const LAND_W = 1754;
+    const LAND_H = 1240;
+    const SAFE_PRINT_PX = 48; // ~8 мм безопасное поле для принтеров с полями
+
+    // Обрезной размер Письма и Грамоты: 174x246 мм (1026x1452 px) — равномерный масштаб 0.8278
+    const TRIM_SCALE = 1452 / PAGE_H;
+    const TRIM_W = Math.round(PAGE_W * TRIM_SCALE);
+    const TRIM_H = 1452;
+    const TRIM_X = Math.round((PAGE_W - TRIM_W) / 2);
+    const TRIM_Y = Math.round((PAGE_H - TRIM_H) / 2);
+
+    // 6 БЛАНКОВ ПИСЕМ И ГРАМОТ (assets/templates/*.png)
+    const LETTER_TEMPLATES = [
+      {
+        id: "soviet",
+        name: "Советская открытка",
+        sub: "Снегири и рябина",
+        badge: "Хит",
+        icon: "🐦",
+        accent: "#9f1239",
+        ink: "#231c18",
+        paperFallback: "#f7ecd7",
+        frameFallback: "#9f1239",
+        safe: { x: 335, y: 495, w: 605, h: 775, titleSize: 40, subSize: 16, sealX: 770, sealY: 1355, signX: 345, signY: 1350 }
+      },
+      {
+        id: "winter-blue",
+        name: "Зимняя сказка",
+        sub: "Синий и золото",
+        badge: "Премиум",
+        icon: "❄️",
+        accent: "#102a5c",
+        ink: "#172033",
+        paperFallback: "#f8fbff",
+        frameFallback: "#102a5c",
+        safe: { x: 215, y: 270, w: 810, h: 1120, titleSize: 56, subSize: 21, sealX: 920, sealY: 1475, signX: 235, signY: 1470 }
+      },
+      {
+        id: "forest-kids",
+        name: "Лесные зверята",
+        sub: "Малышам 2–6 лет",
+        badge: "Малышам",
+        icon: "🦊",
+        accent: "#0f5132",
+        ink: "#1f2937",
+        paperFallback: "#faf8f1",
+        frameFallback: "#0f5132",
+        safe: { x: 185, y: 190, w: 870, h: 970, titleSize: 54, subSize: 20, sealX: 930, sealY: 1235, signX: 205, signY: 1230 }
+      },
+      {
+        id: "express-boy",
+        name: "Волшебный экспресс",
+        sub: "Паровоз и Щелкунчик",
+        badge: "Мальчику",
+        icon: "🚂",
+        accent: "#991b1b",
+        ink: "#241b16",
+        paperFallback: "#f7eedc",
+        frameFallback: "#991b1b",
+        safe: { x: 245, y: 315, w: 750, h: 830, titleSize: 50, subSize: 20, sealX: 880, sealY: 1205, signX: 265, signY: 1200 }
+      },
+      {
+        id: "crystal-girl",
+        name: "Хрустальная сказка",
+        sub: "Снежинки и огоньки",
+        badge: "Девочке",
+        icon: "✨",
+        accent: "#5b21b6",
+        ink: "#1e293b",
+        paperFallback: "#f9f7ff",
+        frameFallback: "#6d28d9",
+        safe: { x: 255, y: 310, w: 730, h: 960, titleSize: 50, subSize: 20, sealX: 875, sealY: 1365, signX: 275, signY: 1360 }
+      },
+      {
+        id: "parchment",
+        name: "Королевский пергамент",
+        sub: "Золото и бархат",
+        badge: "Грамота",
+        icon: "📜",
+        accent: "#881337",
+        ink: "#261c15",
+        paperFallback: "#f5e7cb",
+        frameFallback: "#b45309",
+        safe: { x: 240, y: 310, w: 760, h: 1020, titleSize: 52, subSize: 20, sealX: 885, sealY: 1415, signX: 260, signY: 1410 }
+      }
+    ];
+
+    // 6 ИЛЛЮСТРАЦИЙ КОНВЕРТОВ (assets/envelopes/*.png, формат 4:3)
+    const ENVELOPE_TEMPLATES = [
+      { id: "env-retro", name: "Советская классика", sub: "Красная шуба и снегирь", badge: "Хит", icon: "🎅", bg: "#fbf7ef", accent: "#9f1239" },
+      { id: "env-retro2", name: "Зимний фонарик", sub: "Синяя шуба • акварель", badge: "Нежный", icon: "🏮", bg: "#f9f8f6", accent: "#1e3a8a" },
+      { id: "env-fairytale", name: "Русская сказка", sub: "Красная шуба и посох", badge: "Сказка", icon: "❄️", bg: "#fcfcfc", accent: "#9f1239" },
+      { id: "env-fairytale2", name: "Подарок от Деда", sub: "Синяя шуба и подарок", badge: "Яркий", icon: "🎁", bg: "#fffcf7", accent: "#1d4ed8" },
+      { id: "env-3d-classic", name: "3D с фонариком", sub: "Красная шуба • 3D", badge: "3D-хит", icon: "✨", bg: "#f8f9fa", accent: "#991b1b" },
+      { id: "env-3d-classic2", name: "Синяя 3D-сказка", sub: "Синяя шуба • 3D", badge: "Новый", icon: "👑", bg: "#ffffff", accent: "#1e40af" }
+    ];
+
+    const loadedImages = {};
+
+    function loadAssetWithFallback(key, basePath, onDone) {
+      const exts = [".png", ".jpg", ".webp"];
+      let idx = 0;
+      const tryNext = () => {
+        if (idx >= exts.length) {
+          loadedImages[key] = null;
+          onDone && onDone(null, null);
+          return;
+        }
+        const url = basePath + exts[idx++];
+        const img = new Image();
+        img.onload = () => {
+          loadedImages[key] = img;
+          onDone && onDone(img, url);
+        };
+        img.onerror = tryNext;
+        img.src = url;
+      };
+      tryNext();
+    }
+
+    const state = {
+      name: "Алиса",
+      gender: "girl",
+      age: 6,
+      tone: "warm",
+      praise: "научилась читать по слогам, помогала маме и красиво рисовала",
+      hobby: "собирать пазлы, танцевать и придумывать сказки",
+      pet: "кот Барсик",
+      gift: "волшебный набор для творчества",
+      city: "г. Москва",
+      templateId: "soviet",
+      envelopeId: "env-retro",
+      activeDoc: "letter",
+      letterText: "",
+      manualTextEdited: false,
+      paidTariff: null,
+      orderId: null,
+      selectedModalTariff: 499
+    };
+
+    const previewCanvas = document.getElementById("previewCanvas");
+    const pCtx = previewCanvas.getContext("2d");
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 3600);
+    }
+
+    function getAgeWord(age) {
+      const n = Math.abs(Number(age)) % 100;
+      const n1 = n % 10;
+      if (n > 10 && n < 20) return "лет";
+      if (n1 > 1 && n1 < 5) return "года";
+      if (n1 === 1) return "год";
+      return "лет";
+    }
+
+    function buildDefaultLetterText() {
+      const name = state.name.trim() || "Дружок";
+      const isBoy = state.gender === "boy";
+      const age = Number(state.age) || 6;
+      const praise = state.praise.trim() || (isBoy ? "был добрым, смелым и старательным" : "была доброй, умной и старательной");
+      const hobby = state.hobby.trim() || "узнавать новое и творить чудеса";
+      const pet = state.pet.trim();
+      const gift = state.gift.trim() || "самый чудесный подарок";
+
+      const greet = isBoy ? `Здравствуй, дорогой ${name}!` : `Здравствуй, дорогая ${name}!`;
+      const grown = isBoy
+        ? `Тебе уже ${age} ${getAgeWord(age)} — ты стал совсем взрослым и самостоятельным!`
+        : `Тебе уже ${age} ${getAgeWord(age)} — ты стала совсем взрослой и самостоятельной!`;
+
+      let intro = "Пишет тебе Дедушка Мороз из заснеженного Великого Устюга. В моём тереме сейчас кружат пушистые снежинки, Снегурочка заваривает душистый чай, а я перелистываю Большую Книгу Добрых Дел за 2026 год.";
+      if (state.tone === "magic") {
+        intro = "Шлю тебе тёплый привет прямо из хрустального терема в Великом Устюге! Мои волшебные часы уже отсчитывают дни до 2027 года, а звёздное зеркало рассказало мне много чудесного о тебе.";
+      } else if (state.tone === "funny") {
+        intro = "Ого-го, привет из морозного Великого Устюга! Мои снеговики чуть не рассыпали мешок со снежками, пока несли мне новости про тебя — говорят, в 2026 году ты просто молодец!";
+      }
+
+      const petLine = pet
+        ? ` Передавай большой морозный привет, когда рядом будет ${pet} — я уверен, вы отличная команда!`
+        : "";
+
+      return [
+        greet,
+        intro,
+        `${grown} Я особенно горжусь тем, что в этом году ты ${praise}. Поверь, в моей волшебной записной книжке твои успехи стоят на самой почётной странице!`,
+        `А ещё мои лесные друзья рассказали по секрету, что тебе очень нравится ${hobby}. Обязательно продолжай заниматься любимым делом в новом году — у тебя настоящий талант!${petLine}`,
+        `Я уже слышал, что твоя заветная мечта — ${gift}, и шепнул помощникам, чтобы они очень внимательно подготовили твой сюрприз под новогоднюю ёлку. Желаю тебе в 2027 году крепкого здоровья, весёлых приключений, верных друзей и чтобы каждый день приносил маленькое чудо!`,
+        "Крепко обнимаю и до встречи в новогоднюю ночь!\nТвой Дедушка Мороз."
+      ].join("\n\n");
+    }
+
+    function getActiveTemplate() {
+      return LETTER_TEMPLATES.find((t) => t.id === state.templateId) || LETTER_TEMPLATES[0];
+    }
+
+    function getActiveEnvelope() {
+      return ENVELOPE_TEMPLATES.find((e) => e.id === state.envelopeId) || ENVELOPE_TEMPLATES[0];
+    }
+
+    function isLandscapeDoc(docKey) {
+      return docKey === "envelopeFront" || docKey === "envelopeBack";
+    }
+
+    function drawCoverImage(ctx, img, x, y, w, h) {
+      const imgRatio = img.width / img.height;
+      const boxRatio = w / h;
+      let sw, sh, sx, sy;
+      if (imgRatio > boxRatio) {
+        sh = img.height;
+        sw = sh * boxRatio;
+        sx = (img.width - sw) / 2;
+        sy = 0;
+      } else {
+        sw = img.width;
+        sh = sw / boxRatio;
+        sx = 0;
+        sy = (img.height - sh) / 2;
+      }
+      ctx.drawImage(img, sx, sy, sw, sh, x, y, w, h);
+    }
+
+    function drawFallbackFrame(ctx, tpl) {
+      ctx.fillStyle = tpl.paperFallback;
+      ctx.fillRect(0, 0, PAGE_W, PAGE_H);
+      ctx.strokeStyle = tpl.frameFallback;
+      ctx.lineWidth = 10;
+      ctx.strokeRect(48, 48, PAGE_W - 96, PAGE_H - 96);
+      ctx.strokeStyle = "#d4af37";
+      ctx.lineWidth = 3;
+      ctx.strokeRect(66, 66, PAGE_W - 132, PAGE_H - 132);
+    }
+
+    function drawTrimMarksAndFrame(ctx, labelText) {
+      ctx.save();
+      ctx.strokeStyle = "#94a3b8";
+      ctx.lineWidth = 2;
+      ctx.setLineDash([8, 6]);
+      ctx.strokeRect(TRIM_X, TRIM_Y, TRIM_W, TRIM_H);
+      ctx.setLineDash([]);
+
+      const gap = 12;
+      const len = 34;
+      ctx.strokeStyle = "#475569";
+      ctx.lineWidth = 2.5;
+      const corners = [
+        [TRIM_X, TRIM_Y, -1, -1],
+        [TRIM_X + TRIM_W, TRIM_Y, 1, -1],
+        [TRIM_X, TRIM_Y + TRIM_H, -1, 1],
+        [TRIM_X + TRIM_W, TRIM_Y + TRIM_H, 1, 1]
+      ];
+      for (const [cx, cy, dx, dy] of corners) {
+        ctx.beginPath();
+        ctx.moveTo(cx + dx * gap, cy);
+        ctx.lineTo(cx + dx * (gap + len), cy);
+        ctx.moveTo(cx, cy + dy * gap);
+        ctx.lineTo(cx, cy + dy * (gap + len));
+        ctx.stroke();
+      }
+
+      ctx.fillStyle = "#64748b";
+      ctx.font = "600 20px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText(labelText, PAGE_W / 2, TRIM_Y - 46);
+      ctx.fillStyle = "#94a3b8";
+      ctx.font = "500 18px sans-serif";
+      ctx.fillText("Печатайте в масштабе 100% на любом принтере A4 • После обрезки лист войдёт в конверт 2×A4 без сгиба", PAGE_W / 2, TRIM_Y + TRIM_H + 62);
+      ctx.restore();
+    }
+
+    function drawWaxSeal(ctx, cx, cy, r, accent) {
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.shadowColor = "rgba(0,0,0,0.22)";
+      ctx.shadowBlur = 12;
+      ctx.shadowOffsetY = 4;
+
+      ctx.beginPath();
+      const bumps = 18;
+      for (let i = 0; i <= bumps * 2; i++) {
+        const ang = (i * Math.PI) / bumps;
+        const rad = i % 2 === 0 ? r : r * 0.93;
+        const px = Math.cos(ang) * rad;
+        const py = Math.sin(ang) * rad;
+        if (i === 0) ctx.moveTo(px, py);
+        else ctx.lineTo(px, py);
+      }
+      ctx.closePath();
+      ctx.fillStyle = accent;
+      ctx.fill();
+
+      ctx.shadowColor = "transparent";
+      ctx.strokeStyle = "rgba(255,255,255,0.45)";
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.arc(0, 0, r * 0.76, 0, Math.PI * 2);
+      ctx.stroke();
+
+      ctx.fillStyle = "#fff8eb";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.font = "700 14px Georgia, serif";
+      ctx.fillText("ВЕЛИКИЙ", 0, -14);
+      ctx.font = "700 18px Georgia, serif";
+      ctx.fillText("★", 0, 2);
+      ctx.font = "700 14px Georgia, serif";
+      ctx.fillText("УСТЮГ", 0, 19);
+      ctx.restore();
+    }
+
+    function drawSignatureFlourish(ctx, x, y, accent) {
+      ctx.save();
+      ctx.strokeStyle = accent;
+      ctx.lineWidth = 3.2;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.moveTo(x, y);
+      ctx.bezierCurveTo(x + 28, y - 42, x + 64, y - 34, x + 52, y - 6);
+      ctx.bezierCurveTo(x + 42, y + 14, x + 82, y - 24, x + 122, y - 10);
+      ctx.bezierCurveTo(x + 150, y, x + 90, y + 18, x + 22, y + 16);
+      ctx.stroke();
+
+      ctx.fillStyle = "#4b5563";
+      ctx.font = "italic 19px Georgia, serif";
+      ctx.textAlign = "left";
+      ctx.fillText("Дедушка Мороз • Декабрь 2026", x, y + 44);
+      ctx.restore();
+    }
+
+    function drawWatermark(ctx, w, h) {
+      ctx.save();
+      ctx.translate(w / 2, h / 2);
+      ctx.rotate(-Math.PI / 5);
+      ctx.fillStyle = "rgba(159, 18, 57, 0.13)";
+      ctx.font = "800 84px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("ОБРАЗЕЦ • ny.gresseir.ru", 0, -220);
+      ctx.fillText("ОБРАЗЕЦ • ny.gresseir.ru", 0, 40);
+      ctx.fillText("ОБРАЗЕЦ • ny.gresseir.ru", 0, 300);
+      ctx.restore();
+    }
+
+    function wrapParagraphs(ctx, text, maxWidth) {
+      const result = [];
+      const paras = String(text || "").split("\n");
+      for (const p of paras) {
+        if (!p.trim()) {
+          result.push({ text: "", isSpacer: true });
+          continue;
+        }
+        const words = p.trim().split(/\s+/);
+        let line = "";
+        for (const w of words) {
+          const test = line ? `${line} ${w}` : w;
+          if (ctx.measureText(test).width > maxWidth && line) {
+            result.push({ text: line, isSpacer: false });
+            line = w;
+          } else {
+            line = test;
+          }
+        }
+        if (line) result.push({ text: line, isSpacer: false });
+      }
+      return result;
+    }
+
+    // ЛИСТ 1: ИМЕННОЕ ПИСЬМО С ПОЛЯМИ ПОД ОБРЕЗКУ (174x246 мм НА A4)
+    function renderLetterPage(ctx, withWatermark) {
+      const tpl = getActiveTemplate();
+      const img = loadedImages["tpl_" + tpl.id];
+
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, PAGE_W, PAGE_H);
+
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(TRIM_X, TRIM_Y, TRIM_W, TRIM_H);
+      ctx.clip();
+      ctx.translate(TRIM_X, TRIM_Y);
+      ctx.scale(TRIM_SCALE, TRIM_SCALE);
+
+      if (img) drawCoverImage(ctx, img, 0, 0, PAGE_W, PAGE_H);
+      else drawFallbackFrame(ctx, tpl);
+
+      const s = tpl.safe;
+      const centerX = s.x + s.w / 2;
+
+      ctx.textAlign = "center";
+      ctx.fillStyle = tpl.accent;
+      ctx.font = `700 ${s.subSize}px Georgia, serif`;
+      ctx.fillText("★ ПОЧТА ДЕДА МОРОЗА • ВЕЛИКИЙ УСТЮГ ★", centerX, s.y, s.w);
+
+      ctx.font = `italic 700 ${s.titleSize}px Georgia, serif`;
+      ctx.fillText("Письмо с Новым 2027 годом!", centerX, s.y + s.titleSize + 14, s.w);
+
+      ctx.strokeStyle = "#d4af37";
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.moveTo(centerX - 150, s.y + s.titleSize + 36);
+      ctx.lineTo(centerX + 150, s.y + s.titleSize + 36);
+      ctx.stroke();
+
+      const bodyTop = s.y + s.titleSize + 72;
+      const availH = s.h - (bodyTop - s.y);
+      let fontSize = 27;
+      let lines = [];
+      let lineHeight = 38;
+
+      while (fontSize >= 18) {
+        ctx.font = `400 ${fontSize}px Georgia, serif`;
+        lineHeight = Math.round(fontSize * 1.38);
+        lines = wrapParagraphs(ctx, state.letterText, s.w);
+        const totalH = lines.reduce((acc, l) => acc + (l.isSpacer ? Math.round(lineHeight * 0.48) : lineHeight), 0);
+        if (totalH <= availH) break;
+        fontSize -= 1;
+      }
+
+      ctx.textAlign = "left";
+      ctx.fillStyle = tpl.ink;
+      let curY = bodyTop;
+      for (const l of lines) {
+        if (l.isSpacer) curY += Math.round(lineHeight * 0.48);
+        else {
+          ctx.fillText(l.text, s.x, curY);
+          curY += lineHeight;
+        }
+      }
+
+      drawSignatureFlourish(ctx, s.signX, s.signY, tpl.accent);
+      drawWaxSeal(ctx, s.sealX, s.sealY, 58, tpl.accent);
+      ctx.restore();
+
+      drawTrimMarksAndFrame(ctx, "✂ Письмо от Деда Мороза — обрежьте белые поля по пунктирной рамке (174 × 246 мм)");
+      if (withWatermark) drawWatermark(ctx, PAGE_W, PAGE_H);
+    }
+
+    // ЛИСТ 2: ПОХВАЛЬНАЯ ГРАМОТА С ПОЛЯМИ ПОД ОБРЕЗКУ (174x246 мм НА A4)
+    function renderDiplomaPage(ctx, withWatermark) {
+      const tpl = getActiveTemplate();
+      const img = loadedImages["tpl_" + tpl.id];
+      const name = state.name.trim() || "Алиса";
+      const isBoy = state.gender === "boy";
+      const praise = state.praise.trim() || "добрые дела и старание";
+
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, PAGE_W, PAGE_H);
+
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(TRIM_X, TRIM_Y, TRIM_W, TRIM_H);
+      ctx.clip();
+      ctx.translate(TRIM_X, TRIM_Y);
+      ctx.scale(TRIM_SCALE, TRIM_SCALE);
+
+      if (img) drawCoverImage(ctx, img, 0, 0, PAGE_W, PAGE_H);
+      else drawFallbackFrame(ctx, tpl);
+
+      const s = tpl.safe;
+      const cx = s.x + s.w / 2;
+
+      ctx.textAlign = "center";
+      ctx.fillStyle = "#b45309";
+      ctx.font = "700 22px Georgia, serif";
+      ctx.fillText("ОФИЦИАЛЬНЫЙ ДОКУМЕНТ ВОЛШЕБНОЙ КАНЦЕЛЯРИИ", cx, s.y + 18, s.w);
+
+      ctx.fillStyle = tpl.accent;
+      ctx.font = `800 ${Math.min(72, s.titleSize + 18)}px Georgia, serif`;
+      ctx.fillText("ПОХВАЛЬНАЯ", cx, s.y + 108, s.w);
+      ctx.fillText("ГРАМОТА", cx, s.y + 182, s.w);
+
+      ctx.fillStyle = tpl.ink;
+      ctx.font = "italic 30px Georgia, serif";
+      ctx.fillText("Настоящей грамотой награждается", cx, s.y + 265, s.w);
+
+      ctx.fillStyle = tpl.accent;
+      ctx.font = "italic 700 66px Georgia, serif";
+      ctx.fillText(name, cx, s.y + 355, s.w);
+
+      ctx.strokeStyle = "#d4af37";
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(cx - 210, s.y + 378);
+      ctx.lineTo(cx + 210, s.y + 378);
+      ctx.stroke();
+
+      ctx.fillStyle = tpl.ink;
+      ctx.font = "400 26px Georgia, serif";
+      const certText = `За отличное поведение, доброе сердце, смелость и замечательные успехи в 2026 году — ведь ты ${praise}!\n\n${isBoy ? "Внесён" : "Внесена"} в Золотой Список самых послушных и талантливых детей на весь 2027 год!`;
+      const lines = wrapParagraphs(ctx, certText, s.w - 30);
+      let y = s.y + 445;
+      for (const l of lines) {
+        if (l.isSpacer) y += 22;
+        else {
+          ctx.fillText(l.text, cx, y);
+          y += 40;
+        }
+      }
+
+      drawSignatureFlourish(ctx, s.signX, s.signY, tpl.accent);
+      drawWaxSeal(ctx, s.sealX, s.sealY, 64, tpl.accent);
+      ctx.restore();
+
+      drawTrimMarksAndFrame(ctx, "✂ Похвальная грамота — обрежьте белые поля по пунктирной рамке (174 × 246 мм)");
+      if (withWatermark) drawWatermark(ctx, PAGE_W, PAGE_H);
+    }
+
+    // ЛИСТ 3 (АЛЬБОМНЫЙ A4): КОНВЕРТ — ЛИЦЕВАЯ СТОРОНА + КЛАПАН СПРАВА (С БЕЗОПАСНЫМИ ПОЛЯМИ 8 ММ)
+    function renderEnvelopeFrontPage(ctx, withWatermark) {
+      const env = getActiveEnvelope();
+      const envImg = loadedImages["env_" + env.id];
+      const name = state.name.trim() || "Алиса";
+      const city = state.city.trim() || "г. Москва";
+
+      ctx.save();
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, LAND_W, LAND_H);
+
+      const m = SAFE_PRINT_PX;
+      const flapW = 177;
+      const foldX = LAND_W - flapW;
+
+      const frontX = m;
+      const frontY = m;
+      const frontW = foldX - m;
+      const frontH = LAND_H - m * 2;
+
+      // Правый клапан (загибается назад на Лист 2)
+      ctx.fillStyle = "#faf6ee";
+      ctx.fillRect(foldX, frontY, LAND_W - m - foldX, frontH);
+      ctx.strokeStyle = "#cbd5e1";
+      ctx.lineWidth = 2;
+      ctx.strokeRect(foldX, frontY, LAND_W - m - foldX, frontH);
+
+      ctx.save();
+      ctx.translate(foldX + (LAND_W - m - foldX) / 2, LAND_H / 2);
+      ctx.rotate(-Math.PI / 2);
+      ctx.fillStyle = "#64748b";
+      ctx.font = "700 22px sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText("◀ КЛАПАН КОНВЕРТА (СОГНИТЕ НАЗАД ПО ПУНКТИРУ) ◀", 0, 0);
+      ctx.restore();
+
+      // Основная лицевая часть конверта
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(frontX, frontY, frontW, frontH);
+      ctx.clip();
+
+      ctx.fillStyle = env.bg;
+      ctx.fillRect(frontX, frontY, frontW, frontH);
+
+      if (envImg) {
+        const drawH = frontH;
+        const drawW = Math.round(drawH * (envImg.width / envImg.height));
+        ctx.drawImage(envImg, frontX, frontY, drawW, drawH);
+
+        const blendStart = frontX + Math.round(drawW * 0.56);
+        const blendEnd = frontX + Math.min(frontW, drawW + 20);
+        const grad = ctx.createLinearGradient(blendStart, 0, blendEnd, 0);
+        grad.addColorStop(0, "rgba(255,255,255,0)");
+        grad.addColorStop(0.7, "rgba(255,255,255,0.88)");
+        grad.addColorStop(1, env.bg);
+        ctx.fillStyle = grad;
+        ctx.fillRect(blendStart, frontY, frontW - (blendStart - frontX), frontH);
+      }
+
+      ctx.strokeStyle = env.accent;
+      ctx.lineWidth = 6;
+      ctx.strokeRect(frontX + 20, frontY + 20, frontW - 40, frontH - 40);
+      ctx.strokeStyle = "#d4af37";
+      ctx.lineWidth = 2;
+      ctx.strokeRect(frontX + 32, frontY + 32, frontW - 64, frontH - 64);
+
+      // Почтовая марка
+      const stampW = 170;
+      const stampH = 200;
+      const stampX = frontX + frontW - stampW - 58;
+      const stampY = frontY + 58;
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(stampX, stampY, stampW, stampH);
+      ctx.strokeStyle = env.accent;
+      ctx.lineWidth = 4;
+      ctx.setLineDash([10, 7]);
+      ctx.strokeRect(stampX, stampY, stampW, stampH);
+      ctx.setLineDash([]);
+      ctx.fillStyle = env.accent;
+      ctx.font = "700 62px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("❄", stampX + stampW / 2, stampY + 86);
+      ctx.font = "800 19px sans-serif";
+      ctx.fillText("ПОЧТА", stampX + stampW / 2, stampY + 128);
+      ctx.fillText("ДЕДА МОРОЗА", stampX + stampW / 2, stampY + 154);
+      ctx.font = "700 21px monospace";
+      ctx.fillText("2027", stampX + stampW / 2, stampY + 184);
+
+      // Штемпель Великий Устюг
+      ctx.save();
+      ctx.translate(stampX - 96, stampY + 110);
+      ctx.rotate(-0.18);
+      ctx.strokeStyle = "rgba(159, 18, 57, 0.55)";
+      ctx.lineWidth = 3.5;
+      ctx.beginPath();
+      ctx.arc(0, 0, 68, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(0, 0, 52, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.fillStyle = "rgba(159, 18, 57, 0.75)";
+      ctx.font = "700 16px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("ВЕЛИКИЙ", 0, -16);
+      ctx.fillText("УСТЮГ", 0, 5);
+      ctx.fillText("162390", 0, 26);
+      ctx.restore();
+
+      // Адресный блок справа
+      const addrX = frontX + 860;
+      const addrW = 600;
+
+      ctx.textAlign = "left";
+      ctx.fillStyle = "#64748b";
+      ctx.font = "700 22px sans-serif";
+      ctx.fillText("ОТ КОГО:", addrX, frontY + 390);
+      ctx.fillStyle = "#182032";
+      ctx.font = "italic 700 38px Georgia, serif";
+      ctx.fillText("Дедушка Мороз и Снегурочка", addrX, frontY + 440);
+      ctx.font = "400 26px Georgia, serif";
+      ctx.fillStyle = "#475569";
+      ctx.fillText("162390, г. Великий Устюг, Волшебный Терем", addrX, frontY + 484);
+
+      ctx.strokeStyle = "rgba(148, 163, 184, 0.55)";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(addrX, frontY + 528);
+      ctx.lineTo(addrX + addrW, frontY + 528);
+      ctx.stroke();
+
+      ctx.fillStyle = env.accent;
+      ctx.font = "800 24px sans-serif";
+      ctx.fillText("ПОЛУЧАТЕЛЬ (ЛИЧНО В РУКИ):", addrX, frontY + 592);
+
+      ctx.fillStyle = "#182032";
+      ctx.font = "italic 700 62px Georgia, serif";
+      ctx.fillText(name, addrX, frontY + 676);
+
+      ctx.font = "400 34px Georgia, serif";
+      ctx.fillStyle = "#334155";
+      ctx.fillText(city, addrX, frontY + 738);
+
+      ctx.strokeStyle = "#cbd5e1";
+      ctx.lineWidth = 2.5;
+      ctx.setLineDash([6, 6]);
+      ctx.beginPath();
+      ctx.moveTo(addrX, frontY + 764);
+      ctx.lineTo(addrX + addrW, frontY + 764);
+      ctx.moveTo(addrX, frontY + 834);
+      ctx.lineTo(addrX + addrW, frontY + 834);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      ctx.fillStyle = env.accent;
+      ctx.font = "700 22px sans-serif";
+      ctx.fillText("★ СРОЧНАЯ НОВОГОДНЯЯ ДОСТАВКА • БЕЗ СГИБОВ ★", addrX, frontY + 908);
+      ctx.restore();
+
+      // Пунктирная линия сгиба клапана
+      ctx.strokeStyle = "#475569";
+      ctx.lineWidth = 3;
+      ctx.setLineDash([14, 10]);
+      ctx.beginPath();
+      ctx.moveTo(foldX, frontY);
+      ctx.lineTo(foldX, frontY + frontH);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      ctx.restore();
+      if (withWatermark) drawWatermark(ctx, LAND_W, LAND_H);
+    }
+
+    // ЛИСТ 4 (АЛЬБОМНЫЙ A4): КОНВЕРТ — ОБОРОТНАЯ СТОРОНА (ЭКОНОМНЫЙ БЕЛЫЙ ФОН + СХЕМА СКЛЕЙКИ)
+    function renderEnvelopeBackPage(ctx, withWatermark) {
+      const env = getActiveEnvelope();
+      const m = SAFE_PRINT_PX;
+      const cutX = 177;
+
+      ctx.save();
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, LAND_W, LAND_H);
+
+      ctx.fillStyle = "#f1f5f9";
+      ctx.fillRect(m, m, cutX - m, LAND_H - m * 2);
+
+      ctx.save();
+      ctx.translate(m + (cutX - m) / 2, LAND_H / 2);
+      ctx.rotate(-Math.PI / 2);
+      ctx.fillStyle = "#64748b";
+      ctx.font = "700 22px sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText("✂ ОТРЕЖЬТЕ ЭТУ ПОЛОСУ (3 СМ) ПО ПУНКТИРУ ✂", 0, 0);
+      ctx.restore();
+
+      const backX = cutX;
+      const backY = m;
+      const backW = LAND_W - m - cutX;
+      const backH = LAND_H - m * 2;
+
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(backX, backY, backW, backH);
+
+      ctx.strokeStyle = env.accent;
+      ctx.lineWidth = 5;
+      ctx.strokeRect(backX + 22, backY + 22, backW - 44, backH - 44);
+      ctx.strokeStyle = "#d4af37";
+      ctx.lineWidth = 2;
+      ctx.strokeRect(backX + 34, backY + 34, backW - 68, backH - 68);
+
+      drawWaxSeal(ctx, backX + 145, backY + backH / 2, 72, env.accent);
+
+      ctx.textAlign = "center";
+      ctx.fillStyle = env.accent;
+      ctx.font = "italic 700 44px Georgia, serif";
+      ctx.fillText("С Новым 2027 годом!", backX + backW / 2 + 50, backY + backH / 2 - 44);
+
+      ctx.fillStyle = "#475569";
+      ctx.font = "italic 28px Georgia, serif";
+      ctx.fillText("Открыть в волшебную новогоднюю ночь ❄", backX + backW / 2 + 50, backY + backH / 2 + 12);
+
+      ctx.fillStyle = "#64748b";
+      ctx.font = "600 21px sans-serif";
+      ctx.fillText("Сборка конверта: нанесите клей-карандаш (или тонкий скотч) с обратной белой стороны", backX + backW / 2 + 50, backY + backH - 155);
+      ctx.fillText("по 3 краям — СВЕРХУ, СНИЗУ и СПРАВА полоской ровно 1 см — и приложите Лист 1 рисунком наружу.", backX + backW / 2 + 50, backY + backH - 122);
+      ctx.fillStyle = "#94a3b8";
+      ctx.font = "500 18px sans-serif";
+      ctx.fillText("Совет: этот лист можно не печатать — просто возьмите чистый лист A4 и отрежьте 3 см с одного края.", backX + backW / 2 + 50, backY + backH - 86);
+
+      ctx.fillStyle = "rgba(159, 18, 57, 0.72)";
+      ctx.font = "700 18px sans-serif";
+      ctx.fillText("▲ ЗОНА СКЛЕЙКИ С ОБРАТНОЙ СТОРОНЫ (1 СМ) ▲", backX + backW / 2, backY + 66);
+      ctx.fillText("▼ ЗОНА СКЛЕЙКИ С ОБРАТНОЙ СТОРОНЫ (1 СМ) ▼", backX + backW / 2, backY + backH - 52);
+
+      ctx.save();
+      ctx.translate(backX + backW - 60, backY + backH / 2);
+      ctx.rotate(Math.PI / 2);
+      ctx.fillText("▲ ЗОНА СКЛЕЙКИ С ОБРАТНОЙ СТОРОНЫ (1 СМ) ▲", 0, 0);
+      ctx.restore();
+
+      ctx.strokeStyle = "#dc2626";
+      ctx.lineWidth = 3;
+      ctx.setLineDash([14, 10]);
+      ctx.beginPath();
+      ctx.moveTo(cutX, 0);
+      ctx.lineTo(cutX, LAND_H);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      ctx.restore();
+      if (withWatermark) drawWatermark(ctx, LAND_W, LAND_H);
+    }
+
+    // ЛИСТ 5: ДОМАШНИЙ КВЕСТ ИЗ 5 КАРТОЧЕК-ЗАГАДОК
+    function renderQuestPage(ctx, withWatermark) {
+      const tpl = getActiveTemplate();
+      const name = state.name.trim() || "Алиса";
+
+      ctx.save();
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, PAGE_W, PAGE_H);
+
+      ctx.fillStyle = tpl.accent;
+      ctx.font = "800 40px Georgia, serif";
+      ctx.textAlign = "center";
+      ctx.fillText(`Новогодний квест • ${name}`, PAGE_W / 2, 110);
+      ctx.fillStyle = "#4b5563";
+      ctx.font = "500 20px sans-serif";
+      ctx.fillText("✂ Разрежьте карточки по пунктиру и спрячьте по подсказкам (подсказка для родителей в углу)", PAGE_W / 2, 148);
+
+      const cards = [
+        { num: 1, title: "Старт: вручите вместе с письмом", riddle: "Я белая и холодная, внутри меня мороз живет, но продукты я храню круглый год! Загляни на мою дверцу — там ждёт следующая записка!", hint: "Ответ: Холодильник" },
+        { num: 2, title: "Подсказка №2 (на холодильнике)", riddle: "Утром я просыпаюсь раньше всех, смотрю на тебя в ответ и точно повторяю каждую твою улыбку! Ищи следующую записку возле меня.", hint: "Ответ: Зеркало" },
+        { num: 3, title: "Подсказка №3 (у зеркала)", riddle: "Мягкая, пушистая, сладкие сны бережёт, каждую ночь под ушко к тебе ложится. Загляни под меня!", hint: "Ответ: Подушка" },
+        { num: 4, title: "Подсказка №4 (под подушкой)", riddle: "Я умею вертеть бельё, как настоящая карусель, и делаю одежду чистой и свежей. Ищи подсказку рядом со мной!", hint: "Ответ: Стиральная машина" },
+        { num: 5, title: "Финал! Подсказка №5", riddle: "Я пушистая, зелёная, в огоньках и шарах стою в комнате и больше всех жду Новый 2027 год! Загляни под мои веточки — там твой главный подарок!", hint: "Финал: Под ёлкой 🎁" }
+      ];
+
+      const cardW = 1080;
+      const cardH = 264;
+      const startX = (PAGE_W - cardW) / 2;
+      let y = 190;
+
+      for (const c of cards) {
+        ctx.fillStyle = "#fdfbf7";
+        ctx.fillRect(startX, y, cardW, cardH);
+
+        ctx.strokeStyle = tpl.accent;
+        ctx.lineWidth = 3;
+        ctx.setLineDash([10, 7]);
+        ctx.strokeRect(startX, y, cardW, cardH);
+        ctx.setLineDash([]);
+
+        ctx.fillStyle = tpl.accent;
+        ctx.beginPath();
+        ctx.arc(startX + 58, y + 58, 30, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = "#ffffff";
+        ctx.font = "800 28px sans-serif";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(String(c.num), startX + 58, y + 59);
+
+        ctx.textBaseline = "alphabetic";
+        ctx.textAlign = "left";
+        ctx.fillStyle = tpl.accent;
+        ctx.font = "700 24px Georgia, serif";
+        ctx.fillText(c.title, startX + 108, y + 66);
+
+        ctx.fillStyle = "#182032";
+        ctx.font = "400 24px Georgia, serif";
+        const lines = wrapParagraphs(ctx, c.riddle, cardW - 145);
+        let ly = y + 116;
+        for (const l of lines) {
+          ctx.fillText(l.text, startX + 108, ly);
+          ly += 34;
+        }
+
+        ctx.textAlign = "right";
+        ctx.fillStyle = "#94a3b8";
+        ctx.font = "600 16px sans-serif";
+        ctx.fillText(c.hint, startX + cardW - 26, y + cardH - 20);
+
+        y += cardH + 24;
+      }
+
+      ctx.restore();
+      if (withWatermark) drawWatermark(ctx, PAGE_W, PAGE_H);
+    }
+
+    function renderDocToCanvas(canvas, ctx, docKey, withWatermark) {
+      const land = isLandscapeDoc(docKey);
+      const targetW = land ? LAND_W : PAGE_W;
+      const targetH = land ? LAND_H : PAGE_H;
+      if (canvas.width !== targetW || canvas.height !== targetH) {
+        canvas.width = targetW;
+        canvas.height = targetH;
+      }
+
+      if (docKey === "letter") renderLetterPage(ctx, withWatermark);
+      else if (docKey === "diploma") renderDiplomaPage(ctx, withWatermark);
+      else if (docKey === "envelopeFront") renderEnvelopeFrontPage(ctx, withWatermark);
+      else if (docKey === "envelopeBack") renderEnvelopeBackPage(ctx, withWatermark);
+      else renderQuestPage(ctx, withWatermark);
+    }
+
+    function renderActivePreview() {
+      const isPaid =
+        state.paidTariff === 499 ||
+        (state.paidTariff === 249 &&
+          (state.activeDoc === "letter" || state.activeDoc === "envelopeFront" || state.activeDoc === "envelopeBack"));
+
+      previewCanvas.classList.toggle("landscape", isLandscapeDoc(state.activeDoc));
+      renderDocToCanvas(previewCanvas, pCtx, state.activeDoc, !isPaid);
+
+      const captions = {
+        letter: "Лист 1 из 5: Именное письмо A4 с полями под обрез (174×246 мм)",
+        diploma: "Лист 2 из 5: Похвальная грамота A4 с полями под обрез (174×246 мм)",
+        envelopeFront: "Лист 3 из 5: Конверт — Лицевая сторона + клапан (Альбомный A4, поля 8 мм)",
+        envelopeBack: "Лист 4 из 5: Конверт — Оборотная сторона + схема склейки (Альбомный A4)",
+        quest: "Лист 5 из 5: Домашний новогодний квест из 5 загадок (A4)"
+      };
+      document.getElementById("previewCaption").textContent = captions[state.activeDoc];
+    }
+
+    // ВСТРОЕННЫЙ ЧИСТЫЙ JS ГЕНЕРАТОР МНОГОСТРАНИЧНОГО PDF A4 (ПОРТРЕТ + АЛЬБОМ)
+    function buildMultiPagePdfBlob(pageItems) {
+      const encoder = new TextEncoder();
+      const chunks = [];
+      let offset = 0;
+      const offsets = [];
+
+      const pushStr = (s) => {
+        const b = encoder.encode(s);
+        chunks.push(b);
+        offset += b.length;
+      };
+      const pushBytes = (b) => {
+        chunks.push(b);
+        offset += b.length;
+      };
+      const startObj = (id) => {
+        offsets[id] = offset;
+        pushStr(`${id} 0 obj\n`);
+      };
+
+      const pageCount = pageItems.length;
+      pushStr("%PDF-1.4\n%\xE2\xE3\xCF\xD3\n");
+
+      startObj(1);
+      pushStr("<< /Type /Catalog /Pages 2 0 R >>\nendobj\n");
+
+      const kids = [];
+      for (let i = 0; i < pageCount; i++) kids.push(`${5 + i * 3} 0 R`);
+      startObj(2);
+      pushStr(`<< /Type /Pages /Kids [${kids.join(" ")}] /Count ${pageCount} >>\nendobj\n`);
+
+      for (let i = 0; i < pageCount; i++) {
+        const item = pageItems[i];
+        const imgId = 3 + i * 3;
+        const cntId = 4 + i * 3;
+        const pageId = 5 + i * 3;
+
+        const base64 = item.dataUrl.split(",")[1];
+        const binStr = atob(base64);
+        const imgBytes = new Uint8Array(binStr.length);
+        for (let k = 0; k < binStr.length; k++) imgBytes[k] = binStr.charCodeAt(k);
+
+        startObj(imgId);
+        pushStr(`<< /Type /XObject /Subtype /Image /Width ${item.pxW} /Height ${item.pxH} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${imgBytes.length} >>\nstream\n`);
+        pushBytes(imgBytes);
+        pushStr("\nendstream\nendobj\n");
+
+        const contentStream = `q\n${item.pdfW} 0 0 ${item.pdfH} 0 0 cm\n/Im0 Do\nQ\n`;
+        startObj(cntId);
+        pushStr(`<< /Length ${contentStream.length} >>\nstream\n${contentStream}endstream\nendobj\n`);
+
+        startObj(pageId);
+        pushStr(`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${item.pdfW} ${item.pdfH}] /Resources << /XObject << /Im0 ${imgId} 0 R >> >> /Contents ${cntId} 0 R >>\nendobj\n`);
+      }
+
+      const xrefOffset = offset;
+      const totalObjs = 2 + pageCount * 3;
+      pushStr(`xref\n0 ${totalObjs + 1}\n0000000000 65535 f \n`);
+      for (let id = 1; id <= totalObjs; id++) {
+        pushStr(String(offsets[id]).padStart(10, "0") + " 00000 n \n");
+      }
+      pushStr(`trailer\n<< /Size ${totalObjs + 1} /Root 1 0 R >>\nstartxref\n${xrefOffset}\n%%EOF`);
+
+      return new Blob(chunks, { type: "application/pdf" });
+    }
+
+    function downloadPdfDocs(docKeys, filename, withWatermark) {
+      try {
+        const off = document.createElement("canvas");
+        const oCtx = off.getContext("2d");
+
+        const pageItems = docKeys.map((k) => {
+          const land = isLandscapeDoc(k);
+          renderDocToCanvas(off, oCtx, k, withWatermark);
+          return {
+            dataUrl: off.toDataURL("image/jpeg", 0.92),
+            pxW: off.width,
+            pxH: off.height,
+            pdfW: land ? 841.89 : 595.28,
+            pdfH: land ? 595.28 : 841.89
+          };
+        });
+
+        const blob = buildMultiPagePdfBlob(pageItems);
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 5000);
+        showToast(`Файл ${filename} скачан!`);
+      } catch (err) {
+        console.error("Ошибка генерации PDF:", err);
+        if (err && err.name === "SecurityError") {
+          showToast("Браузер блокирует экспорт картинок в PDF при открытии с диска (file://). Запустите локальный сервер или проверьте на ny.gresseir.ru.");
+        } else {
+          showToast("Не удалось сформировать PDF. Проверьте консоль браузера.");
+        }
+      }
+    }
+
+    // ОТРИСОВКА ГАЛЕРЕЙ БЛАНКОВ И КОНВЕРТОВ
+    function buildGalleries() {
+      const tplWrap = document.getElementById("templateGallery");
+      tplWrap.innerHTML = "";
+      LETTER_TEMPLATES.forEach((t) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `theme-card ${t.id === state.templateId ? "active" : ""}`;
+        btn.dataset.tpl = t.id;
+        btn.innerHTML = `
+          <div class="theme-thumb" style="background:${t.paperFallback};">
+            <span id="fb_tpl_${t.id}" class="theme-thumb-fallback">${t.icon}</span>
+            <img id="thumb_tpl_${t.id}" alt="${t.name}" style="display:none;" />
+            <span class="theme-badge">${t.badge}</span>
+          </div>
+          <div class="theme-name">${t.name}</div>
+          <div class="theme-sub">${t.sub}</div>
+        `;
+        btn.addEventListener("click", () => {
+          state.templateId = t.id;
+          tplWrap.querySelectorAll(".theme-card").forEach((c) => c.classList.toggle("active", c.dataset.tpl === t.id));
+          if (state.activeDoc === "envelopeFront" || state.activeDoc === "envelopeBack") switchDocTab("letter");
+          else renderActivePreview();
+        });
+        tplWrap.appendChild(btn);
+
+        loadAssetWithFallback("tpl_" + t.id, `assets/templates/${t.id}`, (img, url) => {
+          if (img && url) {
+            const thumb = document.getElementById(`thumb_tpl_${t.id}`);
+            const fb = document.getElementById(`fb_tpl_${t.id}`);
+            if (thumb) { thumb.src = url; thumb.style.display = "block"; }
+            if (fb) fb.style.display = "none";
+            renderActivePreview();
+          }
+        });
+      });
+
+      const envWrap = document.getElementById("envelopeGallery");
+      envWrap.innerHTML = "";
+      ENVELOPE_TEMPLATES.forEach((e) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `theme-card ${e.id === state.envelopeId ? "active" : ""}`;
+        btn.dataset.env = e.id;
+        btn.innerHTML = `
+          <div class="theme-thumb landscape" style="background:${e.bg};">
+            <span id="fb_env_${e.id}" class="theme-thumb-fallback">${e.icon}</span>
+            <img id="thumb_env_${e.id}" alt="${e.name}" style="display:none;" />
+            <span class="theme-badge">${e.badge}</span>
+          </div>
+          <div class="theme-name">${e.name}</div>
+          <div class="theme-sub">${e.sub}</div>
+        `;
+        btn.addEventListener("click", () => {
+          state.envelopeId = e.id;
+          envWrap.querySelectorAll(".theme-card").forEach((c) => c.classList.toggle("active", c.dataset.env === e.id));
+          switchDocTab("envelopeFront");
+        });
+        envWrap.appendChild(btn);
+
+        loadAssetWithFallback("env_" + e.id, `assets/envelopes/${e.id}`, (img, url) => {
+          if (img && url) {
+            const thumb = document.getElementById(`thumb_env_${e.id}`);
+            const fb = document.getElementById(`fb_env_${e.id}`);
+            if (thumb) { thumb.src = url; thumb.style.display = "block"; }
+            if (fb) fb.style.display = "none";
+            renderActivePreview();
+          }
+        });
+      });
+    }
+
+    function switchDocTab(docKey) {
+      state.activeDoc = docKey;
+      document.querySelectorAll(".doc-tab-btn").forEach((b) => b.classList.toggle("active", b.dataset.doc === docKey));
+      renderActivePreview();
+    }
+
+    // ПРИВЯЗКА ПОЛЕЙ ФОРМЫ
+    function syncFormToState(regenLetter = true) {
+      state.name = document.getElementById("childName").value;
+      state.age = document.getElementById("childAge").value;
+      state.tone = document.getElementById("letterTone").value;
+      state.praise = document.getElementById("childPraise").value;
+      state.hobby = document.getElementById("childHobby").value;
+      state.pet = document.getElementById("childPet").value;
+      state.gift = document.getElementById("childGift").value;
+      state.city = document.getElementById("childCity").value;
+
+      if (regenLetter && !state.manualTextEdited) {
+        state.letterText = buildDefaultLetterText();
+        document.getElementById("letterBodyEditor").value = state.letterText;
+      }
+      renderActivePreview();
+    }
+
+    ["childName", "childAge", "letterTone", "childPraise", "childHobby", "childPet", "childGift", "childCity"].forEach((id) => {
+      document.getElementById(id).addEventListener("input", () => syncFormToState(true));
+    });
+
+    document.querySelectorAll(".gender-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.gender = btn.dataset.gender;
+        document.querySelectorAll(".gender-btn").forEach((b) => b.classList.toggle("active", b.dataset.gender === state.gender));
+        syncFormToState(true);
+      });
+    });
+
+    document.getElementById("letterBodyEditor").addEventListener("input", (e) => {
+      state.manualTextEdited = true;
+      state.letterText = e.target.value;
+      renderActivePreview();
+    });
+
+    document.getElementById("regenTextBtn").addEventListener("click", () => {
+      state.manualTextEdited = false;
+      state.letterText = buildDefaultLetterText();
+      document.getElementById("letterBodyEditor").value = state.letterText;
+      renderActivePreview();
+      showToast("Текст письма обновлён по вашим полям.");
+    });
+
+    document.querySelectorAll(".doc-tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => switchDocTab(btn.dataset.doc));
+    });
+
+    document.getElementById("downloadDemoPdfBtn").addEventListener("click", () => {
+      downloadPdfDocs([state.activeDoc], `ded-moroz-demo-${state.activeDoc}.pdf`, true);
+    });
+
+    // РОБОКАССА И РАЗБЛОКИРОВКА ТАРИФОВ (249 / 499 ₽)
+    const paymentModal = document.getElementById("paymentModal");
+
+    function unlockPaidTariff(tariff, orderId = "INV-OK") {
+      state.paidTariff = Number(tariff);
+      state.orderId = orderId;
+
+      const pill = document.getElementById("orderStatusPill");
+      pill.classList.add("paid");
+      pill.textContent = `Оплачено • ${state.paidTariff} ₽`;
+
+      document.getElementById("pricing").classList.add("hidden");
+      document.getElementById("unlockedDownloadsCard").classList.remove("hidden");
+      document.getElementById("orderIdBadge").textContent = orderId;
+
+      const isFull = state.paidTariff === 499;
+      document.getElementById("unlockedTierTitle").textContent = isFull
+        ? "Набор «Волшебный 4 в 1» (499 ₽) активен"
+        : "Тариф «Письмо + Конверт» (249 ₽) активен";
+
+      document.getElementById("dlDiplomaOnlyBtn").classList.toggle("hidden", !isFull);
+      document.getElementById("dlQuestOnlyBtn").classList.toggle("hidden", !isFull);
+      paymentModal.classList.add("hidden");
+      renderActivePreview();
+    }
+
+    document.querySelectorAll(".buy-tariff-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.selectedModalTariff = Number(btn.dataset.tariff);
+        document.getElementById("modalTariffName").textContent =
+          state.selectedModalTariff === 499
+            ? "Набор «Волшебный 4 в 1» (5 листов A4 PDF)"
+            : "Тариф «Письмо + Конверт 2×A4» (3 листа A4 PDF)";
+        document.getElementById("modalTariffPrice").textContent = `${state.selectedModalTariff} ₽`;
+        paymentModal.classList.remove("hidden");
+      });
+    });
+
+    document.getElementById("closePayModalBtn").addEventListener("click", () => paymentModal.classList.add("hidden"));
+    paymentModal.addEventListener("click", (e) => { if (e.target === paymentModal) paymentModal.classList.add("hidden"); });
+
+    document.getElementById("proceedRobokassaBtn").addEventListener("click", async () => {
+      const email = (document.getElementById("payerEmailInput").value || "").trim();
+      const btn = document.getElementById("proceedRobokassaBtn");
+      const orig = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = "Формируем счёт в Робокассе...";
+
+      try {
+        try { localStorage.setItem(DRAFT_KEY, JSON.stringify(state)); } catch (_) {}
+        const res = await fetch(`${API_BASE}/create-payment`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ tariff: state.selectedModalTariff, email })
+        });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data.confirmationUrl) {
+          window.location.href = data.confirmationUrl;
+          return;
+        }
+        showToast(data.error || "Не удалось создать счёт в Робокассе.");
+      } catch (_) {
+        showToast("Ошибка соединения с платёжным шлюзом. Попробуйте позже.");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = orig;
+      }
+    });
+
+    document.getElementById("dlFullPdfBtn").addEventListener("click", () => {
+      const docs =
+        state.paidTariff === 499
+          ? ["letter", "diploma", "envelopeFront", "envelopeBack", "quest"]
+          : ["letter", "envelopeFront", "envelopeBack"];
+      downloadPdfDocs(docs, `ded-moroz-2027-${state.name.trim() || "nabor"}.pdf`, false);
+    });
+    document.getElementById("dlLetterOnlyBtn").addEventListener("click", () => downloadPdfDocs(["letter"], "pismo-ded-moroz-2027.pdf", false));
+    document.getElementById("dlEnvelopeOnlyBtn").addEventListener("click", () => downloadPdfDocs(["envelopeFront", "envelopeBack"], "konvert-2xA4-ded-moroz-2027.pdf", false));
+    document.getElementById("dlDiplomaOnlyBtn").addEventListener("click", () => downloadPdfDocs(["diploma"], "gramota-ded-moroz-2027.pdf", false));
+    document.getElementById("dlQuestOnlyBtn").addEventListener("click", () => downloadPdfDocs(["quest"], "kvest-ded-moroz-2027.pdf", false));
+
+    async function verifyOrderFromUrl() {
+      const params = new URLSearchParams(window.location.search);
+      const invId = params.get("InvId") || params.get("inv_id");
+      if (!invId) return;
+
+      try {
+        const saved = JSON.parse(localStorage.getItem(DRAFT_KEY) || "null");
+        if (saved) {
+          Object.assign(state, saved);
+          document.getElementById("childName").value = state.name;
+          document.getElementById("childAge").value = state.age;
+          document.getElementById("letterTone").value = state.tone;
+          document.getElementById("childPraise").value = state.praise;
+          document.getElementById("childHobby").value = state.hobby;
+          document.getElementById("childPet").value = state.pet;
+          document.getElementById("childGift").value = state.gift;
+          document.getElementById("childCity").value = state.city;
+          document.getElementById("letterBodyEditor").value = state.letterText;
+          document.querySelectorAll(".gender-btn").forEach((b) => b.classList.toggle("active", b.dataset.gender === state.gender));
+        }
+      } catch (_) {}
+
+      try {
+        const res = await fetch(`${API_BASE}/check-order?inv_id=${encodeURIComponent(invId)}`);
+        if (res.ok) {
+          const data = await res.json();
+          if (data && data.paid && (data.tariff === 249 || data.tariff === 499)) {
+            unlockPaidTariff(data.tariff, `INV-${invId}`);
+            localStorage.removeItem(DRAFT_KEY);
+            showToast(`Оплата счёта №${invId} подтверждена! Набор разблокирован.`);
+            window.history.replaceState({}, "", window.location.pathname);
+          }
+        }
+      } catch (_) {}
+    }
+
+    // МОДАЛКИ VIP-ЗАЯВКИ И ПРИМЕРА
+    const vipOrderModal = document.getElementById("vipOrderModal");
+    const vipExampleModal = document.getElementById("vipExampleModal");
+
+    document.getElementById("openVipOrderBtn").addEventListener("click", () => vipOrderModal.classList.remove("hidden"));
+    document.getElementById("closeVipModalBtn").addEventListener("click", () => vipOrderModal.classList.add("hidden"));
+    vipOrderModal.addEventListener("click", (e) => { if (e.target === vipOrderModal) vipOrderModal.classList.add("hidden"); });
+
+    document.getElementById("openVipExampleBtn").addEventListener("click", () => vipExampleModal.classList.remove("hidden"));
+    document.getElementById("closeVipExampleBtn").addEventListener("click", () => vipExampleModal.classList.add("hidden"));
+    vipExampleModal.addEventListener("click", (e) => { if (e.target === vipExampleModal) vipExampleModal.classList.add("hidden"); });
+    document.getElementById("vipExampleToOrderBtn").addEventListener("click", () => {
+      vipExampleModal.classList.add("hidden");
+      vipOrderModal.classList.remove("hidden");
+    });
+
+    document.getElementById("submitVipOrderBtn").addEventListener("click", () => {
+      const parentName = document.getElementById("vipParentName").value.trim();
+      const contact = document.getElementById("vipContact").value.trim();
+      const wishes = document.getElementById("vipWishes").value.trim();
+      if (!contact) {
+        showToast("Укажите Telegram или телефон, чтобы мы смогли с вами связаться.");
+        return;
+      }
+      const subject = encodeURIComponent(`Заявка VIP (2 499 ₽) — Письмо (${state.name || "ребёнок"})`);
+      const body = encodeURIComponent(
+        `Имя родителя: ${parentName || "не указано"}\nКонтакт: ${contact}\nРебёнок: ${state.name}, ${state.age} лет\nПожелания: ${wishes || "обсудим в переписке"}`
+      );
+      window.location.href = `mailto:gresseir@mail.ru?subject=${subject}&body=${body}`;
+      vipOrderModal.classList.add("hidden");
+      showToast("Открыт черновик письма на gresseir@mail.ru — также можно позвонить +7 (912) 080-41-50.");
+    });
+
+    // ПРАВОВЫЕ ДОКУМЕНТЫ (ОФЕРТА, ПОЛИТИКА, ВОЗВРАТ)
+    const LEGAL_DOCS = {
+      offer: {
+        title: "Договор публичной оферты на оказание электронных услуг",
+        html: `
+          <p><strong>Сайт: https://ny.gresseir.ru</strong></p>
+          <p>Настоящий документ является официальным предложением (публичной офертой) плательщика налога на профессиональный доход (самозанятого) <strong>Грейсера Алексея Алексеевича</strong> (ИНН <strong>701716149901</strong>) заключить договор на предоставление цифровых печатных макетов (PDF A4) и услуг индивидуального оформления.</p>
+          <h3>1. Стоимость услуг</h3>
+          <ul>
+            <li><strong>Тариф «Письмо + Конверт» — 249 ₽</strong> (разовый платёж, НДС не облагается): автоматическое формирование и скачивание PDF A4 (3 листа: именное письмо с полями под обрез + большой конверт из 2 листов A4).</li>
+            <li><strong>Набор «Волшебный 4 в 1» — 499 ₽</strong> (разовый платёж, НДС не облагается): автоматическое формирование и скачивание PDF A4 (5 листов: письмо, похвальная грамота, большой конверт 2×A4, квест из 5 загадок).</li>
+            <li><strong>Тариф «Индивидуальное оформление VIP» — 2 499 ₽</strong> (НДС не облагается): ручная разработка уникального текста, авторской иллюстрации и персонального квеста по согласованию с заказчиком (срок 24–48 часов).</li>
+          </ul>
+          <h3>2. Порядок оплаты и оказания услуги</h3>
+          <p>Оплата производится через платёжный сервис <strong>Robokassa</strong> (МИР, Visa, Mastercard, СБП, ЮMoney, SberPay, T-Pay). Чек НПД формируется автоматически. Доступ к скачиванию автоматических PDF-наборов открывается сразу после подтверждения оплаты.</p>
+          <h3>3. Реквизиты исполнителя</h3>
+          <p>Самозанятый Грейсер Алексей Алексеевич • ИНН 701716149901 • Тел.: +7 (912) 080-41-50 • Email: gresseir@mail.ru</p>
+        `
+      },
+      privacy: {
+        title: "Политика конфиденциальности",
+        html: `
+          <p><strong>Оператор:</strong> Грейсер Алексей Алексеевич (ИНН 701716149901, gresseir@mail.ru, +7 (912) 080-41-50).</p>
+          <p>Данные, вводимые в конструкторе (имя, возраст, увлечения ребёнка), обрабатываются локально в браузере пользователя для генерации PDF и не передаются третьим лицам. Email, указанный при оплате, передаётся в Robokassa исключительно для отправки электронного чека НПД.</p>
+        `
+      },
+      refund: {
+        title: "Условия оплаты и возврата средств",
+        html: `
+          <p>До оплаты пользователь может бесплатно скачать демонстрационный лист PDF и проверить отображение текста и качество печати.</p>
+          <p>Если после подтверждённой оплаты доступ к скачиванию PDF не был предоставлен по техническим причинам, напишите на <strong>gresseir@mail.ru</strong> или позвоните по номеру <strong>+7 (912) 080-41-50</strong> с указанием номера счёта (InvId) — мы выдадим файлы или вернём полную сумму оплаты в течение 24 часов.</p>
+        `
+      }
+    };
+
+    const legalModal = document.getElementById("legalModal");
+    document.querySelectorAll("[data-legal]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const doc = LEGAL_DOCS[btn.getAttribute("data-legal")] || LEGAL_DOCS.offer;
+        document.getElementById("legalModalTitle").textContent = doc.title;
+        document.getElementById("legalModalBody").innerHTML = doc.html;
+        legalModal.classList.remove("hidden");
+      });
+    });
+    document.getElementById("closeLegalModalBtn").addEventListener("click", () => legalModal.classList.add("hidden"));
+    legalModal.addEventListener("click", (e) => { if (e.target === legalModal) legalModal.classList.add("hidden"); });
+
+    // СТАРТ
+    window.addEventListener("DOMContentLoaded", () => {
+      state.letterText = buildDefaultLetterText();
+      document.getElementById("letterBodyEditor").value = state.letterText;
+      buildGalleries();
+      verifyOrderFromUrl();
+      renderActivePreview();
+    });
+  </script>
+</body>
+</html>
