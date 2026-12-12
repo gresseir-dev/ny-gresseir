@@ -564,12 +564,12 @@
       color: var(--text-muted);
     }
 
-    /* МОДАЛКИ И ТОСТ */
+    /* МОДАЛКИ И ГАЛЕРЕЯ VIP */
     .modal-backdrop {
       position: fixed;
       inset: 0;
       z-index: 60;
-      background: rgba(15, 23, 42, 0.62);
+      background: rgba(15, 23, 42, 0.68);
       backdrop-filter: blur(4px);
       display: flex;
       align-items: center;
@@ -584,23 +584,163 @@
       box-shadow: var(--shadow-modal);
       overflow: hidden;
       border: 1px solid var(--border-light);
-      max-height: 90vh;
+      max-height: 92vh;
       display: flex;
       flex-direction: column;
     }
     .modal-card.legal-wide { max-width: 720px; }
+    .modal-card.vip-gallery-wide { max-width: 960px; }
     .modal-header {
-      padding: 16px 20px;
+      padding: 14px 20px;
       background: var(--bg-subtle);
       border-bottom: 1px solid var(--border-light);
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 10px;
     }
-    .modal-body { padding: 20px; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; }
+    .modal-body { padding: 18px 20px; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; }
     .legal-content { font-size: 13.5px; color: var(--text-secondary); line-height: 1.6; }
     .legal-content h3 { margin: 14px 0 6px; font-size: 15px; color: var(--text-main); }
     .legal-content p { margin: 0 0 10px; }
+
+    /* ВИТРИНА VIP-ПРИМЕРА */
+    .vip-showcase-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .vip-tab-pill {
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .vip-tab-pill:hover {
+      border-color: var(--crimson);
+      color: var(--crimson);
+    }
+    .vip-tab-pill.active {
+      background: linear-gradient(135deg, var(--crimson) 0%, #be123c 100%);
+      border-color: var(--crimson);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(159, 18, 57, 0.22);
+    }
+    .vip-stage {
+      background: radial-gradient(circle at center, #29222a 0%, #171c2b 100%);
+      border-radius: 16px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      min-height: 360px;
+    }
+    .vip-stage-img {
+      max-width: 100%;
+      max-height: 54vh;
+      width: auto;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 16px 38px rgba(0, 0, 0, 0.45);
+      cursor: zoom-in;
+      display: block;
+      background: #ffffff;
+    }
+    .vip-stage-caption {
+      margin-top: 12px;
+      text-align: center;
+      color: #f8fafc;
+      font-size: 13px;
+      max-width: 680px;
+    }
+    .vip-stage-caption strong {
+      color: #fde68a;
+    }
+    .vip-thumbs-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+    @media (min-width: 720px) {
+      .vip-thumbs-strip { grid-template-columns: repeat(8, 1fr); }
+    }
+    .vip-thumb-item {
+      border: 2px solid var(--border-light);
+      border-radius: 10px;
+      padding: 4px;
+      background: var(--bg-subtle);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      transition: all 0.15s ease;
+    }
+    .vip-thumb-item:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+    .vip-thumb-item.active {
+      border-color: var(--crimson);
+      background: var(--crimson-soft);
+      box-shadow: 0 4px 12px rgba(159, 18, 57, 0.16);
+    }
+    .vip-thumb-item img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 6px;
+      display: block;
+      background: #ffffff;
+    }
+    .vip-thumb-item span {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      text-align: center;
+      line-height: 1.15;
+    }
+
+    /* ПОЛНОЭКРАННЫЙ ПРОСМОТР (LIGHTBOX) */
+    .lightbox-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      background: rgba(10, 14, 24, 0.92);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      cursor: zoom-out;
+    }
+    .lightbox-backdrop img {
+      max-width: 96vw;
+      max-height: 92vh;
+      border-radius: 10px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+      background: #ffffff;
+    }
+    .lightbox-close {
+      position: fixed;
+      top: 18px;
+      right: 22px;
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
     .toast {
       position: fixed;
       bottom: 20px;
@@ -1035,8 +1175,8 @@
             </p>
             <ul class="tier-list" style="margin-bottom:14px;">
               <li><span class="check-icon">★</span><span>Авторский сюжет письма с личными деталями, любимыми героями и семейными историями</span></li>
-              <li><span class="check-icon">★</span><span>Индивидуальная иллюстрация бланка, конверта и грамоты (можно стилизовать по фото ребёнка)</span></li>
-              <li><span class="check-icon">★</span><span>Персональный новогодний квест с привязкой к комнатам вашей квартиры</span></li>
+              <li><span class="check-icon">★</span><span>Индивидуальная иллюстрация бланка, конверта, грамоты и раскраски по фото ребёнка</span></li>
+              <li><span class="check-icon">★</span><span>Персональный квест, золотой билет-трекер, дверной хенгер и фото-сюрприз у ёлки</span></li>
               <li><span class="check-icon">★</span><span>Личное согласование макета и правки в Telegram • Готовность за 24–48 часов</span></li>
             </ul>
           </div>
@@ -1208,26 +1348,55 @@
     </div>
   </div>
 
-  <!-- МОДАЛКА ПРИМЕРА VIP -->
+  <!-- МОДАЛКА ПРИМЕРА VIP (ГАЛЕРЕЯ ИЗ assets/VIP) -->
   <div id="vipExampleModal" class="modal-backdrop hidden">
-    <div class="modal-card legal-wide">
+    <div class="modal-card vip-gallery-wide">
       <div class="modal-header">
-        <strong style="font-size:15px;">Пример индивидуального оформления (VIP • 2 499 ₽)</strong>
+        <div>
+          <strong style="font-size:15px;">✨ Пример реального VIP-набора (ручная сборка • 2 499 ₽)</strong>
+          <div style="font-size:11.5px;color:var(--text-muted);">Листайте все 8 макетов комплекта • Нажмите на лист, чтобы увеличить</div>
+        </div>
         <button id="closeVipExampleBtn" type="button" class="btn btn-ghost btn-sm">✕</button>
       </div>
       <div class="modal-body">
-        <div style="background:var(--bg-subtle);border:2px dashed var(--border-strong);border-radius:16px;padding:28px 20px;text-align:center;">
-          <div style="font-size:34px;margin-bottom:8px;">🎨📜✨</div>
-          <div style="font-size:16px;font-weight:800;margin-bottom:6px;">Галерея готового VIP-набора скоро появится здесь</div>
-          <p style="margin:0 auto 14px;max-width:480px;font-size:13.5px;color:var(--text-secondary);">
-            В индивидуальный набор входят: авторское письмо с уникальным сюжетом, персональные иллюстрации (в том числе по фото ребёнка), именной конверт, похвальная грамота и домашний квест под планировку вашей квартиры.
-          </p>
-          <button id="vipExampleToOrderBtn" type="button" class="btn btn-gold">
-            Запросить примеры и обсудить заказ
-          </button>
+        <!-- Вкладки разделов -->
+        <div id="vipShowcaseTabs" class="vip-showcase-tabs"></div>
+
+        <!-- Главная сцена просмотра -->
+        <div class="vip-stage">
+          <img id="vipStageImg" class="vip-stage-img" src="" alt="Пример VIP-набора" title="Нажмите, чтобы открыть крупнее" />
+          <div class="vip-stage-caption">
+            <strong id="vipStageTitle"></strong> — <span id="vipStageDesc"></span>
+          </div>
+        </div>
+
+        <!-- Лента миниатюр -->
+        <div id="vipThumbsStrip" class="vip-thumbs-strip"></div>
+
+        <!-- Нижняя панель навигации и заказа -->
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding-top:4px;border-top:1px solid var(--border-light);">
+          <div style="display:flex;align-items:center;gap:8px;">
+            <button id="vipPrevSlideBtn" type="button" class="btn btn-secondary btn-sm">← Пред.</button>
+            <span id="vipSlideCounter" style="font-size:12px;font-weight:700;color:var(--text-secondary);">1 / 8</span>
+            <button id="vipNextSlideBtn" type="button" class="btn btn-secondary btn-sm">След. →</button>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button id="vipExampleToOrderBtn" type="button" class="btn btn-secondary">
+              Обсудить свой VIP-набор
+            </button>
+            <button id="vipExampleToPayBtn" type="button" class="btn btn-gold">
+              Оплатить VIP за 2 499 ₽
+            </button>
+          </div>
         </div>
       </div>
     </div>
+  </div>
+
+  <!-- ЛАЙТБОКС ДЛЯ УВЕЛИЧЕНИЯ МАКЕТА VIP -->
+  <div id="vipLightbox" class="lightbox-backdrop hidden">
+    <button id="closeVipLightboxBtn" type="button" class="lightbox-close">✕ Закрыть</button>
+    <img id="vipLightboxImg" src="" alt="Увеличенный просмотр макета" />
   </div>
 
   <!-- МОДАЛКА ПРАВОВЫХ ДОКУМЕНТОВ -->
@@ -1267,6 +1436,58 @@
       vip: "https://yookassa.ru/my/i/ax1jpF3BUMhH/l"         // 2 499 ₽ (без скидки)
     };
     // =========================================================================
+
+    // ЭЛЕМЕНТЫ ВИТРИНЫ VIP-ПРИМЕРА (assets/VIP/...)
+    const VIP_SHOWCASE_ITEMS = [
+      {
+        file: "конверт.png",
+        tab: "✉️ Конверт (лицо)",
+        title: "Лицевая сторона VIP-конверта",
+        desc: "Авторская иллюстрация Деда Мороза и Снегурочки, золотая рамка, сургучный штемпель Великого Устюга и именной адресный блок."
+      },
+      {
+        file: "rear.jpeg",
+        tab: "✉️ Конверт (оборот)",
+        title: "Оборотная сторона конверта с клапаном",
+        desc: "Объёмная красная сургучная печать с лентами, каллиграфия «С любовью из Великого Устюга» и календарный штемпель «Лично в руки»."
+      },
+      {
+        file: "letter.jpeg",
+        tab: "📜 Именное письмо",
+        title: "Именное письмо от Деда Мороза",
+        desc: "Уникальный тёплый текст с личными деталями ребёнка на авторском бланке со снегирями, фонариками, подписью и почтовым штемпелем."
+      },
+      {
+        file: "грамота.jpeg",
+        tab: "🏅 Похвальная грамота",
+        title: "Официальная похвальная грамота",
+        desc: "Именной наградной лист за успехи, доброту и старание в уходящем году с гербовой печатью Великого Устюга."
+      },
+      {
+        file: "Макар и Дед мороз.jpg",
+        tab: "📸 Фото-сюрприз",
+        title: "Волшебное фото-доказательство визита Деда Мороза",
+        desc: "Фотореалистичная сцена по фотографии вашего ребёнка: Дедушка Мороз тихо оставляет подарки под ёлкой в вашей комнате!"
+      },
+      {
+        file: "раскраска.jpeg",
+        tab: "🎨 Раскраска по фото",
+        title: "Персональная новогодняя раскраска",
+        desc: "Сюжетная раскраска с крупными контурами, где ваш ребёнок вместе с Дедом Морозом наряжает новогоднюю ёлку."
+      },
+      {
+        file: "Code_Generated_Image.webp",
+        tab: "🎫 Билет и трекер",
+        title: "Золотой билет на Новогодний Экспресс и трекер",
+        desc: "Именной билет № 002027 до Страны Чудес и адвент-трекер добрых дел и зимних приключений с 1 по 14 января."
+      },
+      {
+        file: "door.webp",
+        tab: "🚪 Табличка на дверь",
+        title: "Дверной хенгер «Тсс! Осторожно, волшебство!»",
+        desc: "Спецпропуск на ручку детской комнаты: «В этой комнате живёт почётный друг Деда Мороза»."
+      }
+    ];
 
     const PAGE_W = 1240;
     const PAGE_H = 1754;
@@ -2521,17 +2742,25 @@
     document.getElementById("closePayModalBtn").addEventListener("click", () => paymentModal.classList.add("hidden"));
     paymentModal.addEventListener("click", (e) => { if (e.target === paymentModal) paymentModal.classList.add("hidden"); });
 
-    document.getElementById("proceedPayBtn").addEventListener("click", () => {
-      state.pendingTariff = state.selectedModalTariff;
-      state.pendingTimestamp = Date.now();
-      try { localStorage.setItem(DRAFT_KEY, JSON.stringify(state)); } catch (_) {}
+    function startPaymentRedirect(tariff, url) {
+      const draftToSave = {
+        ...state,
+        promoCode: "",
+        promoDiscount: 0,
+        pendingTariff: tariff,
+        pendingTimestamp: Date.now()
+      };
+      try { localStorage.setItem(DRAFT_KEY, JSON.stringify(draftToSave)); } catch (_) {}
+      window.location.href = url;
+    }
 
+    document.getElementById("proceedPayBtn").addEventListener("click", () => {
       const links = PAYMENT_LINKS[state.selectedModalTariff];
       const hasDiscount = state.promoDiscount > 0;
       const targetUrl = links ? (hasDiscount ? links.discount : links.full) : "";
 
       if (targetUrl) {
-        window.location.href = targetUrl;
+        startPaymentRedirect(state.selectedModalTariff, targetUrl);
       } else {
         showToast("Платёжная ссылка для этого тарифа не найдена.");
       }
@@ -2539,11 +2768,8 @@
 
     // Прямая оплата VIP (2 499 ₽ без скидки) через ЮKassa
     document.getElementById("buyVipDirectBtn").addEventListener("click", () => {
-      state.pendingTariff = 2499;
-      state.pendingTimestamp = Date.now();
-      try { localStorage.setItem(DRAFT_KEY, JSON.stringify(state)); } catch (_) {}
       if (PAYMENT_LINKS.vip) {
-        window.location.href = PAYMENT_LINKS.vip;
+        startPaymentRedirect(2499, PAYMENT_LINKS.vip);
       } else {
         showToast("Платёжная ссылка для VIP не найдена.");
       }
@@ -2586,10 +2812,12 @@
     function initFromUrlAndDraft() {
       const params = new URLSearchParams(window.location.search);
 
-      // Восстанавливаем черновик анкеты при возврате после оплаты
+      // Восстанавливаем черновик анкеты (без автоподстановки старого промокода)
       try {
         const saved = JSON.parse(localStorage.getItem(DRAFT_KEY) || "null");
         if (saved) {
+          saved.promoCode = "";
+          saved.promoDiscount = 0;
           Object.assign(state, saved);
           document.getElementById("childName").value = state.name;
           document.getElementById("childAge").value = state.age;
@@ -2634,7 +2862,6 @@
       checkPendingUnlock(8000);
     }
 
-    // Срабатывает также при возврате из кэша браузера (кнопка «Назад» / возврат с оплаты)
     window.addEventListener("pageshow", () => {
       try {
         const saved = JSON.parse(localStorage.getItem(DRAFT_KEY) || "null");
@@ -2646,20 +2873,124 @@
       } catch (_) {}
     });
 
-    // МОДАЛКИ VIP-ЗАЯВКИ И ПРИМЕРА
+    // =========================================================================
+    // ВИТРИНА VIP-ПРИМЕРА (assets/VIP/...) И МОДАЛКА ЗАЯВКИ
+    // =========================================================================
     const vipOrderModal = document.getElementById("vipOrderModal");
     const vipExampleModal = document.getElementById("vipExampleModal");
+    const vipLightbox = document.getElementById("vipLightbox");
+    let currentVipSlide = 0;
+
+    function getVipAssetUrls(filename) {
+      const encoded = encodeURIComponent(filename);
+      return [`assets/VIP/${encoded}`, `assets/vip/${encoded}`];
+    }
+
+    function setImgWithCaseFallback(imgEl, urls) {
+      let idx = 0;
+      imgEl.onerror = () => {
+        idx++;
+        if (idx < urls.length) {
+          imgEl.src = urls[idx];
+        }
+      };
+      imgEl.src = urls[0];
+    }
+
+    function renderVipSlide(index) {
+      const total = VIP_SHOWCASE_ITEMS.length;
+      currentVipSlide = ((index % total) + total) % total;
+      const item = VIP_SHOWCASE_ITEMS[currentVipSlide];
+
+      const stageImg = document.getElementById("vipStageImg");
+      setImgWithCaseFallback(stageImg, getVipAssetUrls(item.file));
+      stageImg.alt = item.title;
+
+      document.getElementById("vipStageTitle").textContent = item.title;
+      document.getElementById("vipStageDesc").textContent = item.desc;
+      document.getElementById("vipSlideCounter").textContent = `${currentVipSlide + 1} / ${total}`;
+
+      document.querySelectorAll(".vip-tab-pill").forEach((b, i) => {
+        b.classList.toggle("active", i === currentVipSlide);
+      });
+      document.querySelectorAll(".vip-thumb-item").forEach((t, i) => {
+        t.classList.toggle("active", i === currentVipSlide);
+      });
+    }
+
+    function buildVipShowcase() {
+      const tabsWrap = document.getElementById("vipShowcaseTabs");
+      const thumbsWrap = document.getElementById("vipThumbsStrip");
+      tabsWrap.innerHTML = "";
+      thumbsWrap.innerHTML = "";
+
+      VIP_SHOWCASE_ITEMS.forEach((item, idx) => {
+        const pill = document.createElement("button");
+        pill.type = "button";
+        pill.className = "vip-tab-pill" + (idx === 0 ? " active" : "");
+        pill.textContent = item.tab;
+        pill.addEventListener("click", () => renderVipSlide(idx));
+        tabsWrap.appendChild(pill);
+
+        const thumb = document.createElement("button");
+        thumb.type = "button";
+        thumb.className = "vip-thumb-item" + (idx === 0 ? " active" : "");
+        const img = document.createElement("img");
+        img.alt = item.title;
+        setImgWithCaseFallback(img, getVipAssetUrls(item.file));
+        const lbl = document.createElement("span");
+        lbl.textContent = item.tab.replace(/^[^\s]+\s/, "");
+        thumb.appendChild(img);
+        thumb.appendChild(lbl);
+        thumb.addEventListener("click", () => renderVipSlide(idx));
+        thumbsWrap.appendChild(thumb);
+      });
+
+      renderVipSlide(0);
+    }
+
+    document.getElementById("vipPrevSlideBtn").addEventListener("click", () => renderVipSlide(currentVipSlide - 1));
+    document.getElementById("vipNextSlideBtn").addEventListener("click", () => renderVipSlide(currentVipSlide + 1));
+
+    document.getElementById("vipStageImg").addEventListener("click", () => {
+      const lbImg = document.getElementById("vipLightboxImg");
+      lbImg.src = document.getElementById("vipStageImg").src;
+      vipLightbox.classList.remove("hidden");
+    });
+    document.getElementById("closeVipLightboxBtn").addEventListener("click", () => vipLightbox.classList.add("hidden"));
+    vipLightbox.addEventListener("click", (e) => { if (e.target === vipLightbox) vipLightbox.classList.add("hidden"); });
+
+    document.addEventListener("keydown", (e) => {
+      if (!vipLightbox.classList.contains("hidden") && e.key === "Escape") {
+        vipLightbox.classList.add("hidden");
+        return;
+      }
+      if (!vipExampleModal.classList.contains("hidden")) {
+        if (e.key === "ArrowLeft") renderVipSlide(currentVipSlide - 1);
+        else if (e.key === "ArrowRight") renderVipSlide(currentVipSlide + 1);
+        else if (e.key === "Escape") vipExampleModal.classList.add("hidden");
+      }
+    });
 
     document.getElementById("openVipOrderBtn").addEventListener("click", () => vipOrderModal.classList.remove("hidden"));
     document.getElementById("closeVipModalBtn").addEventListener("click", () => vipOrderModal.classList.add("hidden"));
     vipOrderModal.addEventListener("click", (e) => { if (e.target === vipOrderModal) vipOrderModal.classList.add("hidden"); });
 
-    document.getElementById("openVipExampleBtn").addEventListener("click", () => vipExampleModal.classList.remove("hidden"));
+    document.getElementById("openVipExampleBtn").addEventListener("click", () => {
+      renderVipSlide(0);
+      vipExampleModal.classList.remove("hidden");
+    });
     document.getElementById("closeVipExampleBtn").addEventListener("click", () => vipExampleModal.classList.add("hidden"));
     vipExampleModal.addEventListener("click", (e) => { if (e.target === vipExampleModal) vipExampleModal.classList.add("hidden"); });
     document.getElementById("vipExampleToOrderBtn").addEventListener("click", () => {
       vipExampleModal.classList.add("hidden");
       vipOrderModal.classList.remove("hidden");
+    });
+    document.getElementById("vipExampleToPayBtn").addEventListener("click", () => {
+      vipExampleModal.classList.add("hidden");
+      if (PAYMENT_LINKS.vip) {
+        startPaymentRedirect(2499, PAYMENT_LINKS.vip);
+      }
     });
 
     document.getElementById("submitVipOrderBtn").addEventListener("click", () => {
@@ -2818,6 +3149,7 @@
       state.letterText = buildDefaultLetterText();
       document.getElementById("letterBodyEditor").value = state.letterText;
       buildGalleries();
+      buildVipShowcase();
       initFromUrlAndDraft();
       renderActivePreview();
     });
