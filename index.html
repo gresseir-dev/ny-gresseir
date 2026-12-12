@@ -945,7 +945,7 @@
           <span id="orderIdBadge" style="font-size:11px;font-family:monospace;background:#fff;padding:4px 8px;border-radius:7px;border:1px solid var(--pine-border);">ЮKASSA</span>
         </div>
 
-        <!-- Инструкция для оплаченного VIP-тарифа (показывается только при unlock=2499) -->
+        <!-- Инструкция для оплаченного VIP-тарифа (показывается только при оплате VIP) -->
         <div id="vipPaidInstructions" class="vip-paid-box hidden">
           <strong>Спасибо за оплату индивидуального VIP-заказа!</strong><br />
           Чтобы дизайнер приступил к работе прямо сейчас, напишите нам в любой удобный мессенджер или на почту и приложите пожелания (и фото ребёнка, если нужна стилизация):<br />
@@ -1149,7 +1149,7 @@
         <div>
           <label class="field-label" for="modalPromoInput">Промокод (если не ввели ранее)</label>
           <div class="promo-row">
-            <input id="modalPromoInput" type="text" class="field-input promo-input" placeholder="Например: SAD13" autocomplete="off" />
+            <input id="modalPromoInput" type="text" class="field-input promo-input" placeholder="Введите промокод" autocomplete="off" />
             <button id="modalApplyPromoBtn" type="button" class="btn btn-secondary btn-sm">Применить</button>
           </div>
         </div>
@@ -1404,6 +1404,7 @@
       paidTariff: null,
       selectedModalTariff: 499,
       pendingTariff: null,
+      pendingTimestamp: null,
       promoCode: "",
       promoDiscount: 0
     };
@@ -2476,6 +2477,7 @@
     function unlockPaidTariff(tariff) {
       state.paidTariff = Number(tariff);
       state.pendingTariff = null;
+      state.pendingTimestamp = null;
       const finalPaid = calcFinalPrice(state.paidTariff);
 
       const pill = document.getElementById("orderStatusPill");
@@ -2520,6 +2522,7 @@
 
     document.getElementById("proceedPayBtn").addEventListener("click", () => {
       state.pendingTariff = state.selectedModalTariff;
+      state.pendingTimestamp = Date.now();
       try { localStorage.setItem(DRAFT_KEY, JSON.stringify(state)); } catch (_) {}
 
       const links = PAYMENT_LINKS[state.selectedModalTariff];
@@ -2536,6 +2539,7 @@
     // Прямая оплата VIP (2 499 ₽ без скидки) через ЮKassa
     document.getElementById("buyVipDirectBtn").addEventListener("click", () => {
       state.pendingTariff = 2499;
+      state.pendingTimestamp = Date.now();
       try { localStorage.setItem(DRAFT_KEY, JSON.stringify(state)); } catch (_) {}
       if (PAYMENT_LINKS.vip) {
         window.location.href = PAYMENT_LINKS.vip;
@@ -2578,15 +2582,18 @@
         }
       } catch (_) {}
 
-      // Автоподстановка промокода из URL (?promo=SAD13)
+      // Автоподстановка промокода из URL (?promo=...)
       const urlPromo = params.get("promo");
       if (urlPromo) {
         applyPromoCode(urlPromo, true);
       }
 
-      // Разблокировка после возврата с платёжной ссылки (?unlock=249 / ?unlock=499 / ?unlock=2499 или ?paid=1 с запомненным тарифом)
+      // Разблокировка после возврата с платёжной ссылки (?unlock=... / ?paid=1 или возврат с yookassa.ru в течение 20 мин)
       let unlockVal = Number(params.get("unlock") || params.get("tariff"));
-      if (!unlockVal && params.get("paid") === "1" && state.pendingTariff) {
+      const isFromYooKassa = document.referrer && document.referrer.includes("yookassa.ru");
+      const isRecentPending = state.pendingTariff && state.pendingTimestamp && (Date.now() - state.pendingTimestamp < 20 * 60 * 1000);
+
+      if (!unlockVal && state.pendingTariff && (params.get("paid") === "1" || isFromYooKassa || isRecentPending)) {
         unlockVal = Number(state.pendingTariff);
       }
 
@@ -2598,7 +2605,9 @@
             ? "Оплата VIP-заказа подтверждена! Свяжитесь с мастером для передачи пожеланий."
             : "Оплата прошла успешно! Набор PDF разблокирован."
         );
-        window.history.replaceState({}, "", window.location.pathname);
+        if (window.location.search) {
+          window.history.replaceState({}, "", window.location.pathname);
+        }
       }
     }
 
@@ -2763,7 +2772,7 @@
         checkbox.addEventListener("change", (e) => setPrintHelperVisible(e.target.checked, e.target.checked));
 
         const params = new URLSearchParams(window.location.search);
-        if (params.get("paid") === "1" || params.has("InvId") || params.has("unlock")) {
+        if (params.get("paid") === "1" || params.has("InvId") || params.has("unlock") || state.paidTariff) {
           setPrintHelperVisible(true, true);
         }
       }
