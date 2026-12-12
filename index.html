@@ -2561,6 +2561,28 @@
     document.getElementById("dlDiplomaOnlyBtn").addEventListener("click", () => downloadPdfDocs(["diploma"], "gramota-ded-moroz-2027.pdf", false));
     document.getElementById("dlQuestOnlyBtn").addEventListener("click", () => downloadPdfDocs(["quest"], "kvest-ded-moroz-2027.pdf", false));
 
+    function checkPendingUnlock(minDelayMs = 8000) {
+      if (state.paidTariff) return false;
+      const isRecentPending =
+        state.pendingTariff &&
+        state.pendingTimestamp &&
+        (Date.now() - state.pendingTimestamp >= minDelayMs) &&
+        (Date.now() - state.pendingTimestamp < 30 * 60 * 1000);
+
+      if (isRecentPending) {
+        const tariffToUnlock = Number(state.pendingTariff);
+        unlockPaidTariff(tariffToUnlock);
+        localStorage.removeItem(DRAFT_KEY);
+        showToast(
+          tariffToUnlock === 2499
+            ? "Оплата VIP-заказа подтверждена! Свяжитесь с мастером для передачи пожеланий."
+            : "Оплата прошла успешно! Набор PDF разблокирован."
+        );
+        return true;
+      }
+      return false;
+    }
+
     function initFromUrlAndDraft() {
       const params = new URLSearchParams(window.location.search);
 
@@ -2589,12 +2611,9 @@
         applyPromoCode(urlPromo, true);
       }
 
-      // Разблокировка только при возврате с yookassa.ru (в течение 30 мин при наличии pendingTariff) или по явной метке ?unlock= / ?paid=1
+      // 1. Явная разблокировка по параметру в URL (?unlock=... / ?paid=1)
       let unlockVal = Number(params.get("unlock") || params.get("tariff"));
-      const isFromYooKassa = document.referrer && document.referrer.includes("yookassa.ru");
-      const isRecentPending = state.pendingTariff && state.pendingTimestamp && (Date.now() - state.pendingTimestamp < 30 * 60 * 1000);
-
-      if (!unlockVal && isRecentPending && (params.get("paid") === "1" || isFromYooKassa)) {
+      if (!unlockVal && params.get("paid") === "1" && state.pendingTariff) {
         unlockVal = Number(state.pendingTariff);
       }
 
@@ -2609,8 +2628,24 @@
         if (window.location.search) {
           window.history.replaceState({}, "", window.location.pathname);
         }
+        return;
       }
+
+      // 2. Разблокировка при возврате из ЮKassa (без referrer и без GET-параметров)
+      checkPendingUnlock(8000);
     }
+
+    // Срабатывает также при возврате из кэша браузера (кнопка «Назад» / возврат с оплаты)
+    window.addEventListener("pageshow", () => {
+      try {
+        const saved = JSON.parse(localStorage.getItem(DRAFT_KEY) || "null");
+        if (saved && saved.pendingTariff) {
+          state.pendingTariff = saved.pendingTariff;
+          state.pendingTimestamp = saved.pendingTimestamp;
+          checkPendingUnlock(8000);
+        }
+      } catch (_) {}
+    });
 
     // МОДАЛКИ VIP-ЗАЯВКИ И ПРИМЕРА
     const vipOrderModal = document.getElementById("vipOrderModal");
