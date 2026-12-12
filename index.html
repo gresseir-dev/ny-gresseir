@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Мастерская Деда Мороза 2027 — Именное письмо, грамота, конверт и квест в PDF (249 / 499 / 2 499 ₽)</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>" />
   <style>
     :root {
       --bg-page: #f7f4ef;
@@ -945,7 +946,7 @@
           <span id="orderIdBadge" style="font-size:11px;font-family:monospace;background:#fff;padding:4px 8px;border-radius:7px;border:1px solid var(--pine-border);">ЮKASSA</span>
         </div>
 
-        <!-- Инструкция для оплаченного VIP-тарифа (показывается только при оплате VIP) -->
+        <!-- Инструкция для оплаченного VIP-тарифа -->
         <div id="vipPaidInstructions" class="vip-paid-box hidden">
           <strong>Спасибо за оплату индивидуального VIP-заказа!</strong><br />
           Чтобы дизайнер приступил к работе прямо сейчас, напишите нам в любой удобный мессенджер или на почту и приложите пожелания (и фото ребёнка, если нужна стилизация):<br />
@@ -2588,12 +2589,12 @@
         applyPromoCode(urlPromo, true);
       }
 
-      // Разблокировка после возврата с платёжной ссылки (?unlock=... / ?paid=1 или возврат с yookassa.ru в течение 20 мин)
+      // Разблокировка только при возврате с yookassa.ru (в течение 30 мин при наличии pendingTariff) или по явной метке ?unlock= / ?paid=1
       let unlockVal = Number(params.get("unlock") || params.get("tariff"));
       const isFromYooKassa = document.referrer && document.referrer.includes("yookassa.ru");
-      const isRecentPending = state.pendingTariff && state.pendingTimestamp && (Date.now() - state.pendingTimestamp < 20 * 60 * 1000);
+      const isRecentPending = state.pendingTariff && state.pendingTimestamp && (Date.now() - state.pendingTimestamp < 30 * 60 * 1000);
 
-      if (!unlockVal && state.pendingTariff && (params.get("paid") === "1" || isFromYooKassa || isRecentPending)) {
+      if (!unlockVal && isRecentPending && (params.get("paid") === "1" || isFromYooKassa)) {
         unlockVal = Number(state.pendingTariff);
       }
 
