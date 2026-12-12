@@ -2601,7 +2601,6 @@
           document.getElementById("childCity").value = state.city;
           document.getElementById("letterBodyEditor").value = state.letterText;
           document.querySelectorAll(".gender-btn").forEach((b) => b.classList.toggle("active", b.dataset.gender === state.gender));
-          if (state.promoCode) applyPromoCode(state.promoCode, true);
         }
       } catch (_) {}
 
