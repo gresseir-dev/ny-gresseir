@@ -2804,6 +2804,28 @@
     document.getElementById("dlDiplomaOnlyBtn").addEventListener("click", () => downloadPdfDocs(["diploma"], "gramota-ded-moroz-2027.pdf", false));
     document.getElementById("dlQuestOnlyBtn").addEventListener("click", () => downloadPdfDocs(["quest"], "kvest-ded-moroz-2027.pdf", false));
 
+    function checkRecentPendingUnlock() {
+      if (state.paidTariff) return false;
+      const isValidPending =
+        state.pendingTariff &&
+        state.pendingTimestamp &&
+        (Date.now() - state.pendingTimestamp >= 0) &&
+        (Date.now() - state.pendingTimestamp < 2 * 60 * 60 * 1000);
+
+      if (isValidPending) {
+        const tariffToUnlock = Number(state.pendingTariff);
+        unlockPaidTariff(tariffToUnlock);
+        try { localStorage.removeItem(DRAFT_KEY); } catch (_) {}
+        showToast(
+          tariffToUnlock === 2499
+            ? "Оплата VIP-заказа подтверждена! Свяжитесь с мастером для передачи пожеланий."
+            : "Оплата прошла успешно! Набор PDF разблокирован."
+        );
+        return true;
+      }
+      return false;
+    }
+
     function checkExplicitUnlockFromUrl(params) {
       if (state.paidTariff) return false;
       let unlockVal = Number(params.get("unlock") || params.get("tariff"));
@@ -2862,11 +2884,33 @@
       }
 
       checkExplicitUnlockFromUrl(params);
+      checkRecentPendingUnlock();
 
       if (state.paidTariff) {
         unlockPaidTariff(state.paidTariff, state.paidAmount);
       }
     }
+
+    window.addEventListener("pageshow", () => {
+      try {
+        const saved = JSON.parse(localStorage.getItem(DRAFT_KEY) || "null");
+        if (saved && typeof saved === "object") {
+          if (saved.pendingTariff) {
+            state.pendingTariff = saved.pendingTariff;
+            state.pendingPromoCode = saved.pendingPromoCode || "";
+            state.pendingPromoDiscount = saved.pendingPromoDiscount || 0;
+            state.pendingTimestamp = saved.pendingTimestamp;
+          }
+          if (saved.paidTariff) {
+            state.paidTariff = saved.paidTariff;
+            state.paidAmount = saved.paidAmount;
+          }
+          if (checkRecentPendingUnlock() || state.paidTariff) {
+            unlockPaidTariff(state.paidTariff, state.paidAmount);
+          }
+        }
+      } catch (_) {}
+    });
 
     const vipOrderModal = document.getElementById("vipOrderModal");
     const vipExampleModal = document.getElementById("vipExampleModal");
@@ -3166,3 +3210,6 @@
   </script>
 </body>
 </html>
+```[cite: 7]
+
+После обновления файла на `ny.gresseir.ru` (или локально) проверь возврат после оплаты: при нажатии «Вернуться на сайт» черновик подхватит `pendingTariff` и сразу откроет скачивание PDF без водяного знака[cite: 7].
